@@ -184,9 +184,12 @@
       margin: 22px 0 26px;
       border-radius: 20px;
       overflow: hidden;
-      min-height: 290px;
-      display: flex;
-      align-items: flex-end;
+      min-height: 310px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(300px, 480px);
+      align-items: center;
+      gap: 28px;
+      padding: 28px 32px;
       border: 1px solid var(--border);
       background: #14141b;
       box-shadow: var(--shadow);
@@ -198,26 +201,50 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center 25%;
-      filter: saturate(1.1);
-      transform: scale(1.02);
+      object-position: center;
+      filter: blur(28px) saturate(1.3) brightness(0.42);
+      transform: scale(1.18);
       transition: opacity 0.4s ease;
+      pointer-events: none;
     }
 
     .hero-scrim {
       position: absolute;
       inset: 0;
       background:
-        linear-gradient(90deg, rgba(11, 11, 15, 0.96) 0%, rgba(11, 11, 15, 0.78) 42%, rgba(11, 11, 15, 0.25) 100%),
-        linear-gradient(0deg, rgba(11, 11, 15, 0.95) 0%, rgba(11, 11, 15, 0.15) 60%, transparent 100%);
+        linear-gradient(90deg, rgba(11, 11, 15, 0.92) 0%, rgba(11, 11, 15, 0.68) 52%, rgba(11, 11, 15, 0.45) 100%),
+        linear-gradient(0deg, rgba(11, 11, 15, 0.72) 0%, transparent 55%);
+      pointer-events: none;
     }
 
     .hero-content {
       position: relative;
       z-index: 2;
-      padding: 32px;
-      max-width: 620px;
+      max-width: 580px;
     }
+
+    .hero-poster-wrap {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(11, 11, 15, 0.55);
+      box-shadow: 0 22px 44px rgba(0, 0, 0, 0.55);
+      cursor: pointer;
+    }
+
+    .hero-poster {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .hero-poster-wrap:hover .hero-poster { transform: scale(1.03); }
 
     .hero-kicker {
       display: inline-flex;
@@ -796,6 +823,94 @@
       gap: 3px;
     }
 
+    .item-card-btn {
+      width: 100%;
+      text-align: left;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    .tag-eps {
+      background: rgba(244, 117, 33, 0.16);
+      color: #ffb37b;
+      border-color: rgba(244, 117, 33, 0.34);
+    }
+
+    .ep-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .ep-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+      gap: 10px;
+    }
+
+    .ep-btn {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+    }
+    .ep-btn:hover,
+    .ep-btn:focus-visible {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      background: var(--surface-hover);
+      outline: none;
+    }
+
+    .ep-play {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: background 0.14s ease, color 0.14s ease;
+    }
+    .ep-btn:hover .ep-play { background: var(--accent); color: #0b0b0f; }
+    .ep-play svg { width: 14px; height: 14px; fill: currentColor; margin-left: 1px; }
+
+    .ep-text {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .ep-label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .ep-sub {
+      font-size: 0.74rem;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .ep-ext {
+      margin-left: auto;
+      font-size: 0.75rem;
+      color: var(--subtle);
+      flex-shrink: 0;
+    }
+
     /* Footer */
     footer {
       border-top: 1px solid var(--border);
@@ -816,13 +931,25 @@
 
     body.modal-open { overflow: hidden; }
 
+    @media (max-width: 860px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 20px;
+        min-height: 0;
+      }
+      .hero-poster-wrap { order: -1; }
+      .hero-dots { right: 20px; bottom: 16px; }
+    }
+
     @media (max-width: 640px) {
       .topbar-inner { padding: 10px 14px; gap: 10px; }
       .search-wrap { order: 3; flex: 1 1 100%; max-width: none; margin-left: 0; }
       .search-kbd { display: none; }
       .container { padding: 0 14px 48px; }
-      .hero { min-height: 240px; }
-      .hero-content { padding: 22px; }
+      .hero { padding: 16px; }
+      .hero-content { padding: 0 0 18px; }
+      .ep-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
       .grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
       .shelf { grid-auto-columns: minmax(190px, 72vw); gap: 12px; }
       .modal-backdrop { padding: 10px 8px 24px; }
@@ -858,7 +985,7 @@
 
   <main class="container">
     <section id="heroSection" class="hero" hidden aria-label="Featured spotlight">
-      <img id="heroBg" class="hero-bg" src="" alt="" referrerpolicy="no-referrer">
+      <img id="heroBg" class="hero-bg" src="" alt="" aria-hidden="true" referrerpolicy="no-referrer">
       <div class="hero-scrim"></div>
       <div class="hero-content">
         <span class="hero-kicker">Featured Franchise</span>
@@ -871,6 +998,9 @@
           </button>
           <button type="button" id="heroNextBtn" class="btn-ghost">Next Spotlight</button>
         </div>
+      </div>
+      <div id="heroPosterWrap" class="hero-poster-wrap" title="Open franchise">
+        <img id="heroPoster" class="hero-poster" src="" alt="" referrerpolicy="no-referrer">
       </div>
       <div id="heroDots" class="hero-dots" aria-label="Spotlight selector"></div>
     </section>
@@ -947,11 +1077,20 @@
         </div>
       </div>
       <div class="modal-body">
-        <div class="modal-toolbar">
-          <div class="pills" id="modalPills"></div>
-          <span class="stats" id="modalCountLabel"></span>
+        <div id="franchiseView">
+          <div class="modal-toolbar">
+            <div class="pills" id="modalPills"></div>
+            <span class="stats" id="modalCountLabel"></span>
+          </div>
+          <div id="modalGrid" class="modal-grid"></div>
         </div>
-        <div id="modalGrid" class="modal-grid"></div>
+        <div id="episodesView" hidden>
+          <div class="ep-toolbar">
+            <a id="epSourceLink" class="btn-ghost" href="#" target="_blank" rel="noopener noreferrer">Open Source Season Page ↗</a>
+            <span class="stats" id="epCountLabel"></span>
+          </div>
+          <div id="epGrid" class="ep-grid"></div>
+        </div>
       </div>
     </div>
   </div>
@@ -981,6 +1120,7 @@
         renderedCount: 0,
         filtered: [],
         activeFranchise: null,
+        activeSeason: null,
         modalFilter: "all",
       };
 
@@ -991,6 +1131,8 @@
         searchClear: document.getElementById("searchClear"),
         heroSection: document.getElementById("heroSection"),
         heroBg: document.getElementById("heroBg"),
+        heroPosterWrap: document.getElementById("heroPosterWrap"),
+        heroPoster: document.getElementById("heroPoster"),
         heroTitle: document.getElementById("heroTitle"),
         heroMeta: document.getElementById("heroMeta"),
         heroOpenBtn: document.getElementById("heroOpenBtn"),
@@ -1018,9 +1160,14 @@
         modalBack: document.getElementById("modalBack"),
         modalTitle: document.getElementById("modalTitle"),
         modalSub: document.getElementById("modalSub"),
+        franchiseView: document.getElementById("franchiseView"),
         modalPills: document.getElementById("modalPills"),
         modalCountLabel: document.getElementById("modalCountLabel"),
         modalGrid: document.getElementById("modalGrid"),
+        episodesView: document.getElementById("episodesView"),
+        epSourceLink: document.getElementById("epSourceLink"),
+        epCountLabel: document.getElementById("epCountLabel"),
+        epGrid: document.getElementById("epGrid"),
         footerSummary: document.getElementById("footerSummary"),
         footerUpdated: document.getElementById("footerUpdated"),
       };
@@ -1086,12 +1233,14 @@
         let series = 0;
         let movies = 0;
         let hindi = 0;
+        let episodes = 0;
         for (const item of franchise.items) {
           if (item.type === "Movie") movies += 1;
           else series += 1;
           if (item.language === "Hindi Dub") hindi += 1;
+          if (Array.isArray(item.episodes)) episodes += item.episodes.length;
         }
-        return { series, movies, hindi, total: franchise.items.length };
+        return { series, movies, hindi, episodes, total: franchise.items.length };
       };
 
       const createFranchiseCard = (franchise, matchingItems) => {
@@ -1153,6 +1302,13 @@
           meta.appendChild(t);
         }
 
+        if (stats.episodes > 0) {
+          const t = document.createElement("span");
+          t.className = "tag tag-eps";
+          t.textContent = `${stats.episodes.toLocaleString()} eps`;
+          meta.appendChild(t);
+        }
+
         body.appendChild(title);
         body.appendChild(meta);
         card.appendChild(posterBox);
@@ -1174,14 +1330,18 @@
         if (s.movies) parts.push(plural(s.movies, "Movie"));
         if (s.hindi) parts.push(`${s.hindi} Hindi Dub`);
 
+        if (s.episodes) parts.push(`${s.episodes.toLocaleString()} Episodes`);
         el.heroTitle.textContent = current.title;
         el.heroMeta.textContent = `${plural(s.total, "title")} inside this collection • ${parts.join(" • ")}`;
         const bgUrl = safeUrl(current.poster);
         if (bgUrl) {
           el.heroBg.src = bgUrl;
-          el.heroBg.alt = current.title;
+          el.heroBg.alt = "";
+          el.heroPoster.src = bgUrl;
+          el.heroPoster.alt = current.title;
         }
         el.heroOpenBtn.onclick = () => openFranchise(current.id);
+        el.heroPosterWrap.onclick = () => openFranchise(current.id);
 
         el.heroDots.replaceChildren();
         list.forEach((f, idx) => {
@@ -1288,6 +1448,105 @@
         el.featuredShelf.replaceChildren(frag);
       };
 
+      const formatEpisodeParts = (rawName, index) => {
+        const name = (rawName || `Episode ${index + 1}`).trim();
+        const match = name.match(/^(?:Episode\s*\d+|.*?\bS\d+\s*E\d+)\s*(?:[–—:-]\s*(.+))?$/i);
+        if (match && match[1]) {
+          const prefix = name.slice(0, name.length - match[1].length).replace(/[–—:\s-]+$/, "").trim();
+          return { label: prefix || `Episode ${String(index + 1).padStart(2, "0")}`, sub: match[1].trim() };
+        }
+        return { label: name, sub: "" };
+      };
+
+      const setModalHeader = (titleText, imgSrc, chips, backLabel) => {
+        el.modalTitle.textContent = titleText;
+        const imgUrl = safeUrl(imgSrc);
+        el.modalHeroImg.src = imgUrl || "";
+        el.modalHeroImg.style.display = imgUrl ? "block" : "none";
+        el.modalSub.replaceChildren();
+        for (const text of chips) {
+          const sp = document.createElement("span");
+          sp.textContent = text;
+          el.modalSub.appendChild(sp);
+        }
+        el.modalBack.lastChild.textContent = ` ${backLabel}`;
+      };
+
+      const showFranchiseView = () => {
+        const franchise = state.activeFranchise;
+        if (!franchise) return;
+        state.activeSeason = null;
+        const s = franchise._stats;
+        const chips = [plural(s.total, "title")];
+        if (s.series) chips.push(`• ${plural(s.series, "Series")}`);
+        if (s.movies) chips.push(`• ${plural(s.movies, "Movie")}`);
+        if (s.hindi) chips.push(`• ${s.hindi} Hindi Dub`);
+        if (s.episodes) chips.push(`• ${s.episodes.toLocaleString()} Episodes`);
+        setModalHeader(franchise.title, franchise.poster, chips, "Back to Vault");
+        el.episodesView.hidden = true;
+        el.franchiseView.hidden = false;
+        renderModalPills(franchise);
+        renderModalItems();
+        el.modalBackdrop.scrollTop = 0;
+      };
+
+      const openSeasonEpisodes = (item) => {
+        const franchise = state.activeFranchise;
+        if (!franchise || !Array.isArray(item.episodes) || item.episodes.length === 0) return;
+        state.activeSeason = item;
+        const eps = item.episodes;
+        const chips = [item.type, `• ${item.language}`, `• ${plural(eps.length, "Episode")}`];
+        setModalHeader(item.title, item.poster || franchise.poster, chips, `Back to ${franchise.title}`);
+
+        const sourceHref = safeUrl(item.url);
+        el.epSourceLink.href = sourceHref || "#";
+        el.epSourceLink.style.display = sourceHref ? "inline-flex" : "none";
+        el.epCountLabel.innerHTML = `<strong>${eps.length}</strong> episodes ready`;
+
+        const frag = document.createDocumentFragment();
+        eps.forEach((ep, idx) => {
+          const href = safeUrl(ep.url);
+          if (!href) return;
+          const btn = document.createElement("a");
+          btn.className = "ep-btn";
+          btn.href = href;
+          btn.target = "_blank";
+          btn.rel = "noopener noreferrer";
+
+          const play = document.createElement("span");
+          play.className = "ep-play";
+          play.innerHTML = '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>';
+
+          const textWrap = document.createElement("span");
+          textWrap.className = "ep-text";
+          const parts = formatEpisodeParts(ep.name, idx);
+          const label = document.createElement("span");
+          label.className = "ep-label";
+          label.textContent = parts.label;
+          textWrap.appendChild(label);
+          if (parts.sub) {
+            const sub = document.createElement("span");
+            sub.className = "ep-sub";
+            sub.textContent = parts.sub;
+            textWrap.appendChild(sub);
+          }
+
+          const ext = document.createElement("span");
+          ext.className = "ep-ext";
+          ext.textContent = "↗";
+
+          btn.appendChild(play);
+          btn.appendChild(textWrap);
+          btn.appendChild(ext);
+          frag.appendChild(btn);
+        });
+
+        el.epGrid.replaceChildren(frag);
+        el.franchiseView.hidden = true;
+        el.episodesView.hidden = false;
+        el.modalBackdrop.scrollTop = 0;
+      };
+
       const renderModalItems = () => {
         const franchise = state.activeFranchise;
         if (!franchise) return;
@@ -1304,14 +1563,30 @@
 
         const frag = document.createDocumentFragment();
         for (const item of items) {
+          const epCount = Array.isArray(item.episodes) ? item.episodes.length : 0;
+          const hasEps = epCount > 0;
           const href = safeUrl(item.url);
-          const link = document.createElement("a");
-          link.className = "item-card";
-          link.href = href || "#";
-          link.target = "_blank";
-          link.rel = "noopener noreferrer";
+
+          const card = document.createElement(hasEps ? "button" : "a");
+          if (hasEps) {
+            card.type = "button";
+            card.className = "item-card item-card-btn";
+            card.addEventListener("click", () => openSeasonEpisodes(item));
+          } else {
+            card.className = "item-card";
+            card.href = href || "#";
+            card.target = "_blank";
+            card.rel = "noopener noreferrer";
+          }
 
           const posterBox = makePosterBox(item.poster || franchise.poster, item.title, item.title);
+          if (hasEps) {
+            const countBadge = document.createElement("span");
+            countBadge.className = "badge-count";
+            countBadge.textContent = plural(epCount, "ep");
+            posterBox.appendChild(countBadge);
+          }
+
           const play = document.createElement("div");
           play.className = "item-play";
           play.innerHTML = '<div class="item-play-circle"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>';
@@ -1339,14 +1614,14 @@
 
           const ext = document.createElement("span");
           ext.className = "item-ext";
-          ext.textContent = "Open ↗";
+          ext.textContent = hasEps ? "Episodes ›" : "Open ↗";
           meta.appendChild(ext);
 
           body.appendChild(title);
           body.appendChild(meta);
-          link.appendChild(posterBox);
-          link.appendChild(body);
-          frag.appendChild(link);
+          card.appendChild(posterBox);
+          card.appendChild(body);
+          frag.appendChild(card);
         }
 
         if (items.length === 0) {
@@ -1401,23 +1676,7 @@
         }
 
         el.modalTitle.textContent = franchise.title;
-        const imgUrl = safeUrl(franchise.poster);
-        el.modalHeroImg.src = imgUrl || "";
-        el.modalHeroImg.style.display = imgUrl ? "block" : "none";
-
-        el.modalSub.replaceChildren();
-        const addChip = (text) => {
-          const sp = document.createElement("span");
-          sp.textContent = text;
-          el.modalSub.appendChild(sp);
-        };
-        addChip(plural(s.total, "title"));
-        if (s.series) addChip(`• ${plural(s.series, "Series")}`);
-        if (s.movies) addChip(`• ${plural(s.movies, "Movie")}`);
-        if (s.hindi) addChip(`• ${s.hindi} Hindi Dub`);
-
-        renderModalPills(franchise);
-        renderModalItems();
+        showFranchiseView();
 
         el.modalBackdrop.classList.add("open");
         el.modalBackdrop.scrollTop = 0;
@@ -1435,6 +1694,7 @@
       const closeModal = (updateHash = true) => {
         if (!state.activeFranchise) return;
         state.activeFranchise = null;
+        state.activeSeason = null;
         el.modalBackdrop.classList.remove("open");
         document.body.classList.remove("modal-open");
         if (updateHash && window.location.hash.startsWith("#franchise=")) {
@@ -1577,7 +1837,10 @@
       el.loadMoreBtn.addEventListener("click", appendBatch);
       el.retryBtn.addEventListener("click", loadCatalog);
       el.modalClose.addEventListener("click", () => closeModal());
-      el.modalBack.addEventListener("click", () => closeModal());
+      el.modalBack.addEventListener("click", () => {
+        if (state.activeSeason) showFranchiseView();
+        else closeModal();
+      });
       el.modalBackdrop.addEventListener("click", (e) => {
         if (e.target === el.modalBackdrop) closeModal();
       });
@@ -1585,7 +1848,8 @@
       window.addEventListener("popstate", syncHash);
       window.addEventListener("keydown", (e) => {
         if (e.key === "Escape" && state.activeFranchise) {
-          closeModal();
+          if (state.activeSeason) showFranchiseView();
+          else closeModal();
         } else if (e.key === "/" && document.activeElement !== el.searchInput && !state.activeFranchise) {
           e.preventDefault();
           el.searchInput.focus();

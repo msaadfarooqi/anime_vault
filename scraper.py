@@ -6,12 +6,15 @@ Running this file checks the first five home pages and merges new posts.
 
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 import re
 import sys
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urljoin, urlparse
 
 ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "data.json"
@@ -430,17 +433,20 @@ def slugify_id(text: str) -> str:
     return text or "show"
 
 
-def build_catalog(pairs: list[tuple[str, str]]) -> dict:
+def build_catalog(pairs: list[tuple[str, str]], existing_episodes: dict[str, list[dict]] | None = None) -> dict:
     """pairs are (url, poster) already deduped, first poster wins."""
+    existing_episodes = existing_episodes or {}
     entries = []
     for url, poster in pairs:
         slug = slug_of(url)
         if not slug or "official-android-app" in slug:
             continue
+        norm_url = normalize_url(url)
         meta = classify(slug)
-        meta["url"] = normalize_url(url)
+        meta["url"] = norm_url
         meta["poster"] = poster or ""
         meta["slug"] = slug
+        meta["episodes"] = existing_episodes.get(norm_url, [])
         entries.append(meta)
 
     assign_franchises(entries)
@@ -475,6 +481,7 @@ def build_catalog(pairs: list[tuple[str, str]]) -> dict:
                         "poster": e["poster"],
                         "type": e["type"],
                         "language": e["language"],
+                        **({"episodes": e["episodes"]} if e.get("episodes") else {}),
                     }
                     for e in items
                 ],
@@ -597,42 +604,358 @@ def merge_pairs(existing: list[tuple[str, str]], fresh: list[tuple[str, str]]) -
     return merged, added
 
 
-def update_from_web(data_path: Path = DATA_PATH) -> int:
+def flatten_with_episodes(catalog: dict) -> tuple[list[tuple[str, str]], dict[str, list[dict]]]:
+    pairs = []
+    episodes_map: dict[str, list[dict]] = {}
+    seen = set()
+    for franchise in catalog.get("franchises", []):
+        for item in franchise.get("items", []):
+            url = normalize_url(item.get("url") or "")
+            if not url or url in seen:
+                continue
+            seen.add(url)
+            pairs.append((url, item.get("poster") or ""))
+            eps = item.get("episodes")
+            if isinstance(eps, list) and eps:
+                episodes_map[url] = eps
+    return pairs, episodes_map
+
+
+def _clean_text(text: str) -> str:
+    return re.sub(r"\s+", " ", (text or "").strip())
+
+
+def _is_valid_http(url: str) -> bool:
+    try:
+        parsed = urlparse(url)
+        return parsed.scheme in ("http", "https") and bool(parsed.netloc)
+    except ValueError:
+        return False
+
+
+def _archive_priority(label: str, href: str) -> tuple[int, int]:
+    """Lower tuple = higher priority. Prefers Mega or 720p Gdrive, skips ZIP packs."""
+    low = f"{label} {href}".lower()
+    is_zip = 1 if ("zip" in low or "/zipcloud/" in low) else 0
+    if "mega" in low:
+        rank = 0
+    elif "gdrive" in low or "g-drive" in low or "drive" in low:
+        rank = 1 if "720p" in low else 2
+    elif "watchmultiquality" in low or "watchmultquality" in low or "multiquality" in low:
+        rank = 3
+    else:
+        rank = 4
+    return (is_zip, rank)
+
+
+def _server_priority(label: str) -> int:
+    low = label.lower()
+    if "watchmultiquality" in low or "watchmultquality" in low or "multiquality" in low:
+        return 0
+    if "mega" in low:
+        return 1
+    if "gdrive" in low or "g-drive" in low or "drive" in low:
+        return 2
+    if "hubcloud" in low:
+        return 3
+    if "mediafire" in low:
+        return 4
+    if "dlbeta" in low:
+        return 5
+    if "watchnow" in low:
+        return 6
+    return 9
+
+
+def parse_archive_episodes(html: str, base_url: str = "") -> list[dict]:
+    """Extract [{name, url}] from an animetoonhindi.com/archives/<id> page."""
+    from bs4 import BeautifulSoup
+
+    soup = BeautifulSoup(html, "html.parser")
+    root = soup.select_one(".entry-content") or soup.select_one("main") or soup
+    episodes: list[dict] = []
+    seen_urls: set[str] = set()
+    for a in root.select("a[href]"):
+        href = urljoin(base_url, (a.get("href") or "").strip())
+        if not _is_valid_http(href):
+            continue
+        parsed = urlparse(href)
+        # Skip site home / navigation / category links.
+        if parsed.netloc.endswith("animetoonhindi.com") and parsed.path in ("", "/"):
+            continue
+        if parsed.netloc.endswith("rareanimes.foo"):
+            continue
+        name = _clean_text(a.get_text(" "))
+        if not name or len(name) > 140:
+            continue
+        low_href = href.lower()
+        low_name = name.lower()
+        is_episode_link = (
+            "/zipper/" in low_href
+            or "/zipcloud/" in low_href
+            or bool(re.search(r"\b(s\d+\s*e\d+|ep\.?\s*\d+|episode\s*\d+)\b", low_name))
+            or any(host in low_href for host in ("mega.nz", "drive.google.com", "mediafire.com", "hubcloud", "gofile.io"))
+        )
+        if not is_episode_link or href in seen_urls:
+            continue
+        seen_urls.add(href)
+        episodes.append({"name": name, "url": href})
+    return episodes
+
+
+def parse_inline_episodes(html: str, base_url: str = "") -> list[dict]:
+    """Extract inline Episode blocks directly inside a rareanimes.foo season page."""
+    from bs4 import BeautifulSoup
+
+    soup = BeautifulSoup(html, "html.parser")
+    content = soup.select_one(".entry-content")
+    if not content:
+        return []
+
+    ep_header_re = re.compile(r"^\s*(?:episode|ep\.?)\s*0*(\d+)\b\s*(.*)$", re.I)
+    blocks = content.find_all(["p", "h2", "h3", "h4", "li"])
+    collected: dict[int, tuple[str, int, int, str]] = {}  # ep_num -> (name, lang_rank, server_rank, url)
+    current_ep: int | None = None
+    current_name = ""
+
+    for tag in blocks:
+        # Skip nested navigation cards (htmdb-scard) or unrelated blocks.
+        if tag.find_parent(class_=re.compile(r"htmdb|herald-share|related", re.I)):
+            continue
+        text = _clean_text(tag.get_text(" "))
+        if not text:
+            continue
+
+        links = []
+        for a in tag.select("a[href]"):
+            href = urljoin(base_url, (a.get("href") or "").strip())
+            if not _is_valid_http(href):
+                continue
+            if "rareanimes.foo" in urlparse(href).netloc.lower():
+                continue
+            if "animetoonhindi.com" in href.lower() or any(
+                h in href.lower() for h in ("mega.nz", "drive.google.com", "mediafire.com", "hubcloud", "gofile.io")
+            ):
+                links.append((_clean_text(a.get_text(" ")), href))
+
+        m = ep_header_re.match(text)
+        if m and not links:
+            ep_num = int(m.group(1))
+            rest = m.group(2).strip(" -–—:")
+            if "untouched" in rest.lower() and ep_num in collected:
+                current_ep = None
+                continue
+            current_ep = ep_num
+            current_name = f"Episode {ep_num:02d} – {rest}" if rest else f"Episode {ep_num:02d}"
+            continue
+
+        if m and links:
+            ep_num = int(m.group(1))
+            label_part = re.sub(r"\[[^\]]*\]", "", m.group(2)).strip(" -–—:")
+            if "untouched" in label_part.lower() and ep_num in collected:
+                continue
+            current_ep = ep_num
+            current_name = f"Episode {ep_num:02d} – {label_part}" if label_part else f"Episode {ep_num:02d}"
+
+        if current_ep is None or not links:
+            continue
+
+        low_line = text.lower()
+        if "untouched" in low_line and current_ep in collected:
+            continue
+        lang_rank = 0 if "hindi" in low_line else (1 if "crunchyroll" in low_line or "multi" in low_line else 2)
+        best_label, best_href = min(links, key=lambda pair: _server_priority(pair[0]))
+        srv_rank = _server_priority(best_label)
+
+        prev = collected.get(current_ep)
+        if prev is None or (lang_rank, srv_rank) < (prev[1], prev[2]):
+            collected[current_ep] = (current_name, lang_rank, srv_rank, best_href)
+
+    return [{"name": collected[num][0], "url": collected[num][3]} for num in sorted(collected)]
+
+
+def find_archive_candidates(html: str, base_url: str = "") -> list[str]:
+    from bs4 import BeautifulSoup
+
+    soup = BeautifulSoup(html, "html.parser")
+    content = soup.select_one(".entry-content") or soup
+    candidates: list[tuple[tuple[int, int], str]] = []
+    seen: set[str] = set()
+    for a in content.select("a[href]"):
+        href = urljoin(base_url, (a.get("href") or "").strip())
+        if not _is_valid_http(href) or href in seen:
+            continue
+        if "animetoonhindi.com/archives/" not in href.lower():
+            continue
+        seen.add(href)
+        label = _clean_text(a.get_text(" "))
+        candidates.append((_archive_priority(label, href), href))
+    candidates.sort(key=lambda pair: pair[0])
+    return [href for _, href in candidates]
+
+
+def scrape_season_episodes(session, season_url: str, timeout: int = 25) -> list[dict]:
+    """2-level deep scrape: season page -> archive page (or inline episodes)."""
+    resp = session.get(season_url, timeout=timeout)
+    resp.raise_for_status()
+    season_html = resp.text
+
+    # Level 1 -> Level 2: Try archive/server links first (Mega / 720p Gdrive / MultiQuality).
+    for archive_url in find_archive_candidates(season_html, season_url):
+        try:
+            aresp = session.get(archive_url, timeout=timeout)
+            aresp.raise_for_status()
+            eps = parse_archive_episodes(aresp.text, archive_url)
+            if eps:
+                return eps
+        except Exception:
+            continue
+
+    # Fallback: parse inline Episode blocks directly from the season page.
+    return parse_inline_episodes(season_html, season_url)
+
+
+def enrich_catalog_episodes(
+    catalog: dict,
+    data_path: Path = DATA_PATH,
+    franchise_names: set[str] | None = None,
+    limit: int | None = None,
+    workers: int = 6,
+    force: bool = False,
+) -> int:
+    """Enrich series items in catalog with scraped episode arrays in parallel."""
     import requests
 
+    targets: list[dict] = []
+    for franchise in catalog.get("franchises", []):
+        if franchise_names and franchise.get("title") not in franchise_names:
+            continue
+        for item in franchise.get("items", []):
+            if item.get("type") == "Movie":
+                continue
+            if not force and item.get("episodes"):
+                continue
+            url = item.get("url") or ""
+            if not url or "rareanimes.foo" not in url.lower():
+                continue
+            targets.append(item)
+
+    if limit is not None and limit >= 0:
+        targets = targets[:limit]
+
+    if not targets:
+        print("no series items queued for episode enrichment")
+        return 0
+
+    print(f"enriching {len(targets)} season pages with {workers} workers...")
+
+    def worker(item: dict) -> tuple[dict, list[dict], str | None]:
+        sess = requests.Session()
+        sess.headers.update({"User-Agent": USER_AGENT})
+        try:
+            eps = scrape_season_episodes(sess, item["url"])
+            return item, eps, None
+        except Exception as exc:
+            return item, [], str(exc)
+
+    enriched = 0
+    failed = 0
+    completed = 0
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+        futures = [pool.submit(worker, item) for item in targets]
+        for fut in as_completed(futures):
+            completed += 1
+            item, eps, err = fut.result()
+            if err:
+                failed += 1
+            elif eps:
+                item["episodes"] = eps
+                enriched += 1
+            if completed % 25 == 0 or completed == len(targets):
+                print(f"  progress {completed}/{len(targets)} | enriched={enriched} | empty={completed - enriched - failed} | failed={failed}")
+
+    if enriched > 0:
+        catalog["updated"] = now_iso()
+        write_catalog(catalog, data_path)
+        print(f"saved {data_path.name}: {enriched} seasons enriched with episode lists")
+    return enriched
+
+
+def update_from_web(
+    data_path: Path = DATA_PATH,
+    enrich_limit: int = 40,
+    workers: int = 6,
+) -> int:
+    import requests
+
+    existing_episodes: dict[str, list[dict]] = {}
     if data_path.exists():
         catalog = json.loads(data_path.read_text(encoding="utf-8"))
-        existing = flatten(catalog)
+        existing, existing_episodes = flatten_with_episodes(catalog)
     elif CSV_PATH.exists():
+        catalog = None
         existing = read_csv_pairs(CSV_PATH)
     elif ALT_CSV_PATH.exists():
+        catalog = None
         existing = read_csv_pairs(ALT_CSV_PATH)
     else:
+        catalog = None
         existing = []
 
     session = requests.Session()
     session.headers.update({"User-Agent": USER_AGENT})
     fresh = fetch_pages(session)
-    if not fresh:
-        print("no posts parsed; leaving data.json unchanged")
-        return 0
+    added = 0
+    if fresh:
+        merged, added = merge_pairs(existing, fresh)
+        if added > 0 or catalog is None:
+            catalog = build_catalog(merged, existing_episodes)
+            write_catalog(catalog, data_path)
+            print(f"added {added} items; catalog now has {catalog['items']} items")
+        else:
+            print(f"catalog already current ({len(existing)} items)")
+    else:
+        print("no posts parsed; leaving listing unchanged")
+        if catalog is None:
+            return 0
 
-    merged, added = merge_pairs(existing, fresh)
-    if added == 0:
-        print(f"catalog already current ({len(existing)} items)")
-        return 0
+    enriched = 0
+    if enrich_limit > 0 and catalog is not None:
+        enriched = enrich_catalog_episodes(
+            catalog,
+            data_path=data_path,
+            limit=enrich_limit,
+            workers=workers,
+        )
+    return added + enriched
 
-    catalog = build_catalog(merged)
-    write_catalog(catalog, data_path)
-    print(f"added {added} items; catalog now has {catalog['items']} items")
-    return added
 
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Anime Vault catalog & episode scraper")
+    parser.add_argument("--enrich", action="store_true", help="Only enrich existing data.json with episode lists")
+    parser.add_argument("--franchises", type=str, default="", help="Comma-separated franchise titles to enrich")
+    parser.add_argument("--limit", type=int, default=40, help="Max seasons to enrich per run (default 40; use 0 for no limit in --enrich mode)")
+    parser.add_argument("--workers", type=int, default=6, help="Concurrent HTTP workers (default 6)")
+    parser.add_argument("--force", action="store_true", help="Re-scrape seasons even if episodes already exist")
+    args = parser.parse_args(argv)
 
-def main() -> int:
     try:
         import requests
 
-        update_from_web()
+        if args.enrich:
+            catalog = json.loads(DATA_PATH.read_text(encoding="utf-8"))
+            names = {n.strip() for n in args.franchises.split(",") if n.strip()} or None
+            limit = None if args.limit <= 0 else args.limit
+            enrich_catalog_episodes(
+                catalog,
+                data_path=DATA_PATH,
+                franchise_names=names,
+                limit=limit,
+                workers=args.workers,
+                force=args.force,
+            )
+        else:
+            update_from_web(enrich_limit=max(0, args.limit), workers=args.workers)
     except requests.RequestException as exc:
         print(f"scrape failed: {exc}", file=sys.stderr)
         return 1
