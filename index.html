@@ -1,0 +1,1599 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0f">
+  <meta name="description" content="Browse Anime Vault — a fast, searchable catalog of anime series and movies grouped by franchise.">
+  <title>Anime Vault</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f47521'/%3E%3Cpath d='M24 19l22 13-22 13z' fill='%230b0b0f'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #0b0b0f;
+      --bg-elevated: #14141b;
+      --surface: #181822;
+      --surface-hover: #21212f;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --text: #f5f5f7;
+      --muted: #a1a1b2;
+      --subtle: #717182;
+      --accent: #f47521;
+      --accent-hover: #ff8c3a;
+      --accent-soft: rgba(244, 117, 33, 0.15);
+      --hindi: #22c55e;
+      --hindi-soft: rgba(34, 197, 94, 0.14);
+      --sub: #60a5fa;
+      --sub-soft: rgba(96, 165, 250, 0.14);
+      --radius: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+      --max: 1380px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      color-scheme: dark;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      background:
+        radial-gradient(1200px 600px at 85% -10%, rgba(244, 117, 33, 0.12), transparent 60%),
+        radial-gradient(900px 500px at -10% 10%, rgba(124, 58, 237, 0.08), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.45;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; }
+
+    /* Top Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: rgba(11, 11, 15, 0.82);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      font-size: 1.15rem;
+      white-space: nowrap;
+      cursor: pointer;
+      background: none;
+      border: 0;
+      padding: 0;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #f47521, #ff9a3c);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 6px 20px rgba(244, 117, 33, 0.35);
+      flex-shrink: 0;
+    }
+
+    .brand-mark svg { width: 18px; height: 18px; fill: #0b0b0f; margin-left: 2px; }
+    .brand span.accent { color: var(--accent); }
+
+    .search-wrap {
+      position: relative;
+      flex: 1 1 280px;
+      max-width: 520px;
+      margin-left: auto;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 17px;
+      height: 17px;
+      color: var(--subtle);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 42px;
+      padding: 0 42px 0 42px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text);
+      font-size: 0.94rem;
+      outline: none;
+      transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .search-input::placeholder { color: var(--subtle); }
+    .search-input:focus {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(244, 117, 33, 0.65);
+      box-shadow: 0 0 0 3px rgba(244, 117, 33, 0.16);
+    }
+
+    .search-kbd {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 0.72rem;
+      color: var(--subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      padding: 1px 6px;
+      pointer-events: none;
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      border: 0;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text);
+      display: none;
+      place-items: center;
+      cursor: pointer;
+    }
+    .search-clear.visible { display: grid; }
+    .search-clear:hover { background: rgba(255, 255, 255, 0.16); }
+
+    .container {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 20px 64px;
+    }
+
+    /* Hero Spotlight */
+    .hero {
+      position: relative;
+      margin: 22px 0 26px;
+      border-radius: 20px;
+      overflow: hidden;
+      min-height: 290px;
+      display: flex;
+      align-items: flex-end;
+      border: 1px solid var(--border);
+      background: #14141b;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+      filter: saturate(1.1);
+      transform: scale(1.02);
+      transition: opacity 0.4s ease;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(11, 11, 15, 0.96) 0%, rgba(11, 11, 15, 0.78) 42%, rgba(11, 11, 15, 0.25) 100%),
+        linear-gradient(0deg, rgba(11, 11, 15, 0.95) 0%, rgba(11, 11, 15, 0.15) 60%, transparent 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 32px;
+      max-width: 620px;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(244, 117, 33, 0.35);
+      margin-bottom: 12px;
+    }
+
+    .hero-title {
+      margin: 0 0 8px;
+      font-size: clamp(1.75rem, 3.6vw, 2.75rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+    }
+
+    .hero-meta {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 10px;
+      border: 0;
+      background: var(--accent);
+      color: #0b0b0f;
+      font-weight: 700;
+      font-size: 0.94rem;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.12s ease;
+    }
+    .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.12); }
+
+    .hero-dots {
+      position: absolute;
+      right: 22px;
+      bottom: 20px;
+      z-index: 3;
+      display: flex;
+      gap: 7px;
+    }
+
+    .hero-dot {
+      width: 22px;
+      height: 4px;
+      border-radius: 999px;
+      border: 0;
+      padding: 0;
+      background: rgba(255, 255, 255, 0.25);
+      cursor: pointer;
+      transition: background 0.2s ease, width 0.2s ease;
+    }
+    .hero-dot.active { background: var(--accent); width: 32px; }
+
+    /* Filters + Stats */
+    .controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin: 20px 0 22px;
+    }
+
+    .pills {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .pill {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .pill:hover {
+      color: var(--text);
+      border-color: var(--border-strong);
+      background: var(--surface-hover);
+    }
+    .pill.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #0b0b0f;
+      box-shadow: 0 4px 16px rgba(244, 117, 33, 0.3);
+    }
+
+    .stats {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .stats strong { color: var(--text); font-weight: 700; }
+
+    /* Section Headers */
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 28px 0 14px;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 1.22rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title::before {
+      content: "";
+      width: 4px;
+      height: 18px;
+      border-radius: 99px;
+      background: var(--accent);
+    }
+
+    .section-sub {
+      font-size: 0.84rem;
+      color: var(--subtle);
+    }
+
+    /* Featured Horizontal Shelf */
+    .shelf {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: minmax(240px, 270px);
+      gap: 16px;
+      overflow-x: auto;
+      padding: 4px 2px 14px;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(255, 255, 255, 0.16) transparent;
+      scroll-snap-type: x proximity;
+    }
+    .shelf .card { scroll-snap-align: start; }
+
+    /* Responsive Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+      gap: 18px;
+    }
+
+    /* Franchise Card */
+    .card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      padding: 0;
+      cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    }
+
+    .card:hover,
+    .card:focus-visible {
+      transform: translateY(-4px);
+      border-color: rgba(244, 117, 33, 0.55);
+      background: var(--surface-hover);
+      box-shadow: 0 18px 34px rgba(0, 0, 0, 0.45);
+      outline: none;
+    }
+
+    .poster-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: linear-gradient(135deg, #1d1d2a 0%, #12121a 100%);
+      overflow: hidden;
+    }
+
+    .poster-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .card:hover .poster-box img { transform: scale(1.05); }
+
+    .poster-fallback {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      padding: 16px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+      color: rgba(255, 255, 255, 0.72);
+      background:
+        radial-gradient(circle at 20% 20%, rgba(244, 117, 33, 0.25), transparent 55%),
+        radial-gradient(circle at 80% 80%, rgba(99, 102, 241, 0.25), transparent 55%),
+        #161621;
+    }
+
+    .poster-gradient {
+      position: absolute;
+      inset: auto 0 0 0;
+      height: 45%;
+      background: linear-gradient(0deg, rgba(11, 11, 15, 0.75), transparent);
+      pointer-events: none;
+    }
+
+    .badge-top {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      background: rgba(11, 11, 15, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #fff;
+      backdrop-filter: blur(6px);
+    }
+
+    .badge-top.folder {
+      background: rgba(244, 117, 33, 0.92);
+      border-color: transparent;
+      color: #0b0b0f;
+    }
+
+    .badge-count {
+      position: absolute;
+      bottom: 8px;
+      right: 10px;
+      z-index: 2;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: rgba(11, 11, 15, 0.84);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: var(--text);
+      backdrop-filter: blur(6px);
+    }
+
+    .card-body {
+      padding: 12px 13px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 0.96rem;
+      font-weight: 700;
+      line-height: 1.3;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-meta {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 7px;
+      border-radius: 5px;
+      font-size: 0.71rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+    }
+    .tag-hindi { background: var(--hindi-soft); color: #86efac; border-color: rgba(34, 197, 94, 0.25); }
+    .tag-sub { background: var(--sub-soft); color: #93c5fd; border-color: rgba(96, 165, 250, 0.25); }
+    .tag-type { background: rgba(255, 255, 255, 0.06); color: var(--muted); border-color: var(--border); }
+    .tag-movie { background: var(--accent-soft); color: #ffb37b; border-color: rgba(244, 117, 33, 0.28); }
+
+    .load-more-wrap {
+      display: flex;
+      justify-content: center;
+      margin-top: 30px;
+    }
+
+    /* Empty / Error / Loading */
+    .state {
+      text-align: center;
+      padding: 72px 20px;
+      color: var(--muted);
+    }
+    .state h3 { margin: 0 0 8px; color: var(--text); font-size: 1.2rem; }
+    .state code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-size: 0.88em;
+    }
+
+    .skeleton-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+      gap: 18px;
+      margin-top: 24px;
+    }
+    .skeleton-card {
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .skeleton-thumb {
+      aspect-ratio: 16 / 9;
+      background: linear-gradient(90deg, #181822 25%, #232332 50%, #181822 75%);
+      background-size: 200% 100%;
+      animation: shimmer 1.25s infinite linear;
+    }
+    .skeleton-line {
+      height: 14px;
+      margin: 12px;
+      border-radius: 6px;
+      background: #232332;
+      width: 72%;
+    }
+    @keyframes shimmer {
+      0% { background-position: 200% 0; }
+      100% { background-position: -200% 0; }
+    }
+
+    /* Modal / Franchise View */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(5, 5, 9, 0.82);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      display: none;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 24px 16px 40px;
+      overflow-y: auto;
+    }
+    .modal-backdrop.open { display: flex; }
+
+    .modal {
+      width: 100%;
+      max-width: 1120px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      animation: modalIn 0.18s ease-out;
+    }
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(14px) scale(0.985); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .modal-hero {
+      position: relative;
+      min-height: 210px;
+      display: flex;
+      align-items: flex-end;
+      padding: 26px;
+      background: #1a1a24;
+      overflow: hidden;
+    }
+
+    .modal-hero-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+      filter: blur(2px) saturate(1.1);
+      transform: scale(1.06);
+      opacity: 0.52;
+    }
+
+    .modal-hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, var(--bg-elevated) 0%, rgba(20, 20, 27, 0.65) 55%, rgba(11, 11, 15, 0.65) 100%);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      z-index: 4;
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: rgba(11, 11, 15, 0.72);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      backdrop-filter: blur(8px);
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .modal-close:hover { background: var(--accent); color: #0b0b0f; border-color: var(--accent); transform: scale(1.05); }
+
+    .modal-head-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+    }
+
+    .modal-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+      background: none;
+      border: 0;
+      padding: 0;
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+    .modal-back:hover { color: var(--accent); }
+
+    .modal-title {
+      margin: 0 0 8px;
+      font-size: clamp(1.45rem, 3vw, 2.2rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+    }
+
+    .modal-sub {
+      color: var(--muted);
+      font-size: 0.92rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .modal-body {
+      padding: 16px 24px 26px;
+    }
+
+    .modal-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .modal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+      gap: 15px;
+    }
+
+    .item-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .item-card:hover,
+    .item-card:focus-visible {
+      transform: translateY(-3px);
+      border-color: rgba(244, 117, 33, 0.6);
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.4);
+      outline: none;
+    }
+
+    .item-play {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      background: rgba(11, 11, 15, 0.45);
+      opacity: 0;
+      transition: opacity 0.18s ease;
+      pointer-events: none;
+    }
+    .item-card:hover .item-play,
+    .item-card:focus-visible .item-play { opacity: 1; }
+
+    .item-play-circle {
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      background: var(--accent);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 6px 20px rgba(244, 117, 33, 0.5);
+    }
+    .item-play-circle svg { width: 18px; height: 18px; fill: #0b0b0f; margin-left: 2px; }
+
+    .item-ext {
+      margin-left: auto;
+      font-size: 0.72rem;
+      color: var(--subtle);
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 20px 36px;
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--subtle);
+    }
+    footer .footer-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    body.modal-open { overflow: hidden; }
+
+    @media (max-width: 640px) {
+      .topbar-inner { padding: 10px 14px; gap: 10px; }
+      .search-wrap { order: 3; flex: 1 1 100%; max-width: none; margin-left: 0; }
+      .search-kbd { display: none; }
+      .container { padding: 0 14px 48px; }
+      .hero { min-height: 240px; }
+      .hero-content { padding: 22px; }
+      .grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
+      .shelf { grid-auto-columns: minmax(190px, 72vw); gap: 12px; }
+      .modal-backdrop { padding: 10px 8px 24px; }
+      .modal-body { padding: 14px 14px 20px; }
+      .modal-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+      .modal-hero { padding: 20px 16px; min-height: 170px; }
+      footer .footer-inner { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button type="button" class="brand" id="brandHome" aria-label="Anime Vault home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        </span>
+        <span>Anime<span class="accent">Vault</span></span>
+      </button>
+
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+        </svg>
+        <input type="search" id="searchInput" class="search-input" placeholder="Search franchises, seasons, movies..." autocomplete="off" spellcheck="false" aria-label="Search anime">
+        <span class="search-kbd" id="searchKbd" aria-hidden="true">/</span>
+        <button type="button" id="searchClear" class="search-clear" aria-label="Clear search">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="heroSection" class="hero" hidden aria-label="Featured spotlight">
+      <img id="heroBg" class="hero-bg" src="" alt="" referrerpolicy="no-referrer">
+      <div class="hero-scrim"></div>
+      <div class="hero-content">
+        <span class="hero-kicker">Featured Franchise</span>
+        <h1 id="heroTitle" class="hero-title"></h1>
+        <p id="heroMeta" class="hero-meta"></p>
+        <div class="hero-actions">
+          <button type="button" id="heroOpenBtn" class="btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            Browse Seasons
+          </button>
+          <button type="button" id="heroNextBtn" class="btn-ghost">Next Spotlight</button>
+        </div>
+      </div>
+      <div id="heroDots" class="hero-dots" aria-label="Spotlight selector"></div>
+    </section>
+
+    <section class="controls" aria-label="Catalog filters">
+      <div class="pills" id="filterPills" role="tablist" aria-label="Filter catalog">
+        <button type="button" class="pill active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button type="button" class="pill" data-filter="Series" role="tab" aria-selected="false">Series</button>
+        <button type="button" class="pill" data-filter="Movie" role="tab" aria-selected="false">Movies</button>
+        <button type="button" class="pill" data-filter="Hindi Dub" role="tab" aria-selected="false">Hindi Dubbed</button>
+      </div>
+      <div class="stats" id="statsLabel">Loading catalog…</div>
+    </section>
+
+    <div id="loadingState">
+      <div class="skeleton-grid" aria-hidden="true">
+        <div class="skeleton-card"><div class="skeleton-thumb"></div><div class="skeleton-line"></div></div>
+        <div class="skeleton-card"><div class="skeleton-thumb"></div><div class="skeleton-line"></div></div>
+        <div class="skeleton-card"><div class="skeleton-thumb"></div><div class="skeleton-line"></div></div>
+        <div class="skeleton-card"><div class="skeleton-thumb"></div><div class="skeleton-line"></div></div>
+        <div class="skeleton-card"><div class="skeleton-thumb"></div><div class="skeleton-line"></div></div>
+        <div class="skeleton-card"><div class="skeleton-thumb"></div><div class="skeleton-line"></div></div>
+        <div class="skeleton-card"><div class="skeleton-thumb"></div><div class="skeleton-line"></div></div>
+        <div class="skeleton-card"><div class="skeleton-thumb"></div><div class="skeleton-line"></div></div>
+      </div>
+    </div>
+
+    <div id="errorState" class="state" hidden>
+      <h3>Could not load <code>data.json</code></h3>
+      <p id="errorMsg">Make sure <code>data.json</code> is in the same folder and serve this directory over HTTP (e.g. <code>python -m http.server</code>) or publish it with GitHub Pages.</p>
+      <button type="button" class="btn-primary" id="retryBtn">Retry</button>
+    </div>
+
+    <section id="featuredSection" hidden>
+      <div class="section-head">
+        <h2 class="section-title">Featured Franchises</h2>
+        <span class="section-sub">Swipe or scroll for top collections</span>
+      </div>
+      <div id="featuredShelf" class="shelf"></div>
+    </section>
+
+    <section id="catalogSection" hidden>
+      <div class="section-head">
+        <h2 class="section-title" id="catalogHeading">All Franchises</h2>
+        <span class="section-sub" id="catalogSub"></span>
+      </div>
+      <div id="franchiseGrid" class="grid"></div>
+      <div id="emptyState" class="state" hidden>
+        <h3>No matching anime found</h3>
+        <p>Try a different keyword or switch your active filter pill.</p>
+        <button type="button" class="btn-ghost" id="resetFiltersBtn">Reset Filters</button>
+      </div>
+      <div id="loadMoreWrap" class="load-more-wrap" hidden>
+        <button type="button" class="btn-ghost" id="loadMoreBtn">Load more franchises</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="modalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal" role="document">
+      <div class="modal-hero">
+        <img id="modalHeroImg" class="modal-hero-img" src="" alt="" referrerpolicy="no-referrer">
+        <div class="modal-hero-scrim"></div>
+        <button type="button" id="modalClose" class="modal-close" aria-label="Close franchise">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+        <div class="modal-head-content">
+          <button type="button" id="modalBack" class="modal-back">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            Back to Vault
+          </button>
+          <h2 id="modalTitle" class="modal-title"></h2>
+          <div id="modalSub" class="modal-sub"></div>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-toolbar">
+          <div class="pills" id="modalPills"></div>
+          <span class="stats" id="modalCountLabel"></span>
+        </div>
+        <div id="modalGrid" class="modal-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <span id="footerSummary">Anime Vault Directory</span>
+      <span id="footerUpdated"></span>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const BATCH_SIZE = 48;
+      const state = {
+        updated: "",
+        totalItems: 0,
+        franchises: [],
+        franchiseMap: new Map(),
+        featuredList: [],
+        spotlightIdx: 0,
+        spotlightTimer: null,
+        filter: "all",
+        query: "",
+        renderedCount: 0,
+        filtered: [],
+        activeFranchise: null,
+        modalFilter: "all",
+      };
+
+      const el = {
+        brandHome: document.getElementById("brandHome"),
+        searchInput: document.getElementById("searchInput"),
+        searchKbd: document.getElementById("searchKbd"),
+        searchClear: document.getElementById("searchClear"),
+        heroSection: document.getElementById("heroSection"),
+        heroBg: document.getElementById("heroBg"),
+        heroTitle: document.getElementById("heroTitle"),
+        heroMeta: document.getElementById("heroMeta"),
+        heroOpenBtn: document.getElementById("heroOpenBtn"),
+        heroNextBtn: document.getElementById("heroNextBtn"),
+        heroDots: document.getElementById("heroDots"),
+        filterPills: document.getElementById("filterPills"),
+        statsLabel: document.getElementById("statsLabel"),
+        loadingState: document.getElementById("loadingState"),
+        errorState: document.getElementById("errorState"),
+        errorMsg: document.getElementById("errorMsg"),
+        retryBtn: document.getElementById("retryBtn"),
+        featuredSection: document.getElementById("featuredSection"),
+        featuredShelf: document.getElementById("featuredShelf"),
+        catalogSection: document.getElementById("catalogSection"),
+        catalogHeading: document.getElementById("catalogHeading"),
+        catalogSub: document.getElementById("catalogSub"),
+        franchiseGrid: document.getElementById("franchiseGrid"),
+        emptyState: document.getElementById("emptyState"),
+        resetFiltersBtn: document.getElementById("resetFiltersBtn"),
+        loadMoreWrap: document.getElementById("loadMoreWrap"),
+        loadMoreBtn: document.getElementById("loadMoreBtn"),
+        modalBackdrop: document.getElementById("modalBackdrop"),
+        modalHeroImg: document.getElementById("modalHeroImg"),
+        modalClose: document.getElementById("modalClose"),
+        modalBack: document.getElementById("modalBack"),
+        modalTitle: document.getElementById("modalTitle"),
+        modalSub: document.getElementById("modalSub"),
+        modalPills: document.getElementById("modalPills"),
+        modalCountLabel: document.getElementById("modalCountLabel"),
+        modalGrid: document.getElementById("modalGrid"),
+        footerSummary: document.getElementById("footerSummary"),
+        footerUpdated: document.getElementById("footerUpdated"),
+      };
+
+      const safeUrl = (url) => {
+        if (!url || typeof url !== "string") return "";
+        try {
+          const parsed = new URL(url, window.location.href);
+          return parsed.protocol === "https:" || parsed.protocol === "http:" ? parsed.href : "";
+        } catch {
+          return "";
+        }
+      };
+
+      const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
+
+      const formatDate = (iso) => {
+        if (!iso) return "";
+        const d = new Date(iso);
+        if (Number.isNaN(d.getTime())) return iso;
+        return d.toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" });
+      };
+
+      const makePosterBox = (src, alt, fallbackText) => {
+        const box = document.createElement("div");
+        box.className = "poster-box";
+
+        const fb = document.createElement("div");
+        fb.className = "poster-fallback";
+        fb.textContent = fallbackText;
+        box.appendChild(fb);
+
+        const cleanSrc = safeUrl(src);
+        if (cleanSrc) {
+          const img = document.createElement("img");
+          img.src = cleanSrc;
+          img.alt = alt;
+          img.loading = "lazy";
+          img.decoding = "async";
+          img.referrerPolicy = "no-referrer";
+          fb.style.display = "none";
+          img.addEventListener("error", () => {
+            img.remove();
+            fb.style.display = "grid";
+          }, { once: true });
+          box.appendChild(img);
+        }
+
+        const grad = document.createElement("div");
+        grad.className = "poster-gradient";
+        box.appendChild(grad);
+        return box;
+      };
+
+      const itemMatchesFilter = (item, filter) => {
+        if (filter === "all") return true;
+        if (filter === "Series" || filter === "Movie") return item.type === filter;
+        if (filter === "Hindi Dub") return item.language === "Hindi Dub";
+        return true;
+      };
+
+      const franchiseStats = (franchise) => {
+        let series = 0;
+        let movies = 0;
+        let hindi = 0;
+        for (const item of franchise.items) {
+          if (item.type === "Movie") movies += 1;
+          else series += 1;
+          if (item.language === "Hindi Dub") hindi += 1;
+        }
+        return { series, movies, hindi, total: franchise.items.length };
+      };
+
+      const createFranchiseCard = (franchise, matchingItems) => {
+        const stats = franchise._stats;
+        const card = document.createElement("button");
+        card.type = "button";
+        card.className = "card";
+        card.setAttribute("aria-label", `Open ${franchise.title} (${matchingItems.length} titles)`);
+
+        const posterBox = makePosterBox(
+          matchingItems[0]?.poster || franchise.poster,
+          franchise.title,
+          franchise.title
+        );
+
+        const topBadge = document.createElement("span");
+        topBadge.className = franchise.featured ? "badge-top folder" : "badge-top";
+        topBadge.textContent = franchise.featured ? "Featured" : "Folder";
+        posterBox.appendChild(topBadge);
+
+        const countBadge = document.createElement("span");
+        countBadge.className = "badge-count";
+        countBadge.textContent = matchingItems.length === stats.total
+          ? plural(stats.total, "title")
+          : `${matchingItems.length} of ${stats.total}`;
+        posterBox.appendChild(countBadge);
+
+        const body = document.createElement("div");
+        body.className = "card-body";
+
+        const title = document.createElement("h3");
+        title.className = "card-title";
+        title.textContent = franchise.title;
+
+        const meta = document.createElement("div");
+        meta.className = "card-meta";
+
+        if (stats.series > 0) {
+          const t = document.createElement("span");
+          t.className = "tag tag-type";
+          t.textContent = plural(stats.series, "Series");
+          meta.appendChild(t);
+        }
+        if (stats.movies > 0) {
+          const t = document.createElement("span");
+          t.className = "tag tag-movie";
+          t.textContent = plural(stats.movies, "Movie");
+          meta.appendChild(t);
+        }
+        if (stats.hindi > 0) {
+          const t = document.createElement("span");
+          t.className = "tag tag-hindi";
+          t.textContent = "Hindi Dub";
+          meta.appendChild(t);
+        } else {
+          const t = document.createElement("span");
+          t.className = "tag tag-sub";
+          t.textContent = "Sub / Multi";
+          meta.appendChild(t);
+        }
+
+        body.appendChild(title);
+        body.appendChild(meta);
+        card.appendChild(posterBox);
+        card.appendChild(body);
+        card.addEventListener("click", () => openFranchise(franchise.id));
+        return card;
+      };
+
+      const renderHero = () => {
+        const list = state.featuredList;
+        if (!list.length) {
+          el.heroSection.hidden = true;
+          return;
+        }
+        const current = list[state.spotlightIdx % list.length];
+        const s = current._stats;
+        const parts = [];
+        if (s.series) parts.push(plural(s.series, "Series"));
+        if (s.movies) parts.push(plural(s.movies, "Movie"));
+        if (s.hindi) parts.push(`${s.hindi} Hindi Dub`);
+
+        el.heroTitle.textContent = current.title;
+        el.heroMeta.textContent = `${plural(s.total, "title")} inside this collection • ${parts.join(" • ")}`;
+        const bgUrl = safeUrl(current.poster);
+        if (bgUrl) {
+          el.heroBg.src = bgUrl;
+          el.heroBg.alt = current.title;
+        }
+        el.heroOpenBtn.onclick = () => openFranchise(current.id);
+
+        el.heroDots.replaceChildren();
+        list.forEach((f, idx) => {
+          const dot = document.createElement("button");
+          dot.type = "button";
+          dot.className = idx === state.spotlightIdx ? "hero-dot active" : "hero-dot";
+          dot.setAttribute("aria-label", `Spotlight ${f.title}`);
+          dot.addEventListener("click", () => {
+            state.spotlightIdx = idx;
+            renderHero();
+            restartSpotlightTimer();
+          });
+          el.heroDots.appendChild(dot);
+        });
+      };
+
+      const restartSpotlightTimer = () => {
+        if (state.spotlightTimer) clearInterval(state.spotlightTimer);
+        if (state.featuredList.length < 2) return;
+        state.spotlightTimer = setInterval(() => {
+          if (state.activeFranchise || state.query || state.filter !== "all") return;
+          state.spotlightIdx = (state.spotlightIdx + 1) % state.featuredList.length;
+          renderHero();
+        }, 7000);
+      };
+
+      const computeFiltered = () => {
+        const q = state.query.trim().toLowerCase();
+        const results = [];
+        let matchedTitles = 0;
+
+        for (const franchise of state.franchises) {
+          const franchiseMatchesText = !q || franchise.title.toLowerCase().includes(q);
+          const matchingItems = franchise.items.filter((item) => {
+            if (!itemMatchesFilter(item, state.filter)) return false;
+            if (!q || franchiseMatchesText) return true;
+            return item.title.toLowerCase().includes(q);
+          });
+          if (matchingItems.length > 0) {
+            results.push({ franchise, matchingItems });
+            matchedTitles += matchingItems.length;
+          }
+        }
+        return { results, matchedTitles };
+      };
+
+      const appendBatch = () => {
+        const frag = document.createDocumentFragment();
+        const next = state.filtered.slice(state.renderedCount, state.renderedCount + BATCH_SIZE);
+        for (const entry of next) {
+          frag.appendChild(createFranchiseCard(entry.franchise, entry.matchingItems));
+        }
+        el.franchiseGrid.appendChild(frag);
+        state.renderedCount += next.length;
+
+        const remaining = state.filtered.length - state.renderedCount;
+        if (remaining > 0) {
+          el.loadMoreWrap.hidden = false;
+          el.loadMoreBtn.textContent = `Load more (${remaining} remaining)`;
+        } else {
+          el.loadMoreWrap.hidden = true;
+        }
+      };
+
+      const renderCatalog = () => {
+        const isDefaultView = !state.query.trim() && state.filter === "all";
+        el.heroSection.hidden = !isDefaultView || state.featuredList.length === 0;
+        el.featuredSection.hidden = !isDefaultView || state.featuredList.length === 0;
+
+        const { results, matchedTitles } = computeFiltered();
+        state.filtered = results;
+        state.renderedCount = 0;
+        el.franchiseGrid.replaceChildren();
+
+        if (isDefaultView) {
+          el.catalogHeading.textContent = "All Franchises";
+          el.catalogSub.textContent = `${state.franchises.length} folders`;
+        } else if (state.query.trim()) {
+          el.catalogHeading.textContent = `Results for “${state.query.trim()}”`;
+          el.catalogSub.textContent = `${plural(results.length, "franchise")} • ${plural(matchedTitles, "title")}`;
+        } else {
+          const labelMap = { Series: "Series", Movie: "Movies", "Hindi Dub": "Hindi Dubbed" };
+          el.catalogHeading.textContent = labelMap[state.filter] || "Filtered";
+          el.catalogSub.textContent = `${plural(results.length, "franchise")} • ${plural(matchedTitles, "title")}`;
+        }
+
+        el.statsLabel.innerHTML = `<strong>${matchedTitles.toLocaleString()}</strong> titles in <strong>${results.length.toLocaleString()}</strong> franchises`;
+
+        if (results.length === 0) {
+          el.emptyState.hidden = false;
+          el.loadMoreWrap.hidden = true;
+        } else {
+          el.emptyState.hidden = true;
+          appendBatch();
+        }
+      };
+
+      const renderFeaturedShelf = () => {
+        const frag = document.createDocumentFragment();
+        for (const franchise of state.franchises) {
+          if (!franchise.featured) continue;
+          frag.appendChild(createFranchiseCard(franchise, franchise.items));
+        }
+        el.featuredShelf.replaceChildren(frag);
+      };
+
+      const renderModalItems = () => {
+        const franchise = state.activeFranchise;
+        if (!franchise) return;
+
+        const q = state.query.trim().toLowerCase();
+        const franchiseMatchesText = !q || franchise.title.toLowerCase().includes(q);
+        const items = franchise.items.filter((item) => {
+          if (state.modalFilter !== "all" && !itemMatchesFilter(item, state.modalFilter)) return false;
+          if (!q || franchiseMatchesText) return true;
+          return item.title.toLowerCase().includes(q);
+        });
+
+        el.modalCountLabel.innerHTML = `<strong>${items.length}</strong> of ${franchise.items.length} shown`;
+
+        const frag = document.createDocumentFragment();
+        for (const item of items) {
+          const href = safeUrl(item.url);
+          const link = document.createElement("a");
+          link.className = "item-card";
+          link.href = href || "#";
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+
+          const posterBox = makePosterBox(item.poster || franchise.poster, item.title, item.title);
+          const play = document.createElement("div");
+          play.className = "item-play";
+          play.innerHTML = '<div class="item-play-circle"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>';
+          posterBox.appendChild(play);
+
+          const body = document.createElement("div");
+          body.className = "card-body";
+
+          const title = document.createElement("h3");
+          title.className = "card-title";
+          title.textContent = item.title;
+
+          const meta = document.createElement("div");
+          meta.className = "card-meta";
+
+          const typeTag = document.createElement("span");
+          typeTag.className = item.type === "Movie" ? "tag tag-movie" : "tag tag-type";
+          typeTag.textContent = item.type;
+          meta.appendChild(typeTag);
+
+          const langTag = document.createElement("span");
+          langTag.className = item.language === "Hindi Dub" ? "tag tag-hindi" : "tag tag-sub";
+          langTag.textContent = item.language;
+          meta.appendChild(langTag);
+
+          const ext = document.createElement("span");
+          ext.className = "item-ext";
+          ext.textContent = "Open ↗";
+          meta.appendChild(ext);
+
+          body.appendChild(title);
+          body.appendChild(meta);
+          link.appendChild(posterBox);
+          link.appendChild(body);
+          frag.appendChild(link);
+        }
+
+        if (items.length === 0) {
+          const empty = document.createElement("div");
+          empty.className = "state";
+          empty.style.gridColumn = "1 / -1";
+          empty.style.padding = "32px 12px";
+          empty.textContent = "No seasons or movies match this filter.";
+          frag.appendChild(empty);
+        }
+
+        el.modalGrid.replaceChildren(frag);
+      };
+
+      const renderModalPills = (franchise) => {
+        const s = franchise._stats;
+        const options = [{ id: "all", label: `All (${s.total})` }];
+        if (s.series > 0) options.push({ id: "Series", label: `Series (${s.series})` });
+        if (s.movies > 0) options.push({ id: "Movie", label: `Movies (${s.movies})` });
+        if (s.hindi > 0 && s.hindi < s.total) options.push({ id: "Hindi Dub", label: `Hindi Dub (${s.hindi})` });
+
+        el.modalPills.replaceChildren();
+        for (const opt of options) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = opt.id === state.modalFilter ? "pill active" : "pill";
+          btn.textContent = opt.label;
+          btn.addEventListener("click", () => {
+            state.modalFilter = opt.id;
+            for (const child of el.modalPills.children) child.classList.remove("active");
+            btn.classList.add("active");
+            renderModalItems();
+          });
+          el.modalPills.appendChild(btn);
+        }
+      };
+
+      const openFranchise = (id, pushHash = true) => {
+        const franchise = state.franchiseMap.get(id);
+        if (!franchise) return;
+        state.activeFranchise = franchise;
+        state.modalFilter = state.filter;
+
+        // Ensure chosen modal filter exists for this franchise
+        const s = franchise._stats;
+        if (
+          (state.modalFilter === "Series" && s.series === 0) ||
+          (state.modalFilter === "Movie" && s.movies === 0) ||
+          (state.modalFilter === "Hindi Dub" && s.hindi === 0)
+        ) {
+          state.modalFilter = "all";
+        }
+
+        el.modalTitle.textContent = franchise.title;
+        const imgUrl = safeUrl(franchise.poster);
+        el.modalHeroImg.src = imgUrl || "";
+        el.modalHeroImg.style.display = imgUrl ? "block" : "none";
+
+        el.modalSub.replaceChildren();
+        const addChip = (text) => {
+          const sp = document.createElement("span");
+          sp.textContent = text;
+          el.modalSub.appendChild(sp);
+        };
+        addChip(plural(s.total, "title"));
+        if (s.series) addChip(`• ${plural(s.series, "Series")}`);
+        if (s.movies) addChip(`• ${plural(s.movies, "Movie")}`);
+        if (s.hindi) addChip(`• ${s.hindi} Hindi Dub`);
+
+        renderModalPills(franchise);
+        renderModalItems();
+
+        el.modalBackdrop.classList.add("open");
+        el.modalBackdrop.scrollTop = 0;
+        document.body.classList.add("modal-open");
+        el.modalClose.focus({ preventScroll: true });
+
+        if (pushHash) {
+          const nextHash = `#franchise=${encodeURIComponent(id)}`;
+          if (window.location.hash !== nextHash) {
+            history.pushState(null, "", nextHash);
+          }
+        }
+      };
+
+      const closeModal = (updateHash = true) => {
+        if (!state.activeFranchise) return;
+        state.activeFranchise = null;
+        el.modalBackdrop.classList.remove("open");
+        document.body.classList.remove("modal-open");
+        if (updateHash && window.location.hash.startsWith("#franchise=")) {
+          history.pushState(null, "", window.location.pathname + window.location.search);
+        }
+      };
+
+      const syncHash = () => {
+        const hash = window.location.hash;
+        if (hash.startsWith("#franchise=")) {
+          const id = decodeURIComponent(hash.slice("#franchise=".length));
+          if (state.franchiseMap.has(id)) {
+            openFranchise(id, false);
+            return;
+          }
+        }
+        closeModal(false);
+      };
+
+      const setFilter = (filter) => {
+        state.filter = filter;
+        for (const pill of el.filterPills.querySelectorAll(".pill")) {
+          const active = pill.dataset.filter === filter;
+          pill.classList.toggle("active", active);
+          pill.setAttribute("aria-selected", active ? "true" : "false");
+        }
+        renderCatalog();
+      };
+
+      const loadCatalog = async () => {
+        el.loadingState.hidden = false;
+        el.errorState.hidden = true;
+        el.featuredSection.hidden = true;
+        el.catalogSection.hidden = true;
+
+        try {
+          const response = await fetch("data.json", { cache: "no-cache" });
+          if (!response.ok) throw new Error(`HTTP ${response.status} loading data.json`);
+          const data = await response.json();
+
+          const franchises = Array.isArray(data.franchises) ? data.franchises : [];
+          state.updated = data.updated || "";
+          state.totalItems = Number(data.items) || franchises.reduce((acc, f) => acc + (f.items?.length || 0), 0);
+          state.franchiseMap.clear();
+          state.franchises = franchises.map((f) => {
+            const enriched = { ...f, items: Array.isArray(f.items) ? f.items : [] };
+            enriched._stats = franchiseStats(enriched);
+            state.franchiseMap.set(enriched.id, enriched);
+            return enriched;
+          });
+          state.featuredList = state.franchises.filter((f) => f.featured && f.poster).slice(0, 7);
+
+          el.loadingState.hidden = true;
+          el.catalogSection.hidden = false;
+          el.footerSummary.textContent = `Anime Vault • ${state.totalItems.toLocaleString()} titles across ${state.franchises.length.toLocaleString()} franchises`;
+          el.footerUpdated.textContent = state.updated ? `Catalog updated ${formatDate(state.updated)}` : "";
+
+          renderFeaturedShelf();
+          renderHero();
+          renderCatalog();
+          restartSpotlightTimer();
+          syncHash();
+        } catch (err) {
+          el.loadingState.hidden = true;
+          el.errorState.hidden = false;
+          el.statsLabel.textContent = "Offline";
+          if (window.location.protocol === "file:") {
+            el.errorMsg.innerHTML = 'Your browser blocked loading <code>data.json</code> from a local <code>file://</code> path. Run <code>python -m http.server 8000</code> in this folder and visit <code>http://localhost:8000</code>, or open the site on GitHub Pages.';
+          } else {
+            el.errorMsg.textContent = err instanceof Error ? err.message : "Failed to fetch data.json.";
+          }
+        }
+      };
+
+      // Infinite scroll sentinel via IntersectionObserver
+      if ("IntersectionObserver" in window) {
+        const io = new IntersectionObserver((entries) => {
+          if (entries.some((e) => e.isIntersecting) && state.renderedCount < state.filtered.length) {
+            appendBatch();
+          }
+        }, { rootMargin: "420px" });
+        io.observe(el.loadMoreWrap);
+      }
+
+      // Wire events
+      let searchTimer = null;
+      const updateSearchUI = () => {
+        const hasVal = el.searchInput.value.length > 0;
+        el.searchClear.classList.toggle("visible", hasVal);
+        el.searchKbd.style.display = hasVal ? "none" : "";
+      };
+
+      el.searchInput.addEventListener("input", () => {
+        updateSearchUI();
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(() => {
+          state.query = el.searchInput.value;
+          renderCatalog();
+          if (state.activeFranchise) renderModalItems();
+        }, 90);
+      });
+
+      el.searchClear.addEventListener("click", () => {
+        el.searchInput.value = "";
+        state.query = "";
+        updateSearchUI();
+        renderCatalog();
+        el.searchInput.focus();
+      });
+
+      el.filterPills.addEventListener("click", (e) => {
+        const btn = e.target.closest(".pill");
+        if (!btn || !btn.dataset.filter) return;
+        setFilter(btn.dataset.filter);
+      });
+
+      el.brandHome.addEventListener("click", () => {
+        el.searchInput.value = "";
+        state.query = "";
+        updateSearchUI();
+        closeModal();
+        setFilter("all");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      el.resetFiltersBtn.addEventListener("click", () => {
+        el.searchInput.value = "";
+        state.query = "";
+        updateSearchUI();
+        setFilter("all");
+      });
+
+      el.heroNextBtn.addEventListener("click", () => {
+        if (!state.featuredList.length) return;
+        state.spotlightIdx = (state.spotlightIdx + 1) % state.featuredList.length;
+        renderHero();
+        restartSpotlightTimer();
+      });
+
+      el.loadMoreBtn.addEventListener("click", appendBatch);
+      el.retryBtn.addEventListener("click", loadCatalog);
+      el.modalClose.addEventListener("click", () => closeModal());
+      el.modalBack.addEventListener("click", () => closeModal());
+      el.modalBackdrop.addEventListener("click", (e) => {
+        if (e.target === el.modalBackdrop) closeModal();
+      });
+
+      window.addEventListener("popstate", syncHash);
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && state.activeFranchise) {
+          closeModal();
+        } else if (e.key === "/" && document.activeElement !== el.searchInput && !state.activeFranchise) {
+          e.preventDefault();
+          el.searchInput.focus();
+        }
+      });
+
+      loadCatalog();
+    })();
+  </script>
+</body>
+</html>
