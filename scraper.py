@@ -433,9 +433,14 @@ def slugify_id(text: str) -> str:
     return text or "show"
 
 
-def build_catalog(pairs: list[tuple[str, str]], existing_episodes: dict[str, list[dict]] | None = None) -> dict:
+def build_catalog(
+    pairs: list[tuple[str, str]],
+    existing_episodes: dict[str, list[dict]] | None = None,
+    existing_archives: dict[str, str] | None = None,
+) -> dict:
     """pairs are (url, poster) already deduped, first poster wins."""
     existing_episodes = existing_episodes or {}
+    existing_archives = existing_archives or {}
     entries = []
     for url, poster in pairs:
         slug = slug_of(url)
@@ -447,6 +452,7 @@ def build_catalog(pairs: list[tuple[str, str]], existing_episodes: dict[str, lis
         meta["poster"] = poster or ""
         meta["slug"] = slug
         meta["episodes"] = existing_episodes.get(norm_url, [])
+        meta["archive_url"] = existing_archives.get(norm_url, "")
         entries.append(meta)
 
     assign_franchises(entries)
@@ -481,6 +487,7 @@ def build_catalog(pairs: list[tuple[str, str]], existing_episodes: dict[str, lis
                         "poster": e["poster"],
                         "type": e["type"],
                         "language": e["language"],
+                        **({"archive_url": e["archive_url"]} if e.get("archive_url") else {}),
                         **({"episodes": e["episodes"]} if e.get("episodes") else {}),
                     }
                     for e in items
@@ -604,9 +611,12 @@ def merge_pairs(existing: list[tuple[str, str]], fresh: list[tuple[str, str]]) -
     return merged, added
 
 
-def flatten_with_episodes(catalog: dict) -> tuple[list[tuple[str, str]], dict[str, list[dict]]]:
+def flatten_with_episodes(
+    catalog: dict,
+) -> tuple[list[tuple[str, str]], dict[str, list[dict]], dict[str, str]]:
     pairs = []
     episodes_map: dict[str, list[dict]] = {}
+    archives_map: dict[str, str] = {}
     seen = set()
     for franchise in catalog.get("franchises", []):
         for item in franchise.get("items", []):
@@ -618,7 +628,10 @@ def flatten_with_episodes(catalog: dict) -> tuple[list[tuple[str, str]], dict[st
             eps = item.get("episodes")
             if isinstance(eps, list) and eps:
                 episodes_map[url] = eps
-    return pairs, episodes_map
+            arch = (item.get("archive_url") or "").strip()
+            if arch:
+                archives_map[url] = arch
+    return pairs, episodes_map, archives_map
 
 
 def _clean_text(text: str) -> str:
@@ -794,8 +807,12 @@ def find_archive_candidates(html: str, base_url: str = "") -> list[str]:
     return [href for _, href in candidates]
 
 
-def scrape_season_episodes(session, season_url: str, timeout: int = 25) -> list[dict]:
-    """2-level deep scrape: season page -> archive page (or inline episodes)."""
+def scrape_season_episodes(session, season_url: str, timeout: int = 25) -> tuple[list[dict], str]:
+    """2-level deep scrape: returns (episodes, archive_url).
+
+    archive_url is the animetoonhindi.com/archives/<id> hub when available,
+    otherwise the season_url itself for inline episode pages.
+    """
     resp = session.get(season_url, timeout=timeout)
     resp.raise_for_status()
     season_html = resp.text
@@ -807,12 +824,13 @@ def scrape_season_episodes(session, season_url: str, timeout: int = 25) -> list[
             aresp.raise_for_status()
             eps = parse_archive_episodes(aresp.text, archive_url)
             if eps:
-                return eps
+                return eps, archive_url
         except Exception:
             continue
 
     # Fallback: parse inline Episode blocks directly from the season page.
-    return parse_inline_episodes(season_html, season_url)
+    eps = parse_inline_episodes(season_html, season_url)
+    return eps, (season_url if eps else "")
 
 
 def enrich_catalog_episodes(
@@ -849,14 +867,14 @@ def enrich_catalog_episodes(
 
     print(f"enriching {len(targets)} season pages with {workers} workers...")
 
-    def worker(item: dict) -> tuple[dict, list[dict], str | None]:
+    def worker(item: dict) -> tuple[dict, list[dict], str, str | None]:
         sess = requests.Session()
         sess.headers.update({"User-Agent": USER_AGENT})
         try:
-            eps = scrape_season_episodes(sess, item["url"])
-            return item, eps, None
+            eps, archive_url = scrape_season_episodes(sess, item["url"])
+            return item, eps, archive_url, None
         except Exception as exc:
-            return item, [], str(exc)
+            return item, [], "", str(exc)
 
     enriched = 0
     failed = 0
@@ -865,11 +883,13 @@ def enrich_catalog_episodes(
         futures = [pool.submit(worker, item) for item in targets]
         for fut in as_completed(futures):
             completed += 1
-            item, eps, err = fut.result()
+            item, eps, archive_url, err = fut.result()
             if err:
                 failed += 1
             elif eps:
                 item["episodes"] = eps
+                if archive_url:
+                    item["archive_url"] = archive_url
                 enriched += 1
             if completed % 25 == 0 or completed == len(targets):
                 print(f"  progress {completed}/{len(targets)} | enriched={enriched} | empty={completed - enriched - failed} | failed={failed}")
@@ -889,9 +909,10 @@ def update_from_web(
     import requests
 
     existing_episodes: dict[str, list[dict]] = {}
+    existing_archives: dict[str, str] = {}
     if data_path.exists():
         catalog = json.loads(data_path.read_text(encoding="utf-8"))
-        existing, existing_episodes = flatten_with_episodes(catalog)
+        existing, existing_episodes, existing_archives = flatten_with_episodes(catalog)
     elif CSV_PATH.exists():
         catalog = None
         existing = read_csv_pairs(CSV_PATH)
@@ -909,7 +930,7 @@ def update_from_web(
     if fresh:
         merged, added = merge_pairs(existing, fresh)
         if added > 0 or catalog is None:
-            catalog = build_catalog(merged, existing_episodes)
+            catalog = build_catalog(merged, existing_episodes, existing_archives)
             write_catalog(catalog, data_path)
             print(f"added {added} items; catalog now has {catalog['items']} items")
         else:
