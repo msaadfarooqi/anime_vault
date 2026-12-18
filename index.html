@@ -1526,12 +1526,17 @@
         el.modalBackdrop.scrollTop = 0;
       };
 
-      const resolveEpisodeHref = (epUrl, hubUrl, seasonUrl) => {
+      const resolveEpisodeHref = (epUrl, hubUrl, seasonUrl, epLabel) => {
         const low = (epUrl || "").toLowerCase();
-        if (low.includes("/zipper/") || low.includes("/linker/")) {
-          return safeUrl(hubUrl || seasonUrl || epUrl);
+        const target = (low.includes("/zipper/") || low.includes("/linker/"))
+          ? safeUrl(hubUrl || seasonUrl || epUrl)
+          : safeUrl(epUrl || hubUrl || seasonUrl);
+        if (!target) return "";
+        if (seasonUrl && target === seasonUrl && epLabel) {
+          const base = target.split("#")[0];
+          return `${base}#:~:text=${encodeURIComponent(epLabel.trim())}`;
         }
-        return safeUrl(epUrl || hubUrl || seasonUrl);
+        return target;
       };
 
       const openSeasonEpisodes = (item) => {
@@ -1551,7 +1556,7 @@
         el.epBannerTitle.textContent = `${plural(eps.length, "Episode")} ready — ${hubHost}`;
         el.epBannerSub.textContent = isArchiveHub
           ? "Direct /zipper/ links require their host referer. Clicking any episode opens the working Episode Hub cleanly."
-          : "Every episode is listed below. Clicking any episode opens the Season Page cleanly.";
+          : "Opens the episode directly on the source page — click WatchMultQuality to stream/download.";
 
         el.epHubBtn.href = hubUrl || "#";
         el.epHubBtn.textContent = `Open Episode Hub (${hubHost}) ↗`;
@@ -1562,7 +1567,8 @@
 
         const frag = document.createDocumentFragment();
         eps.forEach((ep, idx) => {
-          const href = resolveEpisodeHref(ep.url, hubUrl, seasonUrl);
+          const parts = formatEpisodeParts(ep.name, idx);
+          const href = resolveEpisodeHref(ep.url, hubUrl, seasonUrl, parts.label);
           if (!href) return;
           const btn = document.createElement("a");
           btn.className = "ep-btn";
@@ -1577,7 +1583,6 @@
 
           const textWrap = document.createElement("span");
           textWrap.className = "ep-text";
-          const parts = formatEpisodeParts(ep.name, idx);
           const label = document.createElement("span");
           label.className = "ep-label";
           label.textContent = parts.label;
