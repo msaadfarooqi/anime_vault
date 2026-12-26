@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-25T05:04:08Z",
-  "items": 1973,
+  "updated": "2026-12-26T05:01:56Z",
+  "items": 2003,
   "franchises": [
     {
       "id": "naruto-and-shippuden",
       "title": "Naruto & Shippuden",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/08/Naruto-Season-1.jpg",
       "featured": true,
-      "count": 34,
+      "count": 35,
       "items": [
         {
           "title": "Naruto — Season 1",
@@ -2820,6 +2820,13 @@
               "url": "https://animetoonhindi.com/zipper/?url=BQbdIrl%2BX54Kv6QQWanYWy7j5%2BL%2FZO0m43G%2FQ41%2BxxKJhZggnYuI1kzuaRMptL2ZYAAHDSB8qLTFaLC1XLwy%2FfKipExkAgGFtHz1eJmmfoGA9a0%3D"
             }
           ]
+        },
+        {
+          "title": "Naruto Shippuden — Season 19",
+          "url": "https://rareanimes.mov/naruto-shippuden-season-19-episodes-hindi-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/Naruto-Shippuden-Season-19-–-Episodes-Hindi-Dubbed-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
         },
         {
           "title": "Boruto Naruto Next Generations",
@@ -9483,7 +9490,7 @@
       "title": "Dragon Ball",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/09/dbs2.jpg",
       "featured": true,
-      "count": 56,
+      "count": 57,
       "items": [
         {
           "title": "Dragon Ball — Season 2 (1986)",
@@ -12332,6 +12339,13 @@
           ]
         },
         {
+          "title": "Dragon Ball Super Beerus Remake",
+          "url": "https://rareanimes.mov/dragon-ball-super-beerus-remake-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/Dragon-Ball-Super-Beerus-REMAKE-Hindi-Subbed-Episodes-Download-HD.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
           "title": "Dragon Ball Super India Announcement",
           "url": "https://www.rareanimes.foo/dragon-ball-super-india-announcement/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/05/Dragon-Ball-Super-on-Cartoon-Network-India.jpg",
@@ -13041,7 +13055,7 @@
       "title": "Doraemon",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2019/02/Doraemon_1-1320x742.jpg",
       "featured": true,
-      "count": 65,
+      "count": 67,
       "items": [
         {
           "title": "Doraemon — Season 1",
@@ -16932,6 +16946,13 @@
           "language": "Hindi Dub"
         },
         {
+          "title": "Doraemon Christmas Connection Special (1979)",
+          "url": "https://rareanimes.mov/doraemon-1979-christmas-connection-special-episode-hindi-tamil-telugu-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/Doraemon-1979-Christmas-Connection-–-Special-Episode-Hindi-Tamil-Telugu-Dubbed-Download-HD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
           "title": "Doraemon Kali Khopdi Ka Khazana Special",
           "url": "https://www.rareanimes.foo/doraemon-kali-khopdi-ka-khazana-hindi-special-episode-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/10/Doraemon-Kali-Khopdi-Ka-Khazana-Hindi-Special-Episode-Download-1320x742.png",
@@ -16942,6 +16963,13 @@
           "title": "Doraemon Santa Mail Special (1996)",
           "url": "https://www.rareanimes.foo/doraemon-1996-santa-mail-special-episode-hindi-tamil-telugu-dubbed-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Doraemon-1996-Santa-Mail-–-Special-Episode-Hindi-Tamil-Telugu-Dubbed-Download-HD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Doraemon Santa Mail Special (1996)",
+          "url": "https://rareanimes.mov/doraemon-1996-santa-mail-special-episode-hindi-tamil-telugu-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/Doraemon-1996-Santa-Mail-–-Special-Episode-Hindi-Tamil-Telugu-Dubbed-Download-HD.png",
           "type": "Series",
           "language": "Hindi Dub"
         },
@@ -31613,6 +31641,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/01/Power-Rangers-Dino-Fury-1-Season-28-2021-Hindi-Download-HD.jpg",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://www.rareanimes.foo/power-rangers-dino-fury-1-season-28-2021-hindi-download-hd/",
           "episodes": [
             {
               "name": "Episode 01 – Destination Dinohenge Hindi",
@@ -31702,8 +31731,7 @@
               "name": "Episode 22 – Secret Santa Hindi",
               "url": "https://animetoonhindi.com/zipper/?url=T12iVPWf8%2BdxO5VCajsIt2Oh9N4pMbXlW9xVOFPN6jcQpQYnc8H88mJ3ne7OEhEnBsPGZmVXyLkpknkySVdCbmPfE9hY3A%3D%3D"
             }
-          ],
-          "archive_url": "https://www.rareanimes.foo/power-rangers-dino-fury-1-season-28-2021-hindi-download-hd/"
+          ]
         },
         {
           "title": "Power Rangers Dino Fury 2 — Season 29 (2022)",
@@ -31711,6 +31739,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/02/Power-Rangers-Dino-Fury-2-Season-29-2022-Hindi-Download-HD-2048x1152.jpg",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://www.rareanimes.foo/power-rangers-dino-fury-2-season-29-2022-hindi-download-hd/",
           "episodes": [
             {
               "name": "Episode 01 – Numero Uno Hindi",
@@ -31800,8 +31829,7 @@
               "name": "Episode 22 – The Nemesis Hindi",
               "url": "https://animetoonhindi.com/zipper/?url=UI3MptIlLbpBoFoyosG9DsRSmsbzhYWJQ02enNmOYTnIOxzwaqsqvsHdaILybFrUnPavAz81xl8vNBn8egjMMG8D3%2ByCyA%3D%3D"
             }
-          ],
-          "archive_url": "https://www.rareanimes.foo/power-rangers-dino-fury-2-season-29-2022-hindi-download-hd/"
+          ]
         },
         {
           "title": "Power Rangers Dino Super Charge — Season 23 (2016)",
@@ -31809,6 +31837,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2018/03/Power-Rangers-Season-23-Dino-Super-Charge-Hindi-Episodes-Download-360p-480p-720p-HD.jpg",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://www.rareanimes.foo/power-rangers-dino-super-charge-season-23-2016-hindi-download-hd/",
           "episodes": [
             {
               "name": "Episode 01 – When Evil Stirs Hindi",
@@ -31898,8 +31927,7 @@
               "name": "Episode 22 – Here Comes Heximas Hindi",
               "url": "https://animetoonhindi.com/zipper/?url=8rhnjN6XyZi3toA%2BP11wJD3TptHV8u7AH69mzJmhnXQlcPFNr5rNnBQ6zJFj5aIzv%2B%2B7e19xBmue3ovTrI1S1lcG8x8G4g%3D%3D"
             }
-          ],
-          "archive_url": "https://www.rareanimes.foo/power-rangers-dino-super-charge-season-23-2016-hindi-download-hd/"
+          ]
         },
         {
           "title": "Power Rangers Dino Thunder — Season 12 (2004)",
@@ -31907,6 +31935,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2018/01/Power-Rangers-Season-12-Dino-Thunder-Hindi-Dubbed-Episodes-Download-720p-HD.jpg",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://www.rareanimes.foo/power-rangers-dino-thunder-season-12-2004-hindi-download-hd/",
           "episodes": [
             {
               "name": "Episode 01 – Day of the Dino (1)",
@@ -32060,8 +32089,7 @@
               "name": "Episode 38 – Thunder Struck (2) – Season Finale",
               "url": "https://animetoonhindi.com/zipper/?url=56kI3HzH1K%2BBy%2Bp8A1HANUb8rD%2B%2FMFYGyhmwMu4bxz5dQ014860d8ZgkWP%2BD2c3jxgSNciJ%2F1Fqe5D225mplfH3lNS09Ew%3D%3D"
             }
-          ],
-          "archive_url": "https://www.rareanimes.foo/power-rangers-dino-thunder-season-12-2004-hindi-download-hd/"
+          ]
         },
         {
           "title": "Power Rangers in Space — Season 6 (1998)",
@@ -32069,6 +32097,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/03/Power-Rangers-Season-6-in-Space-Hindi-Episodes-Download-HD.jpg",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://www.rareanimes.foo/power-rangers-in-space-season-6-1998-hindi-download-hd/",
           "episodes": [
             {
               "name": "Episode 01 – From Out of Nowhere (1) Hindi",
@@ -32234,8 +32263,7 @@
               "name": "Episode 43 – Countdown to Destruction (2) Hindi",
               "url": "https://animetoonhindi.com/zipper/?url=kk0yvF2Ej709WehGDTexziE2MDKSNgajlXqaoUUwGtcLmUoCVrtjR6oYpxAPVF7ZqhB%2FZvOwaPD0WRP1VZE7Cejwl8Lzng%3D%3D"
             }
-          ],
-          "archive_url": "https://www.rareanimes.foo/power-rangers-in-space-season-6-1998-hindi-download-hd/"
+          ]
         },
         {
           "title": "Power Rangers Jungle Fury — Season 16 (2008)",
@@ -32243,6 +32271,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2018/08/Power-Rangers-Season-16-Jungle-Fury-Hindi-Dubbed-Episodes-HQ-990x556.jpg",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://www.rareanimes.foo/power-rangers-jungle-fury-season-16-2008-hindi-download-hd/",
           "episodes": [
             {
               "name": "Episode 01 – Welcome to the Jungle (1) Hindi",
@@ -32372,8 +32401,7 @@
               "name": "Episode 32 – Now the Final Fury Hindi",
               "url": "https://animetoonhindi.com/zipper/?url=krQJ56t9BINL1gNfRp%2FvUu7e9t%2BaBGsOgqqSzIL%2BxpjLoda14ohzW0JUVoAfbNmrjqTT3o0WLv%2FFUI9EJchBnGaeY24W7A%3D%3D"
             }
-          ],
-          "archive_url": "https://www.rareanimes.foo/power-rangers-jungle-fury-season-16-2008-hindi-download-hd/"
+          ]
         },
         {
           "title": "Power Rangers Lightspeed Rescue — Season 8 (2000)",
@@ -32381,6 +32409,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2019/10/power_rangers_lightspeed_rescue_w___bay_background_by_thepeopleslima_d7q3kb8-fullview-990x556.jpg",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://www.rareanimes.foo/power-rangers-lightspeed-rescue-season-8-2000-hindi-download-hd/",
           "episodes": [
             {
               "name": "Episode 01 – Operation Lightspeed Hindi",
@@ -32542,8 +32571,7 @@
               "name": "Episode 40 – The Fate of Lightspeed (2) Hindi",
               "url": "https://animetoonhindi.com/zipper/?url=nipEEpntTzhd0202jaIVZVIhQct4boLiydiYLNyDZ2mj62Fn3uMArxr3iEdxN0Jx83cx9DFCU2aioNadPIWVAExaGlrlpg%3D%3D"
             }
-          ],
-          "archive_url": "https://www.rareanimes.foo/power-rangers-lightspeed-rescue-season-8-2000-hindi-download-hd/"
+          ]
         },
         {
           "title": "Power Rangers Lost Galaxy — Season 7 (1999)",
@@ -32551,6 +32579,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/03/Power-Rangers-Season-7-Lost-Galaxy-Hindi-Episodes-Download-360p-480p.jpg",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://www.rareanimes.foo/power-rangers-lost-galaxy-season-7-1999-hindi-download-hd/",
           "episodes": [
             {
               "name": "Episode 01 – Quasar Quest (1) Hindi",
@@ -32732,64 +32761,1039 @@
               "name": "Episode 45 – Journey’s End (3) Hindi",
               "url": "https://animetoonhindi.com/zipper/?url=FEWu7gmT5p3FbHvFLNoymjDUQrdBItgWpV4gSZdTRvNDiGgcA2kB3g2oq05iO7tq3lh4FoPudHYLSbfUb1%2BWDnAwscpgYQ%3D%3D"
             }
-          ],
-          "archive_url": "https://www.rareanimes.foo/power-rangers-lost-galaxy-season-7-1999-hindi-download-hd/"
+          ]
         },
         {
           "title": "Power Rangers Megaforce — Season 20 (2013)",
           "url": "https://www.rareanimes.foo/power-rangers-megaforce-season-20-2013-hindi-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/03/Power-Rangers-Season-20-Megaforce-Hindi-Episodes-Download-360p-480p-720p-HD-990x556.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
+          "language": "Hindi Dub",
+          "episodes": [
+            {
+              "name": "Episode 01 – Mega Mission Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=R0PSLEQMqpLVXjW5NzR22Op7nn%2Ftvc6cEz5hhZdpP1E5T5vWXJIIehpQs1es5BXe9r8EVFdN1tRVvvQzPv9FeyYGM3VgwQ%3D%3D"
+            },
+            {
+              "name": "Episode 02 – He Blasted Me with Science Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=Pki%2Bvuei90jSpuI1gJ0rRq3Gohaau4fuk83j%2FMiCQK65jgGIJaT%2BsYhy9A8zGYyBSGFteTtqyzU7sWjM17gwiukuIMWnOg%3D%3D"
+            },
+            {
+              "name": "Episode 03 – Going Viral Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=Th%2FKNbF9kdCoF%2FAIrRJlTDtX%2F11Gr3afl8cKcmWBM7rtruaAL9GBZLpJmC8v9KIkWuzZjNiAK1v8icbBmZ36Fd1NZ11h4A%3D%3D"
+            },
+            {
+              "name": "Episode 04 – Stranger Ranger Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=4tHQyMnArtEhK8xDck73rcrzOag%2FSADJw%2Fvzn2Bw8D5oaEkEmU5BuOJZnXkchhrYBch8tu%2FD4nAZfJHGk8hNEB2%2BkuPWvQ%3D%3D"
+            },
+            {
+              "name": "Episode 05 – United We Stand Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=cF7gClBrs8PJhjom1SrgU1VEcAWUVmC5gcOT391CMKSZqpYUKY6INndRfPmPLYM55YT%2BNAR3sQw%2B2Y1gQra262nU61aMnQ%3D%3D"
+            },
+            {
+              "name": "Episode 06 – Harmony and Dizchord Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=YYupSMaoyRH9YqnK%2Bu%2F0ZLckq8IsQxAB7rNH0TxIlYCFfAqnHCZDWzycp3QidQrG3KU0Mr%2FgXbZF6vgVqL46P79wT2ILvA%3D%3D"
+            },
+            {
+              "name": "Episode 07 – Who’s Crying Now? Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=Czlp2hDHTCbSwLCYNM7Ry9V%2Fh9ckxP6qO1Q7TkSJPAhWm10oLKYbLVy5NvPHqvf6s%2FXUj8wXDUqVYRhmNpYZeTMlBSEILQ%3D%3D"
+            },
+            {
+              "name": "Episode 08 – Robo Knight Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=79%2B%2F20szx3OKJefGF85z5mjXl%2BfgWYbY7QIHagWRBp9O3LxWKvpMfOmpHj68Zj1REFmR7JsXtlBupaE4fQcfQKpP5%2BB76A%3D%3D"
+            },
+            {
+              "name": "Episode 09 – Prince Takes Knight Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=OADJZZTVgYzL%2BLj%2BaeGoifFlWq1AYofsi%2FKUvvrh9D2zKE7c5rTVxif%2BNbHSyW%2BESwa2vfzk3g%2FnzZFx9HdyULeCOuOi8w%3D%3D"
+            },
+            {
+              "name": "Episode 10 – Man and Machine Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=W7kFEcUxvCsGtfBUUA%2FVfoP9QNA2RNONI6yEAbJw1B4RyW4TYlyNPwqZ9jIoNJwIrgRlNzLpiJWycPRxIePtNXnRyQsv1A%3D%3D"
+            },
+            {
+              "name": "Episode 11 – Ultra Power Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=IvEqkvtpNY6gwp%2F5PxehC%2BrjdO9ISXyxaafjicgSY%2FzWuuSSEDUrtOzKrDwWwqsUPHxXbtMRjee2dMOvRpaOC2nl4wmSfA%3D%3D"
+            },
+            {
+              "name": "Episode 12 – Last Laugh Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=wtJCIdH5ZLNV4Ql0s%2FWyT7tBG0N6hvCDaQHtNe2CoOJ3tsQr8eOhXuMwu%2FQlM4n4OWuitwtzcqYw30P4IgGesBjAlruYxw%3D%3D"
+            },
+            {
+              "name": "Episode 13 – Dream Snatcher Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=Z0sG9nY7Od6CmnVopnkwKYVg4pkkBHpjJxC1eaL8gBzE69yNAtYUMM5BHBXi0rCYpgbOjQdtrydUvJQNsTs3gxuukkho5w%3D%3D"
+            },
+            {
+              "name": "Episode 14 – Gosei Ultimate Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=R2nQ1IGFO8D2s%2Fnd%2FUT2TyXb9SoUsig%2B8Q4GQG03lNqmWwWqX%2BButizb0DCdi76fonR3Om2mtmGMt7VEho%2Frub6e5ai8cA%3D%3D"
+            },
+            {
+              "name": "Episode 15 – Raising Spirits Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=ZTsnkQzTcDV4IPRBzPyv8vgsv0khN%2FnfwMc1tfOcX8UVcwIOFeaNWwU0IpCaJ1IC3PU2eGNvrGbmjzNoxNxiuMX2zqVJGw%3D%3D"
+            },
+            {
+              "name": "Episode 16 – The Human Factor Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=fb3yBtoKYYo9oMEb2oWEurdJbtVEoxQuq4mAnwA3bm24OXVJ3OOhxlOWa5wOvO%2BXPk4cgBIK2HDq9QM7xcZroy5Ync66yg%3D%3D"
+            },
+            {
+              "name": "Episode 17 – Rico the Robot Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=IxCrrcb4Pp0FWtZhC6z6i51EKo4zKeumBNCce8HhcTd8kyDIYE2MuXpetIhe4DD02c7OEr5fT4QTg93B4vckXJrJyNlwZA%3D%3D"
+            },
+            {
+              "name": "Episode 18 – Staying on Track Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=t1CRkNO9PUdCeO3FqABTnMk5UAI6gU58yGVqfxiHGWzYHySgzr2Ssu8T8phoLcUx%2BmejnwikG%2BiMFAw2mCBNThMcW5x8xw%3D%3D"
+            },
+            {
+              "name": "Episode 19 – The Human Condition Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=kRDm2L7DoV%2BJVwZU87t%2FIbrJvpNAHnlAWDKETeREd80LcJh1Bcl0VMEYL%2BnqhrqC5HIAMcDd4IIQ5W4hPNTJ78TfVvfZzw%3D%3D"
+            },
+            {
+              "name": "Episode 20 – The Messenger Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=VgzYSu8qMYLR1muLG1CPHcw0ba78GWdq1hCoaYCQX5XkUt10ojvvDn%2BIwsdwVFB%2BXu8N%2BSGaaCZd90XFwU5dyKwwTNI1jg%3D%3D"
+            },
+            {
+              "name": "Episode 21 – End Game Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=T1R%2Fi9NrT%2F3WMM%2BE9wIDGCzLT%2BPj9Cypev0jgX7centRZyRNE2ImOBIbBZofvFYPsKBzl90bOkYYPxki9tY2BlbCtl7%2BOA%3D%3D"
+            },
+            {
+              "name": "Episode 22 – The Robo Knight Before Christmas Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=zs2vm8sfTTdZ4rhfAgWcZU%2BO3R1X%2Ft4xMskgcXS3nUBqQNJVY8gSnPisHTw5xCqRNYqrK5S2w5durjB2NytEdwI%2BZsyIYQ%3D%3D"
+            }
+          ],
+          "archive_url": "https://www.rareanimes.foo/power-rangers-megaforce-season-20-2013-hindi-download-hd/"
         },
         {
           "title": "Power Rangers Mystic Force — Season 14 (2006)",
           "url": "https://www.rareanimes.foo/power-rangers-mystic-force-season-14-2006-hindi-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2019/02/Power-Ranger-image-power-ranger-36731020-1024-578-1.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
+          "language": "Hindi Dub",
+          "episodes": [
+            {
+              "name": "Episode 01 – Broken Spell (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=rW0dk44Lwqsqt1hymWXmcsrv2uEqjyaW60YCyvMB%2FoHtm0qLjV9YbP293edl9YZtXvQh6JFafzcREUBa5aoeF3sXWepLrQ%3D%3D"
+            },
+            {
+              "name": "Episode 02 – Broken Spell (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=FZkyrEKSTdYm5OPRlrOjOaqK8JUDCIkWosF2odzJdJRgF4rXVik%2FDnpRYaVSdSLLhgXVzJHwk%2Fkmbl8ohOzK621SjcnhBg%3D%3D"
+            },
+            {
+              "name": "Episode 03 – Code Busters Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=ijrvFYKk83h%2BQ9Io7OlqMPTss0%2Flks3bdJrfSCf9Kp5WiiAjlULuyXN%2BmHLcJvsura3dqayEsjdTl2W9YrcU35BmF6%2BgAA%3D%3D"
+            },
+            {
+              "name": "Episode 04 – Rock Solid Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=SRKFQ5GdfIoVzzBwpqYeY1H8Uk5crDc1VzkFiIuhEhhZe%2FyneoV5GZF4jGVB3Tozcv5mKe8NvD1hq5tuSwVXRVqJa3vTlw%3D%3D"
+            },
+            {
+              "name": "Episode 05 – Whispering Voices Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=GIXJq%2Fx3GaL3XgiwjpG6V9uEJoxHqG0BpG%2FOneFMT4Y4GXEWKqYnw6VwX%2BX2sac%2B0j5YiKQqcsffJAt5%2FDkYceIU5ZF8RQ%3D%3D"
+            },
+            {
+              "name": "Episode 06 – Legendary Catastros Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=r5hTAVg2dev%2Bbi5F3RN9F6L4JxsoDTJOio4QD3mBG0rcmL8wrbqWKOWJnIOwuGdrqoVsprzU6MTG8insvh4YX%2BfIqB2x8w%3D%3D"
+            },
+            {
+              "name": "Episode 07 – Fire Heart Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=HsfAFwAFXGJ32UWpDGpwephEBceAPzzMm8i5%2FP7wKHWbkQF4DZIH1dM%2BOC8tQirfSTgZRfi%2F3TNVYa5IpYTL%2B%2FQxl0bkxQ%3D%3D"
+            },
+            {
+              "name": "Episode 08 – Stranger Within (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=IGrXPKfBBltM6rtZPgenrQivL1Hlz4rpKkI10VnSUgHxjVdwpYIU4jk0GGznbG9hDyHT%2B3syf8b%2B%2F8b%2B4WBqk%2B3h2X5xvg%3D%3D"
+            },
+            {
+              "name": "Episode 09 – Stranger Within (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=hYpsXVT%2F3lqTAnrHO2scf1FabMK5CMBFgiWzDEEIk9j2T6ccw206%2FUGgyS0xXW%2BUTahiqXM9LcQqKnmB%2F%2BJwpCZcqu8Gyg%3D%3D"
+            },
+            {
+              "name": "Episode 10 – Petrified Xander Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=gfsDXopebXv%2F%2FzUI%2BAkj8V%2Bh%2FVc62UEDiBwvBgmQAlz%2BDlv6uckRo59uu6AXIaZaznq%2B0TPLhjiKYjppCrG9r7mvcvfLkw%3D%3D"
+            },
+            {
+              "name": "Episode 11 – The Gatekeeper (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=wdHJjMQrl%2Bq7KaIJI7vMCknqyUJnboOeOebxc0Es0S51Woaq27AZVV9s53aSbsZL%2BkwPsuopnA1oPzdJPg7ms3PPLQQHwg%3D%3D"
+            },
+            {
+              "name": "Episode 12 – The Gatekeeper (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=F28aV48lgkBm5BMkZJUpdQv2cmWYZ9QIGNpDKXlQhfH3EoHM5at8YoL2glMfP2clzAz5H9Z7W3uoEJkJzMmO3K%2B730Zg4g%3D%3D"
+            },
+            {
+              "name": "Episode 13 – Scaredy Cat Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=BHt3JdEaRSTrgiBmDNZ%2B4HzfZn1fnqBeBWwm0Uvu%2FnapwTpNLXfMdwU59BTMk5rPUIEA5s7ZK024QvyisHh%2FCg5bw3UFjQ%3D%3D"
+            },
+            {
+              "name": "Episode 14 – Long Ago Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=CFZXnULPhsyII0cbBFqcYBhixXhHL75uJtbGzPamhJUiQfObxzvYsuiSsusCj%2BdFs%2F2A9q6I2s8GaeHznoDtV21wgaX8bg%3D%3D"
+            },
+            {
+              "name": "Episode 15 – Inner Strength Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=T24B%2FlV6jL42VzMjxJX9oHfgvYEZOdGoYmsn3TgkoMdM2EE4%2BP35%2BmbGIAUo4QVbojZjS4CqXzBqy6uVqZMJ7CTayfdbeg%3D%3D"
+            },
+            {
+              "name": "Episode 16 – Soul Specter Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=4Dcrc0woK6EhgyxvWFJINdSyTCha%2F%2BuoYXPS6%2BTw%2BZkS9pHEkgUnDKuU8GZuXUVoU7%2BMWWsfvjZ7iGlLLlijMXGPygze6g%3D%3D"
+            },
+            {
+              "name": "Episode 17 – Ranger Down Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=iS7Z25y8CWaB8gxYOrLwZaDUP%2FFZcb4Ois%2BIayfleS1GYxKPQRkBoJeDWDTx8D0aSer2gDK7zO7XvPuczUGIwqhmgxXb%2FQ%3D%3D"
+            },
+            {
+              "name": "Episode 18 – Dark Wish (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=pYBbqBDqnaEeDrbiNrYA6I9zPJTYvAavRRCILU5kK45tBHrVEkL6u3NrT9JcAQjja2cMk3bwqGpRRbu8r9KeVWuL9ZEZ%2Bg%3D%3D"
+            },
+            {
+              "name": "Episode 19 – Dark Wish (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=s8oD2zVm4TNmrfpFhF%2FEvtl3N%2BgBLSityKIH5XCq4YsJkbgqnMPAsyJ%2FgNESc2xc9JIL9Pl%2Bsj5nlF512HOGYdyzISwLbA%3D%3D"
+            },
+            {
+              "name": "Episode 20 – Dark Wish (3) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=%2BOjtjesp8DTJPdIpuuv%2FyOGy15ykK9H3yh%2BUTu3ufnEt2BKlEGG4XVh0GbsOwUbahm6ARnrh2zjFdNBc1GIMxC0n3SHNRw%3D%3D"
+            },
+            {
+              "name": "Episode 21 – Koragg’s Trial Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=uUh7CKX1xrabHiZ3cmH19unqT9kutKvyRhZKjJgSE%2F3Aa3721jiDEGskDiI9vfsVNJMJOaanjXiDLWNZHFDYK3oBbv6u4g%3D%3D"
+            },
+            {
+              "name": "Episode 22 – Heir Apparent (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=UuZA%2FpWjd2P5qigXIfAJWeT8eaVeqNHYZcxWRoFRtsb7HCGfQkGK3nZeQM5umIOmWBiO2mqxKzCV8gyFwTuh0Vxyl3d1uA%3D%3D"
+            },
+            {
+              "name": "Episode 23 – Heir Apparent (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=TwoR9SB3NJ0YVEJ2ZI8%2B1qZBvQ1kjDQkYCQUXVeD8ldVlWWsQUTSfqvb5U%2F%2FzD4o5f%2F638TCsyexiYR8%2B0Ru0AkGopcksw%3D%3D"
+            },
+            {
+              "name": "Episode 24 – The Light Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=f3n%2B8MZqX2E0mUnNl4iKMXJUdtJNCOzfM2fUSxslqXR3s7sJdofO%2FUuDCnxYPxlaRVNVSiQKCnDEnnebsqy4lYzaVPDmNA%3D%3D"
+            },
+            {
+              "name": "Episode 25 – The Hunter Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=EL764nG4M5%2FxGJPSS%2BJ49t9JwXMYdDATXy3UasOZGoOBTu3ARJc1AjZvs7f6nDBCQpdaTMAuyFERGdI7nADTcAUT9X3h5A%3D%3D"
+            },
+            {
+              "name": "Episode 26 – Hard Heads Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=bDle4ZeFhh07uLl5avttFgjRMAGqP1Qk6qqMw3oNMDBPJ5ZquVPWGwkda5KjcyMs6K%2BsKTrrOwrSb44L2%2BMiHi6%2BJOWubA%3D%3D"
+            },
+            {
+              "name": "Episode 27 – The Snow Prince Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=jq6PcJZNl3z3VllhTwQeOuMkxoywrcbiHIZpWqAvHmD%2BCvwh7p%2B2LHUdEjhKIl6bFfYBBqubUXm6CeQ%2BfVlXqCu89cNr5w%3D%3D"
+            },
+            {
+              "name": "Episode 28 – Light Source (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=J9DDH%2F3j%2Fy2Ba808qD7S2490acilPgCuPu5%2BzJIth8qYevmKqmxH8V5VLaIPJtxOhlt6r7n99XBD4FS6k%2Fb6PR4EkP4QXw%3D%3D"
+            },
+            {
+              "name": "Episode 29 – Light Source (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=qRkJyL7yFaPJTCaAnGvZ8QppaDH87lcXGAZsiMd2soE1SVz61hkCG70h7N3YIwvFND08%2BAgF8dV5H56gXUU6IcLpp4MNAw%3D%3D"
+            },
+            {
+              "name": "Episode 30 – The Return Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=MeWFxTtknz6tZbfimHv0MaLNjJms%2FXSZZOMIvLwtZnnuu12fr%2FNWQF%2BcAQ%2BNRq9busWnhTAYG6lTjEwiW9tkNwO1oQSuUA%3D%3D"
+            },
+            {
+              "name": "Episode 31 – Mystic Fate (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=J385B%2BnmrVxQ6X%2BxamnFZCTk2Eg8%2FcHy049AeGtk4kkqEKRn9bOF00MAiXSNXiXZy42zlDj4VY8SynQKBTOBqcx44IrIgw%3D%3D"
+            },
+            {
+              "name": "Episode 32 – Mystic Fate (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=7MhjmwP6y2lBxDDXX8S1cG9UBgMtKfi01n8Llzww6b1%2FZWMxMwZnibRCBUbdTX62S3J5FsIiIu0OFNt6tYTG6TKiGWSQAA%3D%3D"
+            }
+          ],
+          "archive_url": "https://www.rareanimes.foo/power-rangers-mystic-force-season-14-2006-hindi-download-hd/"
         },
         {
           "title": "Power Rangers Ninja Steel — Season 24 (2017)",
           "url": "https://www.rareanimes.foo/power-rangers-ninja-steel-season-24-2017-hindi-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/01/Power-Rangers-Ninja-Steel-Season-24-2017-Hindi-Download-HD.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
+          "language": "Hindi Dub",
+          "episodes": [
+            {
+              "name": "Episode 01 – Return of the Prism Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=%2BvASiYOZR8%2FhJCoyOKekLqlU6fVvE6VLENKcwH0X%2BUIjyM05y51wKOXbOnnhc%2B81wF6H7x310pUNkfi5J4EZOoTk0pNVtA%3D%3D"
+            },
+            {
+              "name": "Episode 02 – Forged in Steel Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=Q7gFxLLDuiysbdHPixXnjGISqeBhQ%2BRAiRlwJ5mdcKTZ4H6K4vAQQ4JOlpmrcqsx3Xc9qnGFGf%2FiOxpgSPugec0opKW3xQ%3D%3D"
+            },
+            {
+              "name": "Episode 03 – Live and Learn Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=P4vTeV951b%2F9WwYNF9%2FEeu4t13etAYOHMd6rrC5aBqVaqi%2F9JVeNUAi0MKsCMTufFUWUbBaEhwsFV3DQ3%2FXPnfVRQh77BA%3D%3D"
+            },
+            {
+              "name": "Episode 04 – Presto Change-O Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=mxnhtreNSUJkOgPAyZqlGzlhe32bGqNJ3o3adbfXs5LxRgEGOBFLcBYzPckCrbSf0QCsoEqVSCcdrnd8x%2BZd76TqavtjEQ%3D%3D"
+            },
+            {
+              "name": "Episode 05 – Drive to Survive Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=NnQOMID7q4dNbkLHWNzSx5cCb%2FwOL0XVuyt0M0YBqhES6%2B05ImB7DNG6P35GaVjjNVtMIiWDhbT8wa5w%2FhZtkKM75G9Q7g%3D%3D"
+            },
+            {
+              "name": "Episode 06 – My Friend Redbot Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=3j0ZZDXAWU3sD6AGIXCESXJzlb1jZqxZsBdK%2BmqRPv%2FQj%2FdIQfZ0g86GRm8CbChSpbR%2FkNtr29iz82JJO0Civf%2FL0Bf71g%3D%3D"
+            },
+            {
+              "name": "Episode 07 – Hack Attack Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=ALkSu2l73n5st0qP2iTnKRf7rKZexO%2F0n4LzsNVGCBTCnuvs5L26zP8SSMOkyDu2Ut46X9Oa9YjKPnIkna%2BGL5XoYcOKoA%3D%3D"
+            },
+            {
+              "name": "Episode 08 – Gold Rush Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=Thqji1Lmx9Pvvvg5A6fpDQtU6xaFidwVpEKq0%2F2GHe8OSrKCqqGxGjIgSydJ7jAMErpHLU%2B71jkLFZLaplnIjQSB8GIBRQ%3D%3D"
+            },
+            {
+              "name": "Episode 09 – Rocking & Rolling Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=zdYgrizj%2B95Wfa9xZ%2FaRHtXstXQPj%2BOWDc7Xzz6lex5%2FR%2BxpIMwQymkuPt9H6J1q7LhMUJrh6nKTu%2F50BRbxSTJ718ptrQ%3D%3D"
+            },
+            {
+              "name": "Episode 10 – The Ranger Ribbon Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=GQXBdWqrxk%2BOyTIZs2N9rwcG4TOq3Bb91lPRls%2FHtT%2Flno%2F2U82XPsAXmFynISJrwlyOj27v5uGZ43qc%2FP1jsSjsczZneA%3D%3D"
+            },
+            {
+              "name": "Episode 11 – Poisonous Plots Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=XI1UPgs3VPsK2SG1ag4KZh6eCtsMQ%2FvOfTd%2B6hdJgOXZFKUXan%2Fv68ZsbzzSuGcUuGD3a5JmVPtzkPB3k1TvPyPfoBforw%3D%3D"
+            },
+            {
+              "name": "Episode 12 – Family Fusion Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=q%2BS%2BnmSb84gN8kfOgQiAgJElMymEPwv5MAiXA2yT8KnitGLbWW9AcwJg82RVCI31WWAI%2FOQPm0Y02NUVKl3zt52oF0qJZA%3D%3D"
+            },
+            {
+              "name": "Episode 13 – Ace and the Race Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=bKUBw63H1PRuNBf%2FYCBXDScpDRbz%2BqHPxCeR%2B49sgzgpvrFdfFNMfiU4R0SEateuB1Zy7xlXvMyrGCC7xscd8dd7pikAtQ%3D%3D"
+            },
+            {
+              "name": "Episode 14 – The Royal Rival Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=FAA6GB3YBtrw59an%2BNutvLzY4JdRvbBEkCEwYlQA75xo4zpqqQyhgSF6BDq40sqvyDcja53IWK1mAtRmZTidG67ErwFABg%3D%3D"
+            },
+            {
+              "name": "Episode 15 – The Royal Rumble Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=P%2BDwhdRyQJZS1r4VC2nLQPcvoJoOrbQHZ2ESajUwhqcszGpNeUPhpY8BCQvO6%2BxdiNvobvPFr%2BLzgSANhJ1AfKU48Fesig%3D%3D"
+            },
+            {
+              "name": "Episode 16 – Grave Robber Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=%2B%2Bu77N1UHd6VrUe56AgOkyh2sZ5UMsSRxZJby3RO30bR4z84EdYenN8aQq%2FB9cgXXaLqliesbcwHiQOs43IFFlmV6YuSMg%3D%3D"
+            },
+            {
+              "name": "Episode 17 – Monkey Business Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=firSF%2BqS0YFavgXppFXasOx6kM89kIJK4OaMpfm97AYpFsi3zizAcn0W9OqrMbrs%2F29DQ5bNqKehi2TeKqynT0B0P4NN9A%3D%3D"
+            },
+            {
+              "name": "Episode 18 – The Adventures of Redbot Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=G%2B%2Fqdqbtn23qvtpQ%2F9ANRzTFP4102Y7HOfxaFaZBXxiQlgTL3hcwmueiqnD1b%2Fm66%2FdkZcGPF7aVj9HmmUNrPRHgvgZxLQ%3D%3D"
+            },
+            {
+              "name": "Episode 19 – Abrakadanger Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=BvJtZ0IqyKZX69TLU79qfIuJ9GxkHuHCP%2F1g9vBgIMULx26dzwXl9O4AG4moNn4HPgii1LPgwaW4n2h4e3sYalp60%2F9HGA%3D%3D"
+            },
+            {
+              "name": "Episode 20 – Helping Hand Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=f4wQrNEQpU79Wga9lgqkQbYCNtQDZZThYNOrRYxynbGKB8tqoK7U6rMkEa307rxh7YESMnVsyYv5KO4NF09E%2BfLXaS9Qww%3D%3D"
+            },
+            {
+              "name": "Episode 21 – Galvanax Rises English",
+              "url": "https://animetoonhindi.com/zipper/?url=423jGnBljqjwBhEc61mWIvpYRx5yesCggZJ77ciAYJa9pqMZ0VRZEWyx9qm%2Fl3UAsuuHGTxlbUcoq76M%2FXV%2F4kexwvy9hg%3D%3D"
+            },
+            {
+              "name": "Episode 22 – Past, Presents and Future English",
+              "url": "https://animetoonhindi.com/zipper/?url=UNrNRaPTAK%2FeV7hM%2BSt7SNSIPCQixJx6kZgmBwbQ2%2BZB6%2FaTuKUIzuGXXhWZIPNXNHmbyU6NVIR9ZbWa1wIk6wS2J3RCeA%3D%3D"
+            }
+          ],
+          "archive_url": "https://www.rareanimes.foo/power-rangers-ninja-steel-season-24-2017-hindi-download-hd/"
         },
         {
           "title": "Power Rangers Ninja Storm — Season 11 (2003)",
           "url": "https://www.rareanimes.foo/power-rangers-ninja-storm-season-11-2003-hindi-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2021/01/Power-Rangers-Ninja-Storm-Episodes-Hindi-English-Dual-Audio-720p-1080p-HD-DVDRip-10bit-HEVC-ESub-REMASTERED.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
+          "language": "Hindi Dub",
+          "episodes": [
+            {
+              "name": "Episode 01 – Prelude to a Storm Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=it7p752u3195xFyajqoTypiLQXKd0YiEbUrwxIFoozTshBMuQOTGD5I%2B0i4B4DKLXmdhp1pCkHsmDkoxAKDhfWtDFilUKw%3D%3D"
+            },
+            {
+              "name": "Episode 02 – There’s No “I” in Team Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=f8r3Z0%2BTmo5PtcFEg4rOtgS2GQUbKISpMqSfJ%2FYH9ASdo04%2FiE7stQKaMb7bjONQr%2FqZ%2F2L3bhAavFNnGbJD%2FnZRweR8OA%3D%3D"
+            },
+            {
+              "name": "Episode 03 – Beauty and the Beach Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=P5F1n6pqZDUbKbl4mGEUF%2BBBQkq76rX0UPGzmwnzDzKe6SIEdRoMLM0ZYjOsaC%2FPUGB1j%2FvRaY6bHsjrrZ0%2FyNsKRyRMSA%3D%3D"
+            },
+            {
+              "name": "Episode 04 – Looming Thunder Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=GTDLHGi3j8HJARZadP4mbYkCT5lwtVNShbf9Fo%2Brc2aFl1m%2FqluBEq2d4N8hkSPkKNCUNP8aA5IkunOVaymGO37%2FdyCtgA%3D%3D"
+            },
+            {
+              "name": "Episode 05 – Thunder Strangers (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=5et4UALM5GjpO1Sr5ji9B8oGRmEtlXgb1TaAo0xx1TepGTVMJ7qBcn%2FxD7EFQozbVbZF0UeUbT3v0ehW90hyZRzmbPDryg%3D%3D"
+            },
+            {
+              "name": "Episode 06 – Thunder Strangers (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=E65IlTjlNaVA%2BsCUK2pCd7uJUOFdmIcaZoUJ%2F0caS4%2BSdrGQP1z1qI03ZrAHRe5IHqV7O9yY5s2DDyd1y1YlxDccbTKOuA%3D%3D"
+            },
+            {
+              "name": "Episode 07 – Thunder Strangers (3) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=oUBBHlvHGTurWC92mfqu%2FE1FucmgNaorwIGzomEQd%2FYx4bUazeyx988mAGIEEQBbOxPqwjeXao3r0oTGo%2Ftvr7HtO%2FtWow%3D%3D"
+            },
+            {
+              "name": "Episode 08 – Nowhere to Grow Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=JYOV8baBBnvvg97Nc68rWTMutgUbvAIwKn7wCuwS9tuf9mVL7lK5bWy4bCAqzqU%2Bk%2BMNk3964UKDb32BrsRALdC3SesO8w%3D%3D"
+            },
+            {
+              "name": "Episode 09 – Return of Thunder (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=ClvZ3PrpoOS56c1uFaaMOkTHDk03CbIy6UJVeuWxIRDkDT0WqqW15%2BAsKPUyHOpKZsJAkkXabCl8va52BT2ldV8wYDDMww%3D%3D"
+            },
+            {
+              "name": "Episode 10 – Return of Thunder (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=N%2BwEdpF7CBcEj1%2ByAU9oqc%2B%2FCYiifxgjC8xPcVN84jc2O5t8owzKr15Z3LBHS9wlf88o5v1%2FL3mJqEFEzK0GGED3WrCMbQ%3D%3D"
+            },
+            {
+              "name": "Episode 11 – Return of Thunder (3) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=m0eiAF9I4ZgUAAO%2FQdv5xQDpwFF8c85utpl%2F0PRoQrIYNT38omxkBKJZtjEAf0a%2FXlzf1isvBNbwCFgwDVvvkAtvJdxDHw%3D%3D"
+            },
+            {
+              "name": "Episode 12 – Return of Thunder (4) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=HfLQDELMrkprUvx7IXyYX%2BZjqrNY7ik6B5orQDoe6mvSHFwdx8St%2B8SopDTWLmVetj5nl8GiAxLjY%2FtMVsL2ZEsxtIQWLw%3D%3D"
+            },
+            {
+              "name": "Episode 13 – Boxing Bopp-A-Roo Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=v%2FvxWJXQYp0LJj%2BpMSMyVUztVQW3UbjxHRzxxoH5cS%2Fnoo0ImKW4AnEy8AGnQE7sIv%2BBgzCIWQV%2BQgNubdR3jgmsHAH4XQ%3D%3D"
+            },
+            {
+              "name": "Episode 14 – Pork Chopped Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=HZhaCqIuinXZgUyHwwQkqFVihub5Yi1zmCIC6Zfpemw%2BP73tzqUUqloM1aiBQJ0iZvw%2B4Q0ss27uqX6mE75zXuWjnsyj1g%3D%3D"
+            },
+            {
+              "name": "Episode 15 – The Samurai’s Journey (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=U3F051MGEZMDhAH8aGBmv%2BlwGRrSQyTm5Oa6tmZ6GwUIf1RzpkjhEyCYGpoFzpif7HTDdLiovikOztn32PqR36gf%2FpmWiA%3D%3D"
+            },
+            {
+              "name": "Episode 16 – The Samurai’s Journey (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=Tyzyk6oysLoWE0AM8jnjhthBIlkJ1LQ%2FQtiyP8uZcpuSDSws1ivM4UBcdjgyTuBKZW3Yqd2R1S8Li2uyBX14ERKvFQ4Iqw%3D%3D"
+            },
+            {
+              "name": "Episode 17 – The Samurai’s Journey (3) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=IBsNWucCkjTY731w31XV3JIGhnI35tJk7VKz%2FolMJKIGAJJR16d%2BOgt6%2BKXthRcdbgQTEVhHQnQA6icKR4LVWLr1C2jC9Q%3D%3D"
+            },
+            {
+              "name": "Episode 18 – Scent of a Ranger Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=R5dAOpEnQS46mk4%2B0NuJ4feGccsQiy0cC1LbGYsld41nn4WV9uqvfVSNuGTI8ePokf2hfqU6QTYyLcm89yWJodOcb3c4KA%3D%3D"
+            },
+            {
+              "name": "Episode 19 – I Love Lothor Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=g5Xcam24wDuKJi7AcO0mcmQeSVqgec9vTUbyZxnYqkqaiMmqd77n%2BrDUmxYohk9jwOLN7h0cIEY%2FNhVVa0qktgsNpNrvjg%3D%3D"
+            },
+            {
+              "name": "Episode 20 – Good Will Hunter Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=5x1Ct2m2FNklJ5o1ERnBE7JD0UyXqGn4%2BA5Ei4FCW4RDfFbfqZqjP5kW5MDfuVPP9foV8k9W3qFd0Noox148L1wnZ8tnlg%3D%3D"
+            },
+            {
+              "name": "Episode 21 – All About Beevil Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=HMSbQS3hoTzWb39%2FCQww96RfzCXrZf33hR3I5Wf2lDy%2FIg3otN6GGFMF9zBKmKTKtFIliPOVUz6DpW4nrjpsj%2BnP43r7ng%3D%3D"
+            },
+            {
+              "name": "Episode 22 – Sensei Switcheroo Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=jAXGc3P8A0dLTELdSCUmbtDc%2FKtSIpZ8aroFIPCNTDaIOyadwygDMP2CFstPpNcIRiVZAVRNbAvRSdTlj%2FNKVa%2BSh2%2Blnw%3D%3D"
+            },
+            {
+              "name": "Episode 23 – Tongue and Cheek Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=KPVT%2BW7oVNe63Q07RecBCwh%2FKGNL0bdRT7lz%2BuLWWvqB4jU4aNr4ck74RsK3ezcUfgI5T0giAWMSmyawuuPEuy487u6Haw%3D%3D"
+            },
+            {
+              "name": "Episode 24 – Brothers in Arms Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=h2TQgF24oudcDQM7hfhmJrCasLSBBRXs5EvPKz9jg8cme9Tos9HPm9qc7UKE0RoGSY77GLRVxXozqTW60SapAE1gg6bA4A%3D%3D"
+            },
+            {
+              "name": "Episode 25 – Shane’s Karma (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=04dc2GIA0LlzTrn55InA1XRWTdFB%2F9u%2BUIzzn4cIuTnq8zm1D1xrAoGW1tT5Z5uuGwaw%2BfRaTLZQf9DWfblm4c2cyjtVkw%3D%3D"
+            },
+            {
+              "name": "Episode 26 – Shane’s Karma (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=UBhc8RzWglTtB6BCDMQhVtqh5KTlpKSHDUBL7plzlKQAlB%2FwJ9SZ0uUUaKbAFSSqRIxy09KSo1ba2X00fzA%2FSuiIIOjYig%3D%3D"
+            },
+            {
+              "name": "Episode 27 – Shimazu Returns (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=vBt2T%2FwP5JnEgdwhTEGkwfwpEXIOKB%2F9Ht6SxFdK1wxKoeEOL4VBP%2B35qWeguAs%2FgvlvjyJYpHQ0%2BRqFrZMVCLF3aW7w7w%3D%3D"
+            },
+            {
+              "name": "Episode 28 – Shimazu Returns (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=h%2FwI7xpDp2APZCAyy%2BEfWMyle6bCKt%2FjMR97ypw1H%2FSGfAL0vfyA61eiNG6WaBHTtc0oG%2FLgcVN9llquLiKcm0AADJGLrg%3D%3D"
+            },
+            {
+              "name": "Episode 29 – Snip It, Snip It Good Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=OgtYjemvTh6M5e8Q6Y%2FcjOjx5fAv3A%2FdJowFiXtdjcBEUIY277PEnyZFkbCI4X5N7gbf1HUzczBPx3LTGx2cFjfAFX2O7w%3D%3D"
+            },
+            {
+              "name": "Episode 30 – The Wild Wipeout Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=H7sv3pnut13mh0gzc4UVJYIiNZfB9B1FElaJ7ItAt%2FIYq8vAvVcZe4btsS6AIHlQBS%2FjqE1EAB1R4U4Oc%2FIbMrN%2FSSmJrg%3D%3D"
+            },
+            {
+              "name": "Episode 31 – Double-Edged Blake Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=75EaOXzPxm3baSVoNBLJ7Aa7w94UGDKPykmzVLV2u8c7FfLlqHBa%2BnNAT9XjUy20AtU0pzqACXxYCgZu9TlcqcgkwxrpFw%3D%3D"
+            },
+            {
+              "name": "Episode 32 – Eye of the Storm English",
+              "url": "https://animetoonhindi.com/zipper/?url=R0tvlOwWW8d4Z7QkzB0dRiu4mugqDgDfR%2BizavjhN3aLIqTP0i7FoBj%2Fb7KhUGK%2BkQPmKYiFwt6STiOetmakz%2BHstr3NyQ%3D%3D"
+            },
+            {
+              "name": "Episode 33 – General Deception (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=P%2FYYCbLeA9oFoeYmBvVTgI9C6HwT66ONF9OnUmtcGN%2FZtOCVoLhq0um44I7g8OQNXxzAT6c4e42RRFroF2wFkx9HKTjH4g%3D%3D"
+            },
+            {
+              "name": "Episode 34 – General Deception (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=IkU9SI0kUvfAa5QFmbeTGzPB05uFaoJx%2BsxIBLfBQe%2BFuIgFOAwdVs16mgP9s2%2FDF9%2FuV%2BfDtnKfqaEyM1CEok3A9UljNQ%3D%3D"
+            },
+            {
+              "name": "Episode 35 – A Gem of a Day English",
+              "url": "https://animetoonhindi.com/zipper/?url=d1ZTQ%2FOem%2FjIsKBM7TdXYblPoEpY0GuoyaF3vK8vhtAuL%2F1FoHQKwcm5cVcaBSmSZoRFaGggt46jTCLQYbSOGkj2jxLzqg%3D%3D"
+            },
+            {
+              "name": "Episode 36 – Down and Dirty Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=vEoK8Dzqtma5Af4Ea9QArCXiIcBcH2pkhlrlTLULnwjipq4niuOn3yneoKMy%2FSiwmVwf3a99ZRErXfcAprMqUIyE6S7xPw%3D%3D"
+            },
+            {
+              "name": "Episode 37 – Storm Before the Calm (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=P4rDciMyalt7dt59pnpkJwQZQEpAgWR37fvjX52bxySJomCscY5CDn2IJLfBWGz7gXscyIhTN0wMgZGTgC0V5soLaLeTsQ%3D%3D"
+            },
+            {
+              "name": "Episode 38 – Storm Before the Calm (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=jaf6NAMfpmoKq2rSIwlNWPcua5w9YkZIh29D980aqnMtNHdKdnYsuXBMbwViBabhRRFdU8hpEdiIxFLw%2BI91aal1goU6Ew%3D%3D"
+            }
+          ],
+          "archive_url": "https://www.rareanimes.foo/power-rangers-ninja-storm-season-11-2003-hindi-download-hd/"
         },
         {
           "title": "Power Rangers Operation Overdrive — Season 15 (2007)",
           "url": "https://www.rareanimes.foo/power-rangers-operation-overdrive-season-15-2007-hindi-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2018/12/Power-Rangers-Operation-Overdrive-Episodes-Hindi-DD2.0-Eng-2.0-Dual-Audio-480p-DVDRip.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
+          "language": "Hindi Dub",
+          "episodes": [
+            {
+              "name": "Episode 01 – Kick Into Overdrive (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=3nQcLi4VQPmFm0fuVCes81LvtKEABK9XNOYpDe37qOIQ9olkFCQoMmW9ZOIVdYa4cIfJh1kHEt8QA8igsCUg6%2FwIMUBC2Q%3D%3D"
+            },
+            {
+              "name": "Episode 02 – Kick Into Overdrive (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=EL%2FKBxltbhHxNJdSSBXjqGW%2FENuTZ9qdOTvceHq6kJlfUubNLOFg0mSDK4%2FxOfdMUPx8zZ6fygKYHdydyX9oosp6n4RTyQ%3D%3D"
+            },
+            {
+              "name": "Episode 03 – The Underwater World Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=QJfOEylZRTgN7m2XjYLRv52HpwzDEQXmwY%2FSt7iryIC%2BRpBzEXJrSDun9KO4AmPyLNjfTAHREEm118qgT0j8SmS%2FMC4a%2Bw%3D%3D"
+            },
+            {
+              "name": "Episode 04 – Heart of Blue Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=V8Qe5YxdIXWCOb%2BIJDoQ2LpVRYhOr6UV1UpOEAfuOPm33u1KMm0rNonjJKZMu2TDwILVo4xro055ePPAIUSZJXoscnSIlA%3D%3D"
+            },
+            {
+              "name": "Episode 05 – Weather or Not Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=IVMBYtNn0RsWnPWQD3vRRxRO9a6BcYQwrHCyPBY%2BZAhTHk%2BZGSV6JFghp5jvVnrcWplZ1j05h%2F3ae6eNvwTxr6AXXMPV4g%3D%3D"
+            },
+            {
+              "name": "Episode 06 – Pirate in Pink Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=NcXWCwh2WqrcUsPhf5f%2F3X7VacFeJyS0xpBKeeA7YbzBqyZy4MG57cGV9g%2BcGsE1GXfuEwT2zY1tqdMttelrxAQRz13zHQ%3D%3D"
+            },
+            {
+              "name": "Episode 07 – At All Costs Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=Ub%2FjYO95v4EIHErndvBinf74bfgXhwRECwLi4wV46bYbgbUi8hRCToggibtpeEbBuOC3B1gSP9CoNdI08rq5PpK15MUevg%3D%3D"
+            },
+            {
+              "name": "Episode 08 – Both Sides Now Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=VF4gkXHyLlRv7HjG7cklvKwJtxmAGXKv25pZKQETyDCh4ZpS1LzJTLXqBUMqcr70d%2Fkvfj1HeecsbbNww9w2ShqUHzMVkA%3D%3D"
+            },
+            {
+              "name": "Episode 09 – Follow the Ranger Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=v77DKpsCl8Z%2BH1OpHc8AuONlK91S0M7jewFIWTBT8XUVQtiN8N4Is8TXCrbsvZ592lGWfju1O9%2BeZRpJkWfMaaHONWVXbA%3D%3D"
+            },
+            {
+              "name": "Episode 10 – Lights, Camera, Dax Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=gTWDOw%2Fc9umFSJGqo%2B4ZbxPK%2BXk1oaD5RuYg8dYSmb9VJnZU2hA%2BYfI23BqJk78oxnCYgMlSoLBzuQKNUlZBa%2BqMUx3cuQ%3D%3D"
+            },
+            {
+              "name": "Episode 11 – Face to Face (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=jPwHK2HnD%2FS65Vparo5pcKV9Yg9tiVuPCq%2BC4ObcUwuNkJ9sKj3iguGwDgiu1DoUyWLN2B2LCE3HUfjgoF9Ujj0PNTkalg%3D%3D"
+            },
+            {
+              "name": "Episode 12 – Face to Face (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=k1GyBJpWt7KwFOJLSthmU2KcKpSkGdXEFTEjAomhWF8aoJt%2BXxan9M8JgxuYK5c8Z%2BA6mzMAaP%2FmWOUPyap%2FFIt5hMiWNA%3D%3D"
+            },
+            {
+              "name": "Episode 13 – Man of Mercury (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=xksPuVL9nVgk%2FQcmxpDy0pJqhGPe1meM9pEsJZ1xOkY9r1t%2FqSpMBa3ZnHKcl8mCfrsFyFsEQrbbkguQCQ1wAGQ%2FfgQ21w%3D%3D"
+            },
+            {
+              "name": "Episode 14 – Man of Mercury (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=SepVUmiUU%2FHpTUhWyWdOio0UiuD4qnLN1oRo09%2FyQPWst4JRQoJnxhZkrQWRz3HAi0dyp8yC5Qny3aHltfz8NvTT3JIwog%3D%3D"
+            },
+            {
+              "name": "Episode 15 – Behind the Scenes Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=QF8YU4YAJJJSSeSbEqQAubZgsOynm7lvhAPHHHgwqQ0yJqColVM7wOqBuzljAQ7RkE%2B0eyOjuYT2c9ysgbKJWPrw%2BjxO0Q%3D%3D"
+            },
+            {
+              "name": "Episode 16 – Just Like Me Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=pcgKDhfzHAMcHvircjPwXaoOmoNbiKOcS2SgfmRlQO06DMDaONzzOUZwuODBJdhhqqNDu2Jk6v4oeKaDEybAmSzFCzUWGQ%3D%3D"
+            },
+            {
+              "name": "Episode 17 – It’s Hammer Time Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=1SGSHVyoqtAV%2BMaB2KuSdlOrm7Xcea3kFcoeRN7orNvK8rsyr7zsHgY4aErRtfjWdOmBFV17hHK%2FpLTgO%2BpCLLBQfS0sYA%3D%3D"
+            },
+            {
+              "name": "Episode 18 – Out of Luck Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=a1lAt4AnZtVKvz9Uwlcwx%2Bx533%2FD4KH3jGbWShwUK4x3UNiymp4eD0CbEKIvRvLDmi6UJrfeq%2B4hkX1vUfIV4Hv5IpJ55Q%3D%3D"
+            },
+            {
+              "name": "Episode 19 – One Gets Away Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=u9Ca2kqybu0MTMJ6jNS5Py19coo1LaVDwB46ewBH56HlzaYoXMk%2B0fkizjdosGYjgtU3ojtSSAl4LwmqJnnLo8AAK0bmxQ%3D%3D"
+            },
+            {
+              "name": "Episode 20 – Once a Ranger (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=4RKDCaQai7Y2Gu74nRzzCEKCAbnIc1qfcC9Jxw6P7igpgseyfDUUdjFlwRYMRPldacHP0UN1rTeHSZTzz5lhm3uVBJVNlA%3D%3D"
+            },
+            {
+              "name": "Episode 21 – Once a Ranger (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=JvkvfmjTAnHRka2w9Y93j7%2BLyqSmARkTBxeCPnDu%2FZjwmC5SfIROs9t5V9zhR26vSKq4il1BF7icdLp4QqLF0tNioaSuUw%3D%3D"
+            },
+            {
+              "name": "Episode 22 – One Fine Day Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=iUh7EI6UkEatkiqYBGLzGgONnBS%2FeqzG2lG7JVSgp52aXkE5qiTY%2F3KvTPXrtiXm%2FLvKQBxoP%2FZHRgFNycWD1814rOfhiA%3D%3D"
+            },
+            {
+              "name": "Episode 23 – Ronny on Empty (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=Kg94PxC5zM90xL7lXoCRtknMTfrF9hFXT9h%2Fj0%2BPzRX46jUvYWS4kS%2FSRpDo%2BmrDCzeTeXuRT2HYHTJ2S0N5HUIuvZs8YQ%3D%3D"
+            },
+            {
+              "name": "Episode 24 – Ronny on Empty (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=LIsvUjuTRMs2qST6J52ao4o88nideDQZLd23h%2Bmk910XWQfe69bLk8a4PI%2FhSAbeAJ3aSr0iHvw9oreU8MdOEV%2FuTTL9tw%3D%3D"
+            },
+            {
+              "name": "Episode 25 – Things Not Said Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=iok5soJbvfAxEf5K7KqZqR38C6ksXq7m2Tez%2F6p7Ira6A2zeVrG15L9PReyCV9O1kI6G95LD7V9Rsg2Z4%2BIAhunuTLc7Mg%3D%3D"
+            },
+            {
+              "name": "Episode 26 – Red Ranger Unplugged Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=y2InVYTKNDFfC9zmFn4AzcVxM3s4MDFEDyM1TZJIVrfd40dJZWNYYTXlZrIG1g85KmXdmPQPHqemmTLrl469b2XVZ9Au2w%3D%3D"
+            },
+            {
+              "name": "Episode 27 – Home and Away (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=62i%2FWKeHOJa0vxkNISzLrGm%2FvSCWssmxKgkl9YWxaXWzdZ0zBwWTPxUrk6Tz0XZNC2gq%2BNM9%2B05CowHjLiPwLmCzX3YzPg%3D%3D"
+            },
+            {
+              "name": "Episode 28 – Home and Away (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=Gx%2F050sSB2vT1z7NO4LNyU6YhNQlQKQ01YD3ITLq1Pn7V1Lp0FsD5LJ6yZms%2BiCYSp8yiGtMAlty%2FTjMUzE25k5kl%2FoPgQ%3D%3D"
+            },
+            {
+              "name": "Episode 29 – Way Back When Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=KRVg9drcT%2F4WLxo5q0lBkAlsSNKJ6YcRB8ySeSawTCLNgtS2FQ8%2BcqWSIm1IPp4QVD6X%2F1y52GegyxdAnO5g7KZtIvvzHQ%3D%3D"
+            },
+            {
+              "name": "Episode 30 – Two Fallen Foes Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=x02stKK9rcyWa%2Ff36RgPO0984RmwjXtogA8z1PQ7n55GOxqFV%2Fbfp98sLO6FvNNst70j3yOD3mYziLJNsmUGELRK9eZIzw%3D%3D"
+            },
+            {
+              "name": "Episode 31 – Nothing to Lose Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=Vizg4YwWbOd%2FKO0BynC%2F19tl522Z4GlKqI82YaApVUe%2FzJaIGVd2wgeMbmCOQome0UPAGig%2FkXJ5gNHlDzz1hw7XSA1aaw%3D%3D"
+            },
+            {
+              "name": "Episode 32 – Crown and Punishment Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=5Lu26zUHi37Ub0Ex6Se4DYh3xFB58B3obPr9uV4INWHlfmqtxb%2BYNMaqOZmlpa6O87xIv1fmuMIk4hTDLLMGTFZGvNtFYw%3D%3D"
+            }
+          ],
+          "archive_url": "https://www.rareanimes.foo/power-rangers-operation-overdrive-season-15-2007-hindi-download-hd/"
         },
         {
           "title": "Power Rangers Rpm — Season 17 (2009)",
           "url": "https://www.rareanimes.foo/power-rangers-rpm-season-17-2009-hindi-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2019/02/Power-Rangers-Season-17-RPM-Hindi-Episodes-Download-720p-HD.jpeg",
           "type": "Series",
-          "language": "Hindi Dub"
+          "language": "Hindi Dub",
+          "episodes": [
+            {
+              "name": "Episode 01 – The Road to Corinth Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=4WFvJLl4lu6THbaKvhe3LcKCVbbkOZHfnO%2BMCX%2BPT81isP8bkv%2FmdCX1Uw17fV4xEuEwT%2FXiVbig85j1gIl22M7DknzEnA%3D%3D"
+            },
+            {
+              "name": "Episode 02 – Fade to Black Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=UMMVxxrPS4PDQGWeV5i%2FYflMUEiovRm5Y4qsDrbzXXZYXIRMBwkOdRFC200DYUz6jBLiURceaXRHCD%2BSAsp%2BTgn1ZlEaHw%3D%3D"
+            },
+            {
+              "name": "Episode 03 – Rain Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=yVrK1HaQIWsNLVbGzrhkCbhm2IxmCZH0jL05E9kzCYDh6L1c6uSG5qI570ta0D6AjW9GgjuaLULdBzV0zWSIpkoFreTCHA%3D%3D"
+            },
+            {
+              "name": "Episode 04 – Go for the Green Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=1uv3fb29e7O1ZQgteCX%2F%2FEfzgxdtUeJ6nEeQq%2Fzafz0xdc%2FVGqqf8pXUQz4sOqbZX%2Bku%2Ffd5RpeZ5spPAIfn5MV3APsvaA%3D%3D"
+            },
+            {
+              "name": "Episode 05 – Handshake Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=L1g4a54YNjj27rTqcSFuYTkHGzMQWu64%2FC3uYUUwdFeA6MbKMbHY84ORwq%2B796DQZggaQtfGiFeAlW8bZErVn%2BloWojzww%3D%3D"
+            },
+            {
+              "name": "Episode 06 – Ranger Green Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=VpmqpP9KQGHS8E17TjATbWCuIofkARJAowVP0ks9apRfTwFW%2BaXWgc1byj3ZeJgEv6Xo0Kh45cblM9azWlTi4ujxVF9Vwg%3D%3D"
+            },
+            {
+              "name": "Episode 07 – Ranger Red Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=qFP1qLEKJamkc8%2BVD9u1mlpHlZVUqBDlH6Wen8rWcA659WoeGuJgqxIhLS2fOpjCu716v6hxABE4dj4A%2FvBE04xD0AI4dQ%3D%3D"
+            },
+            {
+              "name": "Episode 08 – Ranger Yellow (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=CM7pQxrUV6MQAAyfbCBsIHT1xXItXHkH06CP3NjiSRmqy8dsKdsKDtHnZov1QyW6tkmIOWXqt3tXTEqm80luClAnTBQNXQ%3D%3D"
+            },
+            {
+              "name": "Episode 09 – Ranger Yellow (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=XjYanXTlKV6r%2FPbIfPGxGMbilK7gMA9MBWpfV56uboMB0E0aPgoeDsrpTIXUh63gg56nTYZ%2FWkW%2B2ZelaqEeAaUL6%2BbP2w%3D%3D"
+            },
+            {
+              "name": "Episode 10 – Ranger Blue Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=UZY1fNVAqEV%2B5BqURGejmSKV2YlJzpSRm62Vgwb7ZDXDoISq4dRh%2BIsa4atX1XcSEbleEIjCqmV8213yZcLtdcC8LA93rQ%3D%3D"
+            },
+            {
+              "name": "Episode 11 – Doctor K Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=HgDxFTQZhF4PACejm3%2BHNvh0XEzVZ5mvUN7MFyLqdRhadqP7j4uwVekuCOvu8JymOrDFYKu5%2FxsCyOMPBRkEWF8V3IiKXw%3D%3D"
+            },
+            {
+              "name": "Episode 12 – Blitz Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=%2BI9YywBQCd8%2Fvoz7RhdBx6TzwZbRtmq6b3OMwG3Cop6ENoLAsCq5D17FDnYoPPiQDNXq0SF6q6CuTxJs%2BWx2yzU8Ppkmaw%3D%3D"
+            },
+            {
+              "name": "Episode 13 – Brother’s Keeper Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=BS5bsNFJPJ%2BQp0kySPI8AZUD80Fz8q6g%2Fp0uOyefitufvAonyElyig3eK9FpGQookdiu0xWFJpCI%2F1HxgqLtosNEF5mz7A%3D%3D"
+            },
+            {
+              "name": "Episode 14 – Embodied Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=pYscPOSdZwrH8rkLaBOx49UP%2BXxF8tMQjubtx0MYEDYRqF641dMZZq8kgAq%2BArFg5L5MbRMmLuoEMJtBk7a3bfg8Fyh7hQ%3D%3D"
+            },
+            {
+              "name": "Episode 15 – Ghosts Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=Ktg%2Fr9AR%2B%2B4s%2Fw7iOFI%2B9VP2wKmiudL6U3HYNFZqFFCqu3m7tk%2BpKBvr%2FwJ%2BWKvUdoOKDtYCDYu164MkqPnY4waPVAdcIg%3D%3D"
+            },
+            {
+              "name": "Episode 16 – In or Out Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=IjuQBCl8NQqS%2BSxpgNxRthOqstgWA%2BEzQTyCLSzt8MKmKNlhGae1PmsN%2BB7vwaXkL5tVVy5XZ4jqZx8waZVygBafIVSs9w%3D%3D"
+            },
+            {
+              "name": "Episode 17 – Prisoners Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=1Wyf6OE%2FvnLEhdpCLm5BoQ%2F6KSVqU%2FnNL%2B6LY4782hG%2BAFiGnvdHbFaEKc6c%2BsyZs0OIbLdZnFU2Ir%2BX1PJCWB9tpl%2B0NQ%3D%3D"
+            },
+            {
+              "name": "Episode 18 – Belly of the Beast Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=9o%2FWU6wIVOdwoKfyqQsQa3VGnxX4OlFC0r%2FU3Gnadua0WBtnSNSMGwawwqyAiU6gkcr8pBJeo8QUfmzuV%2BC50BE7Vz02hw%3D%3D"
+            },
+            {
+              "name": "Episode 19 – Three’s a Crowd Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=85izCs5C8L9ZxfNnj7YeQ%2Foqn7sPLwcolQBTVpvibp3i7wxpuKkRoENJ045il%2Fr2DPfOGN1ZJyJpah3tjgBOgnk4E3Weww%3D%3D"
+            },
+            {
+              "name": "Episode 20 – Heroes Among Us Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=Xysm%2Bf8CTeyvcaP%2BlHGl1l6yWyTWbHJCdqlBhdVww8%2BiRt7vSDayrKjkaw21ILkxU6H5VjxP20xfegIqZZ6fpdCkikBoFw%3D%3D"
+            },
+            {
+              "name": "Episode 21 – Not So Simple Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=KvMZduwSr0eBd5B%2FbAmRvVwYs5EN4dPI451dPxQnqH%2FjsPkAnc3q8PfeAM12uLoe30JVKjDdueZspZlAPfIi6BuCfhw0yA%3D%3D"
+            },
+            {
+              "name": "Episode 22 – The Dome Dolls Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=AhjgAR%2FsqSMaaBI2%2F1ennucEh7l3rYpzBjkMKwO0Z8tp%2B4XuFxdZfaUYYRRxBPVEHSIm8rg33U4PZqlbhs9dAeosWPR2nw%3D%3D"
+            },
+            {
+              "name": "Episode 24 – Ancient History Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=sNgbRzfki3v%2FVPNTgQUYuUmpyC5NDcElj5Z%2FednJZL9p0598X1PK1BCtF0hawuwFzgHkHuZ%2Bh5phtQNgr6xB2pLRfABEEQ%3D%3D"
+            },
+            {
+              "name": "Episode 25 – Key to the Past Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=OvV2UJkNhgVMUd%2FXeRXtgd%2F1Y8WKcnHvbC%2B3wmdtICGB86USUxxpuIczcUAQytSXnW%2FH%2FTJNrzDhBPwq3GqS0hdlUgfkpA%3D%3D"
+            },
+            {
+              "name": "Episode 26 – Beyond a Doubt Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=PKfeaMexVr1GdAkPCo4mmiHszBgYCsjwG5T7qXlS8lxbdHhYdkIGRcCjRjh7Mnp3uztDWYmvcrQ0GtWfSzWKd8c0kZXD0g%3D%3D"
+            },
+            {
+              "name": "Episode 27 – Control-Alt-Delete Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=hTuI%2B7pk1COVErtQ6bevldOxDxku7mHYl60H7zfAhUZufPMxZwEDoegsxgPEzbl%2BLSVRZEVxGhuRCYepsKUrRJIj04CQsQ%3D%3D"
+            },
+            {
+              "name": "Episode 28 – Run Ziggy Run Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=qnUnlnOWrQBo82fBqt6FEz%2FB4JgLrAfwggBzfAZaasj9Q0%2FWcmJNQ1uuH73EFITEaLoVXfEbAJfDhNdQjDp0yBs4GRsA4Q%3D%3D"
+            },
+            {
+              "name": "Episode 29 – If Venjix Won Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=EoHx0Bx5Jk0qn19FN9zQYBvaZrd4VDru7OhARfyqjW5gi9u3DTSOjKAGo1BnY524IYgFHVoXuUU8l9aC0T2JUDiuEy5Kvw%3D%3D"
+            },
+            {
+              "name": "Episode 30 – End Game Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=M9IsNDgD6g0ib4fPXCwhkI1oiHC0ZjumUMi4jLF6hFrhZvisstM5%2F0QRqz78O1jmnHPVQPJ%2Bgf%2BQnhI4AyfEzaYQIpaNdw%3D%3D"
+            },
+            {
+              "name": "Episode 31 – Danger and Destiny (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=pVFzf1v6ytWjWwb3BF2h4rRnAEmzQHJE82czNLf03DiaOymM3zQlSlcwIqEbZWD3CwnrnUa1hfanuOf7yf05nTfAjwLbcQ%3D%3D"
+            },
+            {
+              "name": "Episode 32 – Danger and Destiny (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=xL8WHL5CQSJ3AzWeTm3eK4NJ5OgJbv5n3lOoSAfBtyqZvUEuXE6wjflBMmVu3ESIIKaou42zRviCmGx8ggYUnbYOGGF%2FQw%3D%3D"
+            }
+          ],
+          "archive_url": "https://www.rareanimes.foo/power-rangers-rpm-season-17-2009-hindi-download-hd/"
         },
         {
           "title": "Power Rangers S P D — Season 13 (2005)",
           "url": "https://www.rareanimes.foo/power-rangers-s-p-d-season-13-2005-hindi-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/01/Power-Rangers-S.P.D.-Season-13-2005-Hindi-Download-HD.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
+          "language": "Hindi Dub",
+          "episodes": [
+            {
+              "name": "Episode 01 – Beginnings (1)",
+              "url": "https://animetoonhindi.com/zipper/?url=Wm%2FGv%2FddPkDOifG7FDp7UNxOrq1otYPh84NBqBloeZDRKmOXyoOshmmYOVlAAfld0ljG1naCmapfJOs1jznHfA0siPFAng%3D%3D"
+            },
+            {
+              "name": "Episode 02 – Beginnings (2)",
+              "url": "https://animetoonhindi.com/zipper/?url=Oc1o%2BoRZUR%2F0MBO6fPG%2B95F68E4JLg7VrW2IDyAcyTQZ3C304YyhGHX5isnHf3tBbOtBWDF%2BiLipIL54TP7pRPOlqicydQ%3D%3D"
+            },
+            {
+              "name": "Episode 03 – Confronted",
+              "url": "https://animetoonhindi.com/zipper/?url=nmBwY1vi5LNjeCb2uJaPsjLtLRBA7MnV9Wmt7ZFewZnShLBqimRb0Br0YNxhJP1g4SbDM4WyYMhKyq3%2Ba3GhWWKGu19TMg%3D%3D"
+            },
+            {
+              "name": "Episode 04 – Walls",
+              "url": "https://animetoonhindi.com/zipper/?url=O1BeycBCkFhLL1kixOKSLnnzVHEFpRSUpJ4vUe05IIpgqIG05STGg2Zsvre0J5H0i5h%2FJEqy29IXeWJX2%2Bx1LwM6h25K6g%3D%3D"
+            },
+            {
+              "name": "Episode 05 – Dogged",
+              "url": "https://animetoonhindi.com/zipper/?url=d1kucABMOfgSnmFlE9Vtj6b3btHVNuqEzHgiADR%2F8YOApxMZM2Ycv7WDIcC%2FLYaf3xEWbieFDs4WzqSAoDCJ2doWJLJzMA%3D%3D"
+            },
+            {
+              "name": "Episode 06 – A-Bridged",
+              "url": "https://animetoonhindi.com/zipper/?url=qmU3bnfKsOdK7faAenSmrCj2zBCF27Cm894FHsVq1AgYv9xVlM%2BPabtyPDD6Kvuyitci6mtUGHlavPwjZm2ZZckYnqE5Iw%3D%3D"
+            },
+            {
+              "name": "Episode 07 – Sam (1)",
+              "url": "https://animetoonhindi.com/zipper/?url=LaNYGxYIsXpP7j7nzzofDFPqKVNETcCfaTFFjiuYLQ%2Fbtt28O4OfqXQqvoLtmlyM5bx4u2KkXmhdRO1MsShlur%2BF9zLg5A%3D%3D"
+            },
+            {
+              "name": "Episode 08 – Sam (2)",
+              "url": "https://animetoonhindi.com/zipper/?url=1hqb0CojWd0y0ysNikMQIyydfq%2BzRZb0gzfULB1NgdS4WkW04sGpdS2uoo8TZ44lRClx9dq8XzOCYGBsVkrVEP7p%2FAzU3w%3D%3D"
+            },
+            {
+              "name": "Episode 09 – Idol",
+              "url": "https://animetoonhindi.com/zipper/?url=6DwbUNxbjwQce%2BvLfzey7mT5RZWe%2FHZjQ%2Fv8w%2BFotIMQ5H9dJuwPiU8y3c3lNjIpyblGc6d0e%2BWPAHtfoe65yjYTcKHTew%3D%3D"
+            },
+            {
+              "name": "Episode 10 – Stakeout",
+              "url": "https://animetoonhindi.com/zipper/?url=3bQeZznbhm7SQAsUjFJdflMoiuRniH59LI6WtORtLFKVKYgXjsmm8tfB7U6F9r8FXdc3Y07GkSn2JwERZAwZBi%2B%2FCaXkww%3D%3D"
+            },
+            {
+              "name": "Episode 11 – Shadow (1)",
+              "url": "https://animetoonhindi.com/zipper/?url=HQsfDX7FaisLRbz%2Bdm6fsPYE8R5xbv%2BVqQu6%2BCr%2B%2BqGEfqBXQ7ddoxDBqYrUp61bvQopVKHyNWkR9mhh%2FHfwjywxWR%2F0AQ%3D%3D"
+            },
+            {
+              "name": "Episode 12 – Shadow (2)",
+              "url": "https://animetoonhindi.com/zipper/?url=%2BBefG6MEZC6y89NYWK88dOpxylO4IsTwrPaAwHhI4srj8Dj%2BYwJQmAvyMNFn9hCWyLJ3BNECKJ%2Fk%2BZBCWIs7cBRlaKzE%2BQ%3D%3D"
+            },
+            {
+              "name": "Episode 13 – Abandoned",
+              "url": "https://animetoonhindi.com/zipper/?url=zzISWzSYE58MP8UYh4FwFAhN%2FkZXW3hvePiJX93jGGg15eM9IXqDgeZX9uNTPDfRebe6mOATHrlTE9Pn53CeJ3KSASLukw%3D%3D"
+            },
+            {
+              "name": "Episode 14 – Wired (1)",
+              "url": "https://animetoonhindi.com/zipper/?url=1zTvt%2FfYJnDV%2FyJu0xQVtyFmOsw4aljr3MzbHs4%2BFEansCyuXxtP2XjEwB6cyLCh%2BKDlW5sM%2F6JknGya%2FoA0l%2F%2B5zUtV%2BA%3D%3D"
+            },
+            {
+              "name": "Episode 15 – Wired (2)",
+              "url": "https://animetoonhindi.com/zipper/?url=r%2FuuFvX0m9qbQdMaa6bl8h%2ByWnOzt7w5SOolyPjMiZTNFD6yVIVJ1nhdoDJ%2BhvnDit%2FNMawF7yOIRm0WS%2Fcli6ySJs9eVQ%3D%3D"
+            },
+            {
+              "name": "Episode 16 – Boom",
+              "url": "https://animetoonhindi.com/zipper/?url=WBmvgvOi%2FVHgYJy2PNdrBYS5w8VzRb7n%2FaEVT5qkF64ADqePC0kyi1%2Bc6Zd94LVT27EBwhq3VoDXVMz3GwGEf2AbbYKldA%3D%3D"
+            },
+            {
+              "name": "Episode 17 – Recognition",
+              "url": "https://animetoonhindi.com/zipper/?url=41eNYLr8Ho2LLSVvXx0mST6byo9ZkO9dthDAqh%2BcRmOZPmh6mJ0G1V%2FNr%2B4I1ITbDNbjIlAi7xGCnWF1gcJ0CWfQ0UTaTw%3D%3D"
+            },
+            {
+              "name": "Episode 18 – Samurai",
+              "url": "https://animetoonhindi.com/zipper/?url=V3XlTnh%2F0fVW%2BHRWyeKMpbOVPXThYy9ucuOa5hkfDlqJT7FdrtfeBUVdDyqzUG2kl3m5Qy%2BfFyezUzrhI1QGLMpR3w57AQ%3D%3D"
+            },
+            {
+              "name": "Episode 19 – Dismissed",
+              "url": "https://animetoonhindi.com/zipper/?url=DW4OuTrHnOjPxIalU8t6SnAW0vvKpRXUSWT239P671Motkwqu9gss3hBwFxRqV3UTJYj7qXnh%2F9Ps1bSF%2F2FUI5IkclUpQ%3D%3D"
+            },
+            {
+              "name": "Episode 20 – Perspective",
+              "url": "https://animetoonhindi.com/zipper/?url=onQZCoMDDKfD1ye7EmqNQGYLCfUEHok%2BLBX0EqOLflIBeynknYs19%2B7U6Y93RxLNwMll4qdQ3GD36sm3aQkVujrNlUX7EA%3D%3D"
+            },
+            {
+              "name": "Episode 21 – Messenger (1)",
+              "url": "https://animetoonhindi.com/zipper/?url=1LcwtBW0JHxgKh6qaGELiBnLHu2vHFD%2Fru6ZNYe12YjiPYXTREOICKvOcEJKiLmcX34oIUR5T5SJMW7M8ZlDJ5W5qoYfmw%3D%3D"
+            },
+            {
+              "name": "Episode 22 – Messenger (2)",
+              "url": "https://animetoonhindi.com/zipper/?url=eO1F7BAr7R%2F7rDf25OEN61FPBPWvems9U1nIpELbqCMvFOpJLehXHYg5iMVV5WPTdl8kjYzLOT4I46GsuuOdfU6vzDMosg%3D%3D"
+            },
+            {
+              "name": "Episode 23 – Zapped",
+              "url": "https://animetoonhindi.com/zipper/?url=4gBYLoPHif1KvjQjW3pCXAeReb93nGs0Xu%2BL7F%2Fx9EdUoQj5Vazztq%2FidprxAcY%2FOjvej%2Bv1vgXRjQ9lwBINTN%2FqV%2Bve%2Fg%3D%3D"
+            },
+            {
+              "name": "Episode 24 – Reflection (1)",
+              "url": "https://animetoonhindi.com/zipper/?url=3egmQVaBaNPSvWOKOJSQdIFGTf4wsUeyu1iQmdOJblnyEVT5k62b2QGFuiSGN7%2BUUacCZmDX7HLcgN7sj%2BY7up37fmL%2BjA%3D%3D"
+            },
+            {
+              "name": "Episode 25 – Reflection (2)",
+              "url": "https://animetoonhindi.com/zipper/?url=iXXZiNAyCmQBrC1AM1TBIdgx29FYmMC10wiYZWSUCyPypBcYMQBTQHvyLTuzioV11QAhAe5k%2FBWC5RNeI6yTGjMvkp3%2BYQ%3D%3D"
+            },
+            {
+              "name": "Episode 26 – S.W.A.T. (1)",
+              "url": "https://animetoonhindi.com/zipper/?url=1%2Fftv%2FtfXfXSvc0smF9XzlFlH3vetx%2BZWsyyVdBFHAJEe59TY%2BW1kJ4yO0flKushsVgXrtOZkgbgLPOx80JBAAjClyVZ1w%3D%3D"
+            },
+            {
+              "name": "Episode 27 – S.W.A.T. (2)",
+              "url": "https://animetoonhindi.com/zipper/?url=83%2Fg07mc5UCbzjnfxUFjI6q%2FW9av5AqNuZl30zhhd7SdiLfRNfO1Zer6zFUUlxRKMKok1ghWVzHwivfRj53DJRRwVy1Umg%3D%3D"
+            },
+            {
+              "name": "Episode 28 – Robotpalooza",
+              "url": "https://animetoonhindi.com/zipper/?url=waM%2FDtuar7si28svImmaAb5xfnFyF9X2bhzPxk%2B10RTsW1pINTTHL3jbFSbSIIpqvEpPN5lcIKM8ZwefthRWEjz%2Fdrqziw%3D%3D"
+            },
+            {
+              "name": "Episode 29 – Impact",
+              "url": "https://animetoonhindi.com/zipper/?url=XjocWp9pk%2BiUSUMoiucUN72BLU62vnM6uVH2Wt6s4tAm707pvjNBCodhSxo7CJvJtw2zA21QWp%2BJZUDjPzxke6Esu09Y1w%3D%3D"
+            },
+            {
+              "name": "Episode 30 – Katastrophe",
+              "url": "https://animetoonhindi.com/zipper/?url=8OSkQ%2BRgWmEeymhrZb30hmWopBz3%2FS8Ks%2Be11rr2pTgtpx7IKH%2FUJeMabhIT1%2FT5ENp4j1C%2FMSOXnXyouqX4yyd5wqL%2Bkw%3D%3D"
+            },
+            {
+              "name": "Episode 31 – Missing",
+              "url": "https://animetoonhindi.com/zipper/?url=B9mDjZsbHm8XuGT7i46nVssIzo%2Bt5fuG%2Fwe5AHytsKJbFXWv0IreJB4k%2B2HpIJL1PzMSoQvYAKy6kGUvAzqzzBbGL8MlQw%3D%3D"
+            },
+            {
+              "name": "Episode 32 – History",
+              "url": "https://animetoonhindi.com/zipper/?url=qHpspnEyn7%2BD0QKtkTuDfIQ94U7GauZhWKydd4HfbtBv5iIbmi%2Fh62eAmSyFAOQGYMeGvVp%2BFUTmFe6bAr6JPZ7oCna5jw%3D%3D"
+            },
+            {
+              "name": "Episode 33 – Badge",
+              "url": "https://animetoonhindi.com/zipper/?url=AXrp%2FG%2FS%2FUvxguDCarkJGde5pNa8zNlA%2BAReCti5XTbTGLmuu7yMU42Pz9y3mQ1C3Y5OK6ihF87R2AcUdULuDe1gmkjRtw%3D%3D"
+            },
+            {
+              "name": "Episode 34 – Insomnia",
+              "url": "https://animetoonhindi.com/zipper/?url=Y92R0krGW0CX3OEBpSP2y%2FFvXVC%2FoItNHIZWjweyvJEwAKWxQZIh%2BT0RQss81p1ECEJ7DwwkjZpiq7NQHX5%2FncfWLlXazg%3D%3D"
+            },
+            {
+              "name": "Episode 35 – Resurrection",
+              "url": "https://animetoonhindi.com/zipper/?url=pMCKVqToHhK6LM2%2F4k10TvHaaF9Kx%2FC1bLSKH2IPh9U2tNSMAL9ana9OfJhuemS29LItcQHMv3RmSZMYBZ91ISgWL4wpzg%3D%3D"
+            },
+            {
+              "name": "Episode 36 – Endings (1)",
+              "url": "https://animetoonhindi.com/zipper/?url=pM2cPtM53eZ4WxZy66s5EoPl9QgXJgp9%2BmkcHgfKtl3wm0PGNhuGAcyNrsJMyxRyyF%2Frji6kI%2BdcEv5VpVDP4b3a6dWMaA%3D%3D"
+            },
+            {
+              "name": "Episode 37 – Endings (2)",
+              "url": "https://animetoonhindi.com/zipper/?url=FVpW%2BiW34ELJCy5zc64o0u0pOS0aRotJaEtv%2FeyltzJDNiT8H%2BeHZ7Cm2KcNTb0ELgNFthUR3Jy69UNaH8yR0%2Bo8%2BuoF0w%3D%3D"
+            },
+            {
+              "name": "Episode 38 – Wormhole – Season Finale",
+              "url": "https://animetoonhindi.com/zipper/?url=R9eHUUPOA8h3QR8DHwNrwNJ0jylxH49Nq2CGZ%2BrKTS%2Bvw%2FWPrah0W6uTGuGFPY7UqRqgGoNG7HwUkbich9m0DpFud0XV7w%3D%3D"
+            }
+          ],
+          "archive_url": "https://www.rareanimes.foo/power-rangers-s-p-d-season-13-2005-hindi-download-hd/"
         },
         {
           "title": "Power Rangers Samurai — Season 18 (2011)",
           "url": "https://www.rareanimes.foo/power-rangers-samurai-season-18-2011-hindi-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2019/08/Power-Rangers-Season-18-Samurai-Hindi-Episodes-Download-360p-480p-720p-HD-1080p-FHD-1320x742.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
+          "language": "Hindi Dub",
+          "episodes": [
+            {
+              "name": "Episode 01 – The Team Unites Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=dEJ%2BSUsf74yC7iq1WUWUOGOa5f7cHdA%2F0JNp2Vpd%2BMuf6l%2FER4OJpSbie6qkdmGIT4bMRlG3787i3WDIBKYmpzXyQyXMug%3D%3D"
+            },
+            {
+              "name": "Episode 02 – Deal With a Nighlok Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=67vk9t%2FvgwjIluOJXPC1xX39I3XCJUOSNCzlV4N0sL0rPv8B8f5Q6HXxqIeVzTDhJHRvkWSTuL7iyQt7kqlqti3iOUb3Hw%3D%3D"
+            },
+            {
+              "name": "Episode 03 – Day Off Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=8RWwtNBfRr6XlWjGkwmK4v3jbwejAmABb75UylRRasstGdF6b0xq0bmtMNy0k3i9elZamQB98%2BE6GnsnLomDChRsmnsdFQ%3D%3D"
+            },
+            {
+              "name": "Episode 04 – Sticks and Stones Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=n0Aqw%2FpZq5ob%2FkeNt509Vn0pdISKYpuBJ006AKOfdtWz%2B7OT4WmY%2BWlb6podw8Crflv%2F4B25eAH7p1Thmq8KMyonDfm3FQ%3D%3D"
+            },
+            {
+              "name": "Episode 05 – A Fish Out of Water Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=2%2Fn2P4i7VkG2ScuvaIrAgObPjXYVEb8NTx47ZEvbCQ2WY6d%2B5hhDC5vZq2QMPfAhjZGr9qy6wE8beevMraOLUqFo5cHRqw%3D%3D"
+            },
+            {
+              "name": "Episode 06 – There Go the Brides Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=mtOywWRsaVyLqln%2BQ%2F8%2FkA3%2BtTl5yoIOcpUj2ozxPm2ECETAnzqEj7XMV06gzKR2UExzXBuSfrFA6m3JeeT%2B95Mn4oly5Q%3D%3D"
+            },
+            {
+              "name": "Episode 07 – I’ve Got a Spell on Blue Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=K%2BpAn1KWjM%2F8OJbbvbgD4XttueQ%2FcqRFz1jdTVXMD7WiD5XoIeX61bpLGXQ1%2BJolv1T03FGsCVbUyG12Tk3Smt1UaBzC4w%3D%3D"
+            },
+            {
+              "name": "Episode 08 – Forest for the Trees Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=3ncDxNjBW8gqlDVPbepPnJFCWQSWXbESJd9QtkhVzqlH%2B%2BAsmWsXgrXQiZW%2FmO4ADClyEN31WPk6iqhId0NSz0yCMuI91Q%3D%3D"
+            },
+            {
+              "name": "Episode 09 – Test of the Leader Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=4W0xdl35qnSVs07BmrX0Hfl1C7BEdMmoSTtduGAlkYZ7PSwkaoqoBVtJQ4u9aSG7uIXzS4oOJdFlpxcZ55xwykpl4iP40g%3D%3D"
+            },
+            {
+              "name": "Episode 10 – Jayden’s Challenge Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=42O15XlCwOOjvgWUjh7KGkfL2SeeKAIq9JXDDi0S%2Bq9xl4cCM%2BTKbFHH%2Bu8bg1zipXpp%2BN94kle0P4XOoQk2Ct6sljV6FQ%3D%3D"
+            },
+            {
+              "name": "Episode 11 – Unexpected Arrival Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=wShxs9zR5pkfp4s3eFkh%2BsAHrqOBUmB8cyTC0Lb6Nz%2BO1XpQ63gRigB0%2FKyerhchHCqLULtGGJGEeIcf84D%2BgVAQwVPW4Q%3D%3D"
+            },
+            {
+              "name": "Episode 12 – Room for One More Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=hm7e%2FfQRtbrB3%2BWjvoRZ6uufoSx5s0wsTAoBE8LxVadRgZk4WEGZJ7u8hMmxaT36W0teSKAT6TU6eldGoeFEERPLOXtbRA%3D%3D"
+            },
+            {
+              "name": "Episode 13 – The Blue and the Gold Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=%2FeopDMN37T9t1HC5jSNUGGZUkf5D1i2jy6gSt4TquVitHh7YAhorb08RbN2%2Fkrp%2FLFzJkyRxzc6D9AL0g4YbV2%2FHYXwkag%3D%3D"
+            },
+            {
+              "name": "Episode 14 – Team Spirit Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=Qsg7%2BKgHaZD9TMfQfwYhRNTIFAfibExTpDGshK8Y12GocKiCsoXaPr2RKlEEUfkC6j0kMom8UlWdciL5pZfvLxFiChdk9g%3D%3D"
+            },
+            {
+              "name": "Episode 15 – The Tengen Gate Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=Zu2i3cVQMcq9xkAOf8SjX3hRp9IYpICt8hU90LbSjdut3S3FY4VQxBnYZO1vEq7bBSp1LDOcuIMFCy4H56O1730Rp%2BoiKw%3D%3D"
+            },
+            {
+              "name": "Episode 16 – Boxed In Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=6VpU26kdDtjNoqc6nE%2FrNoTNSoKIIifEPBl%2FUuyrbmGDKHzVyejAAt2Lb6RL4PN%2FBjh1wtUTeiMp493kMy%2Fi5Q9IVkI78g%3D%3D"
+            },
+            {
+              "name": "Episode 17 – Broken Dreams Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=%2FmOX2M%2FbN5iUOYR9wJrfQKNzUDhFtse14Up9sEluU0yq9F3sh517AXBohKlXtbNKLRWwErwqf7UyIK9cWVUsLqJK%2B9%2BoiQ%3D%3D"
+            },
+            {
+              "name": "Episode 18 – The Ultimate Duel Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=WLwD22Zb6yKPKlkOygWJtd1zQJ4FWjFWG2Mm3bVd4i7tjDT2%2FdR0hnXnfo4EaaEYyU2o%2Bk6zuNK60rT1CMAxRK9hGSBAqQ%3D%3D"
+            },
+            {
+              "name": "Episode 19 – Origins (1) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=sjYnrF6pmPOdXQwY%2BdfG81A8cpi5cWOJU1VUVpS%2BR1nH6eAwDVvhsAbyWsLq7bLLajpMy3f5su82jqDBAflb9cXKjZp8kA%3D%3D"
+            },
+            {
+              "name": "Episode 20 – Origins (2) Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=vh29%2Bq3tvC9KlOQn1hglm9CRIHC57QxeePAdy818GpH0ENj%2FEJ4BUST4oplhgWtAtsrXE6jqDNLtR3TV%2BMCRYy1uSYLkrw%3D%3D"
+            },
+            {
+              "name": "Episode 21 – Party Monsters Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=4iAzZFMDFXksiv3pzFEYZgUG9YzLOkO6vOGIoiOdGUcaMH74xtIWaegVf%2BDy45aInx6EgwXZtqlmCgkSAlJ%2BZwnBgKPfvg%3D%3D"
+            },
+            {
+              "name": "Episode 22 – Clash of the Red Rangers Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=HHTTPuuxyXn2rSwRAfU9ZPLHcdfUg1%2B0iO5GnaHXHReFt5y1ob2mMghpcLZH0vLTPJalFv2hUAJGYAyZIuEFcXbO4mny0w%3D%3D"
+            },
+            {
+              "name": "Episode 23 – Christmas Together, Friends Forever Hindi",
+              "url": "https://animetoonhindi.com/zipper/?url=g%2FF5kzugzk45uUCX2hB9II%2Fa95lMNlTGCq9Ojbb7j9xaWgXxfzQ5PJCfKXLG7RNSyIAUE5UGOFyDTmzqjVEZHlr5bTgeyg%3D%3D"
+            }
+          ],
+          "archive_url": "https://www.rareanimes.foo/power-rangers-samurai-season-18-2011-hindi-download-hd/"
         },
         {
           "title": "Power Rangers Super Megaforce — Season 21 (2014)",
@@ -33463,6 +34467,141 @@
       ]
     },
     {
+      "id": "spongebob-squarepants",
+      "title": "SpongeBob Squarepants",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/04/SpongeBob-SquarePants-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
+      "featured": false,
+      "count": 18,
+      "items": [
+        {
+          "title": "SpongeBob Squarepants — Season 1",
+          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/04/SpongeBob-SquarePants-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "SpongeBob Squarepants — Season 2",
+          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-2-Hindi-Dubbed-Episodes-Download-HD-1.jpeg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "SpongeBob Squarepants — Season 3",
+          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-3-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-3-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "SpongeBob Squarepants — Season 4",
+          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-4-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-4-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "SpongeBob Squarepants — Season 5",
+          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-5-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-5-Hindi-Dubbed-Episodes-Download-HD.jpeg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "SpongeBob Squarepants — Season 6",
+          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-6-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-6-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "SpongeBob Squarepants — Season 7",
+          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-7-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-7-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpeg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "SpongeBob Squarepants — Season 8",
+          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-8-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-8-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "SpongeBob Squarepants — Season 8",
+          "url": "https://rareanimes.mov/spongebob-squarepants-season-8-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-8-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "SpongeBob Squarepants — Season 9",
+          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-9-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-9-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "SpongeBob Squarepants — Season 9",
+          "url": "https://rareanimes.mov/spongebob-squarepants-season-9-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-9-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "SpongeBob Squarepants — Season 10",
+          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-10-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-10-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "SpongeBob Squarepants — Season 10",
+          "url": "https://rareanimes.mov/spongebob-squarepants-season-10-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-10-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "SpongeBob Squarepants — Season 11",
+          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-11-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-11-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "SpongeBob Squarepants — Season 11",
+          "url": "https://rareanimes.mov/spongebob-squarepants-season-11-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-11-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "SpongeBob Squarepants All Season",
+          "url": "https://www.rareanimes.foo/spongebob-squarepants-all-season-hindi-tamil-telugu-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-All-Season-Hindi-Tamil-–-Telugu-Episodes-Download-HD.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "SpongeBob Squarepants All Season",
+          "url": "https://rareanimes.mov/spongebob-squarepants-all-season-hindi-tamil-telugu-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/SpongeBob-SquarePants-All-Season-Hindi-Tamil-–-Telugu-Episodes-Download-HD.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The SpongeBob Squarepants (2004)",
+          "url": "https://www.rareanimes.foo/the-spongebob-squarepants-movie-2004-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/03/The-SpongeBob-SquarePants-Movie-2004-Movie-Hindi-Dubbed-Download-HD.jpg",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "kung-fu-panda",
       "title": "Kung Fu Panda",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/07/Kung-Fu-Panda-Legends-of-Awesomeness-Season-1-Hindi-English-Dual-Audio-Download-480p-720p-HD-1080p-FHD-1320x742.jpg",
@@ -33712,106 +34851,6 @@
       ]
     },
     {
-      "id": "spongebob-squarepants",
-      "title": "SpongeBob Squarepants",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/04/SpongeBob-SquarePants-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
-      "featured": false,
-      "count": 13,
-      "items": [
-        {
-          "title": "SpongeBob Squarepants — Season 1",
-          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/04/SpongeBob-SquarePants-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "SpongeBob Squarepants — Season 2",
-          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-2-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-2-Hindi-Dubbed-Episodes-Download-HD-1.jpeg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "SpongeBob Squarepants — Season 3",
-          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-3-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-3-Hindi-Dubbed-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "SpongeBob Squarepants — Season 4",
-          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-4-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-4-Hindi-Dubbed-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "SpongeBob Squarepants — Season 5",
-          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-5-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-5-Hindi-Dubbed-Episodes-Download-HD.jpeg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "SpongeBob Squarepants — Season 6",
-          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-6-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-6-Hindi-Dubbed-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "SpongeBob Squarepants — Season 7",
-          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-7-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-7-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpeg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "SpongeBob Squarepants — Season 8",
-          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-8-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-8-Hindi-Dubbed-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "SpongeBob Squarepants — Season 9",
-          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-9-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-9-Hindi-Dubbed-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "SpongeBob Squarepants — Season 10",
-          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-10-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-10-Hindi-Dubbed-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "SpongeBob Squarepants — Season 11",
-          "url": "https://www.rareanimes.foo/spongebob-squarepants-season-11-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-Season-11-Hindi-Dubbed-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "SpongeBob Squarepants All Season",
-          "url": "https://www.rareanimes.foo/spongebob-squarepants-all-season-hindi-tamil-telugu-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/SpongeBob-SquarePants-All-Season-Hindi-Tamil-–-Telugu-Episodes-Download-HD.webp",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "The SpongeBob Squarepants (2004)",
-          "url": "https://www.rareanimes.foo/the-spongebob-squarepants-movie-2004-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/03/The-SpongeBob-SquarePants-Movie-2004-Movie-Hindi-Dubbed-Download-HD.jpg",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "ninja-hattori",
       "title": "Ninja Hattori",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2019/07/47115599-124b-4666-a2ad-4734e9647ccf-bbdccbaa-3391-4ba9-be19-8c963f1c4d60_RGB_SD._RI_VVEiwVdxppnlI0S5ffT8NkLFqaL73RAB_TTW_-1-1320x742.jpg",
@@ -33964,6 +35003,78 @@
           "title": "Fairy Tail 100 Years Quest — Season 1",
           "url": "https://www.rareanimes.foo/fairy-tail-100-years-quest-season-1-hindi-dubbed-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/08/Fairy-Tail-100-Years-Quest-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "miraculous-tales-of-ladybug-cat-noir",
+      "title": "Miraculous Tales of Ladybug Cat Noir",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2019/09/Miraculous-Tales-of-Ladybug-Cat-Noir-Hindi-Dubbed-Episodes-720p-HD.jpg",
+      "featured": false,
+      "count": 9,
+      "items": [
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir — Season 1",
+          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-1-hindi-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2019/09/Miraculous-Tales-of-Ladybug-Cat-Noir-Hindi-Dubbed-Episodes-720p-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir — Season 2",
+          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-2-hindi-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/12/2.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir — Season 3",
+          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-3-hindi-episodes-download-in-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2021/05/Miraculous-Tales-Of-Ladybug-Cat-Noir-Season-3-Hindi-Episodes-Download-FHD-Disney-Channel-India.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir — Season 4",
+          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-4-hindi-episodes-watch-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/05/E3T07c6XIAILoqT-1320x742.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir — Season 5",
+          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-5-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/06/miraculous-season-5.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir — Season 6",
+          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-6-english-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/05/Miraculous-Tales-of-Ladybug-Cat-Noir-Season-6-English-Dubbed-Episodes-Download-HD.png",
+          "type": "Series",
+          "language": "Sub / Multi"
+        },
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir a Christmas Special",
+          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-a-christmas-special-hindi-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/10/Miraculous-Tales-of-Ladybug-Cat-Noir-–-A-Christmas-Special-Hindi-Download-FHD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir a Christmas Special",
+          "url": "https://rareanimes.mov/miraculous-tales-of-ladybug-cat-noir-a-christmas-special-hindi-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2020/10/Miraculous-Tales-of-Ladybug-Cat-Noir-–-A-Christmas-Special-Hindi-Download-FHD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir All Movies",
+          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-all-hindi-episodes-movies-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2021/08/Miraculous-Tales-Of-Ladybug-Cat-Noir-All-Hindi-EpisodesMovies-DownloadWatch-Online.png",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -34237,71 +35348,6 @@
       ]
     },
     {
-      "id": "miraculous-tales-of-ladybug-cat-noir",
-      "title": "Miraculous Tales of Ladybug Cat Noir",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2019/09/Miraculous-Tales-of-Ladybug-Cat-Noir-Hindi-Dubbed-Episodes-720p-HD.jpg",
-      "featured": false,
-      "count": 8,
-      "items": [
-        {
-          "title": "Miraculous Tales of Ladybug Cat Noir — Season 1",
-          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-1-hindi-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2019/09/Miraculous-Tales-of-Ladybug-Cat-Noir-Hindi-Dubbed-Episodes-720p-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Miraculous Tales of Ladybug Cat Noir — Season 2",
-          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-2-hindi-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/12/2.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Miraculous Tales of Ladybug Cat Noir — Season 3",
-          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-3-hindi-episodes-download-in-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2021/05/Miraculous-Tales-Of-Ladybug-Cat-Noir-Season-3-Hindi-Episodes-Download-FHD-Disney-Channel-India.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Miraculous Tales of Ladybug Cat Noir — Season 4",
-          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-4-hindi-episodes-watch-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/05/E3T07c6XIAILoqT-1320x742.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Miraculous Tales of Ladybug Cat Noir — Season 5",
-          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-5-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/06/miraculous-season-5.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Miraculous Tales of Ladybug Cat Noir — Season 6",
-          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-6-english-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/05/Miraculous-Tales-of-Ladybug-Cat-Noir-Season-6-English-Dubbed-Episodes-Download-HD.png",
-          "type": "Series",
-          "language": "Sub / Multi"
-        },
-        {
-          "title": "Miraculous Tales of Ladybug Cat Noir a Christmas Special",
-          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-a-christmas-special-hindi-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/10/Miraculous-Tales-of-Ladybug-Cat-Noir-–-A-Christmas-Special-Hindi-Download-FHD.png",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Miraculous Tales of Ladybug Cat Noir All Movies",
-          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-all-hindi-episodes-movies-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2021/08/Miraculous-Tales-Of-Ladybug-Cat-Noir-All-Hindi-EpisodesMovies-DownloadWatch-Online.png",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "spider-man",
       "title": "Spider-Man",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/09/Spider-Man-1994-Season-1-Hindi-Episodes-Download-HD.jpg",
@@ -34550,6 +35596,64 @@
           "url": "https://www.rareanimes.foo/the-dragon-prince-season-7-hindi-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/The-Dragon-Prince-Season-7-Hindi-Episodes-Download-HD.jpg",
           "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "ice-age",
+      "title": "Ice Age",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-2002-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
+      "featured": false,
+      "count": 7,
+      "items": [
+        {
+          "title": "Ice Age (2002)",
+          "url": "https://www.rareanimes.foo/ice-age-2002-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-2002-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Ice Age a Mammoth Christmas (2011)",
+          "url": "https://www.rareanimes.foo/ice-age-a-mammoth-christmas-2011-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-A-Mammoth-Christmas-2011-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Ice Age a Mammoth Christmas (2011)",
+          "url": "https://rareanimes.mov/ice-age-a-mammoth-christmas-2011-movie-hindi-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/06/Ice-Age-A-Mammoth-Christmas-2011-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Ice Age Collision Course (2016)",
+          "url": "https://www.rareanimes.foo/ice-age-collision-course-2016-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-Collision-Course-2016-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Ice Age Continental Drift (2012)",
+          "url": "https://www.rareanimes.foo/ice-age-continental-drift-2012-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-Continental-Drift-2012-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Ice Age Dawn of the Dinosaurs (2009)",
+          "url": "https://www.rareanimes.foo/ice-age-dawn-of-the-dinosaurs-2009-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-Dawn-of-the-Dinosaurs-2009-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Ice Age: The Meltdown (2006)",
+          "url": "https://www.rareanimes.foo/ice-age-the-meltdown-2006-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-The-Meltdown-2006-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
           "language": "Hindi Dub"
         }
       ]
@@ -34882,6 +35986,57 @@
       ]
     },
     {
+      "id": "black-clover",
+      "title": "Black Clover",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/Black-Clover-Season-01-in-Hindi.jpg",
+      "featured": false,
+      "count": 6,
+      "items": [
+        {
+          "title": "Black Clover — Season 1",
+          "url": "https://www.rareanimes.foo/black-clover-season-01-episodes-hindi-tamil-telugu-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/Black-Clover-Season-01-in-Hindi.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Black Clover — Season 1",
+          "url": "https://rareanimes.mov/black-clover-season-01-episodes-hindi-tamil-telugu-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2024/04/Black-Clover-Season-01-in-Hindi.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Black Clover — Season 2",
+          "url": "https://www.rareanimes.foo/black-clover-season-02-episodes-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/07/Black-Clover-Season-02-in-Hindi.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Black Clover",
+          "url": "https://www.rareanimes.foo/black-clover-171-183-episodes-hindi-subbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Black-Clover-171-183-Episodes-Hindi-Subbed-Download-HD.jpg",
+          "type": "Series",
+          "language": "Sub / Multi"
+        },
+        {
+          "title": "Black Clover",
+          "url": "https://www.rareanimes.foo/black-clover-episodes-hindi-subbed-download-fhd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/06/Black-Clover-Episodes-Hindi-Subbed-Download-FHD-2048x1152.jpg",
+          "type": "Series",
+          "language": "Sub / Multi"
+        },
+        {
+          "title": "Black Clover Sword of the Wizard King (2023)",
+          "url": "https://www.rareanimes.foo/black-clover-sword-of-the-wizard-king-2023-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/06/Black-Clover-Sword-of-the-Wizard-King-Movie-Hindi-Dubbed-Download-Netflix-Dub.jpg",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "dexter-s-laboratory",
       "title": "Dexter's Laboratory",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2021/03/Dexters-Laboratory-Season-1-Hindi-Episodes-Download-HD-1320x742.webp",
@@ -35030,57 +36185,6 @@
           "url": "https://www.rareanimes.foo/hunter-x-hunter-season-6-hindi-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/11/1-Hunter-x-Hunter-Season-6-Hindi-Episodes-Download-HD-1536x858.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "ice-age",
-      "title": "Ice Age",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-2002-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
-      "featured": false,
-      "count": 6,
-      "items": [
-        {
-          "title": "Ice Age (2002)",
-          "url": "https://www.rareanimes.foo/ice-age-2002-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-2002-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Ice Age a Mammoth Christmas (2011)",
-          "url": "https://www.rareanimes.foo/ice-age-a-mammoth-christmas-2011-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-A-Mammoth-Christmas-2011-Movie-Hindi-Dubbed-Download-HD.webp",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Ice Age Collision Course (2016)",
-          "url": "https://www.rareanimes.foo/ice-age-collision-course-2016-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-Collision-Course-2016-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Ice Age Continental Drift (2012)",
-          "url": "https://www.rareanimes.foo/ice-age-continental-drift-2012-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-Continental-Drift-2012-Movie-Hindi-Dubbed-Download-HD.webp",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Ice Age Dawn of the Dinosaurs (2009)",
-          "url": "https://www.rareanimes.foo/ice-age-dawn-of-the-dinosaurs-2009-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-Dawn-of-the-Dinosaurs-2009-Movie-Hindi-Dubbed-Download-HD.webp",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Ice Age: The Meltdown (2006)",
-          "url": "https://www.rareanimes.foo/ice-age-the-meltdown-2006-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-The-Meltdown-2006-Movie-Hindi-Dubbed-Download-HD.webp",
-          "type": "Movie",
           "language": "Hindi Dub"
         }
       ]
@@ -35640,50 +36744,6 @@
       ]
     },
     {
-      "id": "black-clover",
-      "title": "Black Clover",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/Black-Clover-Season-01-in-Hindi.jpg",
-      "featured": false,
-      "count": 5,
-      "items": [
-        {
-          "title": "Black Clover — Season 1",
-          "url": "https://www.rareanimes.foo/black-clover-season-01-episodes-hindi-tamil-telugu-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/Black-Clover-Season-01-in-Hindi.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Black Clover — Season 2",
-          "url": "https://www.rareanimes.foo/black-clover-season-02-episodes-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/07/Black-Clover-Season-02-in-Hindi.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Black Clover",
-          "url": "https://www.rareanimes.foo/black-clover-171-183-episodes-hindi-subbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Black-Clover-171-183-Episodes-Hindi-Subbed-Download-HD.jpg",
-          "type": "Series",
-          "language": "Sub / Multi"
-        },
-        {
-          "title": "Black Clover",
-          "url": "https://www.rareanimes.foo/black-clover-episodes-hindi-subbed-download-fhd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/06/Black-Clover-Episodes-Hindi-Subbed-Download-FHD-2048x1152.jpg",
-          "type": "Series",
-          "language": "Sub / Multi"
-        },
-        {
-          "title": "Black Clover Sword of the Wizard King (2023)",
-          "url": "https://www.rareanimes.foo/black-clover-sword-of-the-wizard-king-2023-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/06/Black-Clover-Sword-of-the-Wizard-King-Movie-Hindi-Dubbed-Download-Netflix-Dub.jpg",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "courage-the-cowardly-dog",
       "title": "Courage the Cowardly Dog",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2018/08/Courage-The-Cowardly-Dog-Season-1-Hindi-Episodes-Download-1320x742.jpg",
@@ -36124,6 +37184,50 @@
       ]
     },
     {
+      "id": "tokyo-revengers",
+      "title": "Tokyo Revengers",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/11/Tokyo-Revengers-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
+      "featured": false,
+      "count": 5,
+      "items": [
+        {
+          "title": "Tokyo Revengers — Season 1",
+          "url": "https://www.rareanimes.foo/tokyo-revengers-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/11/Tokyo-Revengers-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Tokyo Revengers — Season 2",
+          "url": "https://www.rareanimes.foo/tokyo-revengers-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/01/Tokyo-Revengers-Episodes-in-Hindi-Subbed-Download-1080p-FHD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Tokyo Revengers — Season 3",
+          "url": "https://www.rareanimes.foo/tokyo-revengers-season-3-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/Tokyo-Revengers-Season-3-Episodes-Hindi-Subbed-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Tokyo Revengers — Season 4",
+          "url": "https://www.rareanimes.foo/tokyo-revengers-season-4-episodes-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Tokyo-Revengers-Season-4-Episodes-Hindi-Subbed-Download-HD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Tokyo Revengers — Season 4",
+          "url": "https://rareanimes.mov/tokyo-revengers-season-4-episodes-hindi-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/Tokyo-Revengers-Season-4-Episodes-Hindi-Subbed-Download-HD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "toy-story",
       "title": "Toy Story",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/03/Toy-Story-1995-Movie-Hindi-Dubbed-Download-HD.webp",
@@ -36199,6 +37303,43 @@
           "title": "The Adventures of Tintin Complete Series",
           "url": "https://www.rareanimes.foo/the-adventures-of-tintin-complete-series-episodes-hindi-dubbed-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/03/The-Adventures-of-Tintin-Complete-Series-Episodes-Hindi-Dubbed-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "apothecary-diaries",
+      "title": "Apothecary Diaries",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/880a9a293ef5b71e1122e85543f8e86d-_1_.jpeg",
+      "featured": false,
+      "count": 4,
+      "items": [
+        {
+          "title": "The Apothecary Diaries — Season 1",
+          "url": "https://www.rareanimes.foo/the-apothecary-diaries-season-1-hindi-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/880a9a293ef5b71e1122e85543f8e86d-_1_.jpeg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Apothecary Diaries — Season 2",
+          "url": "https://www.rareanimes.foo/the-apothecary-diaries-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/02/The-Apothecary-Diaries-Season-2-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Apothecary Diaries — Season 3",
+          "url": "https://www.rareanimes.foo/the-apothecary-diaries-season-3-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Apothecary-Diaries-Season-3-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Apothecary Diaries — Season 3",
+          "url": "https://rareanimes.mov/the-apothecary-diaries-season-3-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/The-Apothecary-Diaries-Season-3-Hindi-Dubbed-Episodes-Download-HD.jpg",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -36945,43 +38086,6 @@
       ]
     },
     {
-      "id": "tokyo-revengers",
-      "title": "Tokyo Revengers",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/11/Tokyo-Revengers-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
-      "featured": false,
-      "count": 4,
-      "items": [
-        {
-          "title": "Tokyo Revengers — Season 1",
-          "url": "https://www.rareanimes.foo/tokyo-revengers-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/11/Tokyo-Revengers-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Tokyo Revengers — Season 2",
-          "url": "https://www.rareanimes.foo/tokyo-revengers-season-2-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/01/Tokyo-Revengers-Episodes-in-Hindi-Subbed-Download-1080p-FHD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Tokyo Revengers — Season 3",
-          "url": "https://www.rareanimes.foo/tokyo-revengers-season-3-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/Tokyo-Revengers-Season-3-Episodes-Hindi-Subbed-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Tokyo Revengers — Season 4",
-          "url": "https://www.rareanimes.foo/tokyo-revengers-season-4-episodes-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Tokyo-Revengers-Season-4-Episodes-Hindi-Subbed-Download-HD.png",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "transformers-prime",
       "title": "Transformers Prime",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/02/Transformers-Prime-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.png",
@@ -37178,36 +38282,6 @@
           "url": "https://www.rareanimes.foo/the-angry-birds-2-2019-movie-hindi-dubbed-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/03/The-Angry-Birds-Movie-2-2019-Movie-Hindi-Dubbed-Download-HD.jpg",
           "type": "Movie",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "apothecary-diaries",
-      "title": "Apothecary Diaries",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/880a9a293ef5b71e1122e85543f8e86d-_1_.jpeg",
-      "featured": false,
-      "count": 3,
-      "items": [
-        {
-          "title": "The Apothecary Diaries — Season 1",
-          "url": "https://www.rareanimes.foo/the-apothecary-diaries-season-1-hindi-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/880a9a293ef5b71e1122e85543f8e86d-_1_.jpeg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "The Apothecary Diaries — Season 2",
-          "url": "https://www.rareanimes.foo/the-apothecary-diaries-season-2-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/02/The-Apothecary-Diaries-Season-2-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "The Apothecary Diaries — Season 3",
-          "url": "https://www.rareanimes.foo/the-apothecary-diaries-season-3-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Apothecary-Diaries-Season-3-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpg",
-          "type": "Series",
           "language": "Hindi Dub"
         }
       ]
@@ -37543,6 +38617,36 @@
       ]
     },
     {
+      "id": "detective-is-already-dead",
+      "title": "Detective Is Already Dead",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/11/The-Detective-Is-Already-Dead-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
+      "featured": false,
+      "count": 3,
+      "items": [
+        {
+          "title": "The Detective Is Already Dead — Season 1",
+          "url": "https://www.rareanimes.foo/the-detective-is-already-dead-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/11/The-Detective-Is-Already-Dead-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Detective Is Already Dead — Season 2",
+          "url": "https://www.rareanimes.foo/the-detective-is-already-dead-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Detective-Is-Already-Dead-Season-2-Hindi-Subbed-Episodes-Download-HD-2048x1152.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Detective Is Already Dead — Season 2",
+          "url": "https://rareanimes.mov/the-detective-is-already-dead-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/The-Detective-Is-Already-Dead-Season-2-Hindi-Subbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "ejen-ali",
       "title": "Ejen Ali",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2018/11/Ejen-Ali-Season-1-Hindi-Episodes-Download-360p-480p-720p-HD.jpg",
@@ -37753,6 +38857,36 @@
       ]
     },
     {
+      "id": "iceblade-sorcerer-shall-rule-the-world",
+      "title": "Iceblade Sorcerer Shall Rule the World",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/The-Iceblade-Sorcerer-Shall-Rule-the-World-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1151.webp",
+      "featured": false,
+      "count": 3,
+      "items": [
+        {
+          "title": "The Iceblade Sorcerer Shall Rule: The World — Season 1",
+          "url": "https://www.rareanimes.foo/the-iceblade-sorcerer-shall-rule-the-world-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/The-Iceblade-Sorcerer-Shall-Rule-the-World-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1151.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Iceblade Sorcerer Shall Rule: The World — Season 2",
+          "url": "https://www.rareanimes.foo/the-iceblade-sorcerer-shall-rule-the-world-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Iceblade-Sorcerer-Shall-Rule-the-World-Season-2-Hindi-Subbed-Episodes-Download-HD-2048x1152.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Iceblade Sorcerer Shall Rule: The World — Season 2",
+          "url": "https://rareanimes.mov/the-iceblade-sorcerer-shall-rule-the-world-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/The-Iceblade-Sorcerer-Shall-Rule-the-World-Season-2-Hindi-Subbed-Episodes-Download-HD.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "infinity-nado",
       "title": "Infinity Nado",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/05/Infinity-Nado-Season-1-Episodes-Hindi-Dubbed-Download-HD.jpg",
@@ -37957,6 +39091,36 @@
           "title": "The Little Mermaid Attack of the Pirates (2015)",
           "url": "https://www.rareanimes.foo/the-little-mermaid-attack-of-the-pirates-2015-movie-hindi-download-fhd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2021/07/The-Little-Mermaid-Attack-of-the-Pirates-2015-Dual-Audio-Hindi-480p-720p-1080p-HD-WEB-DL-10bit-HEVC-ESub-990x556.jpg",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "lupin-the-3rd",
+      "title": "Lupin the 3rd",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Lupin-the-3rd-Part-IV-The-Italian-Adventure-Hindi-Dubbed-Episodes-Download-HD.jpg",
+      "featured": false,
+      "count": 3,
+      "items": [
+        {
+          "title": "Lupin the 3rd Part IV: The Italian Adventure",
+          "url": "https://www.rareanimes.foo/lupin-the-3rd-part-iv-the-italian-adventure-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Lupin-the-3rd-Part-IV-The-Italian-Adventure-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Lupin the 3rd Part IV: The Italian Adventure",
+          "url": "https://rareanimes.mov/lupin-the-3rd-part-iv-the-italian-adventure-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/Lupin-the-3rd-Part-IV-The-Italian-Adventure-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Lupin the 3rd vs Cats Eye (2023)",
+          "url": "https://www.rareanimes.foo/lupin-the-3rd-vs-cats-eye-movie-2023-hindi-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/01/Lupin-the-3rd-vs-Cats-Eye-Movie-2023-Hindi-Download-HD.jpg",
           "type": "Movie",
           "language": "Hindi Dub"
         }
@@ -38258,6 +39422,36 @@
           "url": "https://www.rareanimes.foo/paw-patrol-the-mighty-movie-2023-hindi-dubbed-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/11/PAW-Patrol-The-Mighty-Movie-2023-Hindi-Dubbed-Download-HD.jpg",
           "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "ramparts-of-ice",
+      "title": "Ramparts of Ice",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/04/The-Ramparts-of-Ice-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
+      "featured": false,
+      "count": 3,
+      "items": [
+        {
+          "title": "The Ramparts of Ice — Season 1",
+          "url": "https://www.rareanimes.foo/the-ramparts-of-ice-season-1-hindi-tamil-telugu-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/04/The-Ramparts-of-Ice-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Ramparts of Ice — Season 2",
+          "url": "https://www.rareanimes.foo/the-ramparts-of-ice-season-2-hindi-tamil-telugu-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Ramparts-of-Ice-Season-2-Hindi-Tamil-Telugu-Dubbed-Episodes-Download-HD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Ramparts of Ice — Season 2",
+          "url": "https://rareanimes.mov/the-ramparts-of-ice-season-2-hindi-tamil-telugu-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/The-Ramparts-of-Ice-Season-2-Hindi-Tamil-Telugu-Dubbed-Episodes-Download-HD.png",
+          "type": "Series",
           "language": "Hindi Dub"
         }
       ]
@@ -38874,6 +40068,29 @@
           "url": "https://www.rareanimes.foo/the-angel-next-door-spoils-me-rotten-season-2-hindi-dubbed-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/04/The-Angel-Next-Door-Spoils-Me-Rotten-Season-2-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpg",
           "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "arthur-christmas",
+      "title": "Arthur Christmas",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/Arthur-Christmas-2011-Movie-Hindi-Download-HD-2048x1152.jpg",
+      "featured": false,
+      "count": 2,
+      "items": [
+        {
+          "title": "Arthur Christmas (2011)",
+          "url": "https://www.rareanimes.foo/arthur-christmas-2011-movie-hindi-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/Arthur-Christmas-2011-Movie-Hindi-Download-HD-2048x1152.jpg",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Arthur Christmas (2011)",
+          "url": "https://rareanimes.mov/arthur-christmas-2011-movie-hindi-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2024/12/Arthur-Christmas-2011-Movie-Hindi-Download-HD.jpg",
+          "type": "Movie",
           "language": "Hindi Dub"
         }
       ]
@@ -39500,29 +40717,6 @@
       ]
     },
     {
-      "id": "detective-is-already-dead",
-      "title": "Detective Is Already Dead",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/11/The-Detective-Is-Already-Dead-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
-      "featured": false,
-      "count": 2,
-      "items": [
-        {
-          "title": "The Detective Is Already Dead — Season 1",
-          "url": "https://www.rareanimes.foo/the-detective-is-already-dead-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/11/The-Detective-Is-Already-Dead-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "The Detective Is Already Dead — Season 2",
-          "url": "https://www.rareanimes.foo/the-detective-is-already-dead-season-2-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Detective-Is-Already-Dead-Season-2-Hindi-Subbed-Episodes-Download-HD-2048x1152.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "devil-may-cry",
       "title": "Devil May Cry",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/04/Devil-May-Cry-Season-1-Hindi-Episodes-Download-HD.jpg",
@@ -39540,6 +40734,29 @@
           "title": "Devil May Cry — Season 2",
           "url": "https://www.rareanimes.foo/devil-may-cry-season-2-hindi-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/05/Devil-May-Cry-Season-2-Hindi-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "devils-crest",
+      "title": "Devils Crest",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/11/Devils-Crest-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpeg",
+      "featured": false,
+      "count": 2,
+      "items": [
+        {
+          "title": "Devils Crest — Season 1",
+          "url": "https://www.rareanimes.foo/devils-crest-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/11/Devils-Crest-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpeg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Devils Crest — Season 1",
+          "url": "https://rareanimes.mov/devils-crest-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/11/Devils-Crest-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpeg",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -39661,6 +40878,29 @@
       ]
     },
     {
+      "id": "exiled-heavy-knight-knows-how-to-game-the-system",
+      "title": "Exiled Heavy Knight Knows How to Game the System",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/08/The-Exiled-Heavy-Knight-Knows-How-to-Game-the-System-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
+      "featured": false,
+      "count": 2,
+      "items": [
+        {
+          "title": "The Exiled Heavy Knight Knows How to Game: The System — Season 1",
+          "url": "https://www.rareanimes.foo/the-exiled-heavy-knight-knows-how-to-game-the-system-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/08/The-Exiled-Heavy-Knight-Knows-How-to-Game-the-System-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Exiled Heavy Knight Knows How to Game: The System — Season 1",
+          "url": "https://rareanimes.mov/the-exiled-heavy-knight-knows-how-to-game-the-system-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/08/The-Exiled-Heavy-Knight-Knows-How-to-Game-the-System-Season-1-Hindi-Dubbed-Episodes-Download-HD.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "farming-life-another-world",
       "title": "Farming Life Another World",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Farming-Life-in-Another-World-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
@@ -39679,6 +40919,52 @@
           "url": "https://www.rareanimes.foo/farming-life-in-another-world-season-2-hindi-dubbed-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Farming-Life-in-Another-World-Season-2-Hindi-Dubbed-Episodes-Download-HD.jpg",
           "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "firefly-wedding",
+      "title": "Firefly Wedding",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Firefly-Wedding-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
+      "featured": false,
+      "count": 2,
+      "items": [
+        {
+          "title": "Firefly Wedding — Season 1",
+          "url": "https://www.rareanimes.foo/firefly-wedding-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Firefly-Wedding-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Firefly Wedding — Season 1",
+          "url": "https://rareanimes.mov/firefly-wedding-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/Firefly-Wedding-Season-1-Hindi-Dubbed-Episodes-Download-HD.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "flintstone-christmas",
+      "title": "Flintstone Christmas",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/A-Flintstone-Christmas-1977-Movie-Hindi-Dubbed-Download-HD.webp",
+      "featured": false,
+      "count": 2,
+      "items": [
+        {
+          "title": "A Flintstone Christmas (1977)",
+          "url": "https://www.rareanimes.foo/a-flintstone-christmas-1977-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/A-Flintstone-Christmas-1977-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "A Flintstone Christmas (1977)",
+          "url": "https://rareanimes.mov/a-flintstone-christmas-1977-movie-hindi-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/A-Flintstone-Christmas-1977-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
           "language": "Hindi Dub"
         }
       ]
@@ -39839,6 +41125,29 @@
           "title": "Goldie Bear — Season 2",
           "url": "https://www.rareanimes.foo/goldie-bear-season-2-hindi-episodes-download-fhd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/12/Goldie-Bear-Season-2-Multi-Audio-Episodes-Download-FHD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "grotesqqque",
+      "title": "Grotesqqque",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/GROTESQQQUE-2026-Hindi-Tamil-Telugu-Dubbed-Download-HD.webp",
+      "featured": false,
+      "count": 2,
+      "items": [
+        {
+          "title": "Grotesqqque (2026)",
+          "url": "https://www.rareanimes.foo/grotesqqque-2026-hindi-tamil-telugu-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/GROTESQQQUE-2026-Hindi-Tamil-Telugu-Dubbed-Download-HD.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Grotesqqque (2026)",
+          "url": "https://rareanimes.mov/grotesqqque-2026-hindi-tamil-telugu-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/GROTESQQQUE-2026-Hindi-Tamil-Telugu-Dubbed-Download-HD.webp",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -40006,29 +41315,6 @@
       ]
     },
     {
-      "id": "iceblade-sorcerer-shall-rule-the-world",
-      "title": "Iceblade Sorcerer Shall Rule the World",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/The-Iceblade-Sorcerer-Shall-Rule-the-World-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1151.webp",
-      "featured": false,
-      "count": 2,
-      "items": [
-        {
-          "title": "The Iceblade Sorcerer Shall Rule: The World — Season 1",
-          "url": "https://www.rareanimes.foo/the-iceblade-sorcerer-shall-rule-the-world-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/The-Iceblade-Sorcerer-Shall-Rule-the-World-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1151.webp",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "The Iceblade Sorcerer Shall Rule: The World — Season 2",
-          "url": "https://www.rareanimes.foo/the-iceblade-sorcerer-shall-rule-the-world-season-2-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Iceblade-Sorcerer-Shall-Rule-the-World-Season-2-Hindi-Subbed-Episodes-Download-HD-2048x1152.webp",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "incredibles",
       "title": "Incredibles",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/07/Incredibles-2-2018-Movie-Hindi-Dubbed-Download-HD.webp",
@@ -40098,6 +41384,29 @@
       ]
     },
     {
+      "id": "klaus",
+      "title": "Klaus",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/12/Klaus-2019-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
+      "featured": false,
+      "count": 2,
+      "items": [
+        {
+          "title": "Klaus (2019)",
+          "url": "https://www.rareanimes.foo/klaus-2019-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/12/Klaus-2019-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Klaus (2019)",
+          "url": "https://rareanimes.mov/klaus-2019-movie-hindi-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2025/12/Klaus-2019-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "kpop-demon-hunters",
       "title": "Kpop Demon Hunters",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/06/KPop-Demon-Hunters-2025-Movie-Hindi-Dubbed-Download-HD.jpg",
@@ -40116,6 +41425,29 @@
           "url": "https://www.rareanimes.foo/kpop-demon-hunters-sing-along-2025-movie-hindi-dubbed-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/07/KPop-Demon-Hunters-Sing-Along-2025-Movie-Hindi-Dubbed-Download-HD.jpg",
           "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life",
+      "title": "Laid Off Cheat Granting Mage Enjoys a Second Lease on Life",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Laid-Off-Cheat-Granting-Mage-Enjoys-a-Second-Lease-on-Life-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
+      "featured": false,
+      "count": 2,
+      "items": [
+        {
+          "title": "The Laid Off Cheat Granting Mage Enjoys a Second Lease on Life — Season 1",
+          "url": "https://www.rareanimes.foo/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Laid-Off-Cheat-Granting-Mage-Enjoys-a-Second-Lease-on-Life-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Laid Off Cheat Granting Mage Enjoys a Second Lease on Life — Season 1",
+          "url": "https://rareanimes.mov/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/The-Laid-Off-Cheat-Granting-Mage-Enjoys-a-Second-Lease-on-Life-Season-1-Hindi-Dubbed-Episodes-Download-HD.webp",
+          "type": "Series",
           "language": "Hindi Dub"
         }
       ]
@@ -40213,29 +41545,6 @@
       ]
     },
     {
-      "id": "lupin-the-3rd",
-      "title": "Lupin the 3rd",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Lupin-the-3rd-Part-IV-The-Italian-Adventure-Hindi-Dubbed-Episodes-Download-HD.jpg",
-      "featured": false,
-      "count": 2,
-      "items": [
-        {
-          "title": "Lupin the 3rd Part IV: The Italian Adventure",
-          "url": "https://www.rareanimes.foo/lupin-the-3rd-part-iv-the-italian-adventure-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Lupin-the-3rd-Part-IV-The-Italian-Adventure-Hindi-Dubbed-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Lupin the 3rd vs Cats Eye (2023)",
-          "url": "https://www.rareanimes.foo/lupin-the-3rd-vs-cats-eye-movie-2023-hindi-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/01/Lupin-the-3rd-vs-Cats-Eye-Movie-2023-Hindi-Download-HD.jpg",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "marvels-spider-man",
       "title": "Marvels Spider-Man",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/12/Marvels-Spider-Man-2017-Season-1-Hindi-Episodes-Download-HD.jpg",
@@ -40300,6 +41609,29 @@
           "url": "https://www.rareanimes.foo/mashle-magic-and-muscles-season-2-hindi-dubbed-episodes-download-hd-2/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/01/7ce6bedc77c1c73383d404e7c1de2e4e.jpg",
           "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "mickey-saves-christmas",
+      "title": "Mickey Saves Christmas",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Mickey-Saves-Christmas-2022-Movie-Hindi-Dubbed-Download-HD.webp",
+      "featured": false,
+      "count": 2,
+      "items": [
+        {
+          "title": "Mickey Saves Christmas (2022)",
+          "url": "https://www.rareanimes.foo/mickey-saves-christmas-2022-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Mickey-Saves-Christmas-2022-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Mickey Saves Christmas (2022)",
+          "url": "https://rareanimes.mov/mickey-saves-christmas-2022-movie-hindi-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/Mickey-Saves-Christmas-2022-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
           "language": "Hindi Dub"
         }
       ]
@@ -40604,6 +41936,29 @@
       ]
     },
     {
+      "id": "pleasant-goat-and-big-big-wolf-bright-new-dawn",
+      "title": "Pleasant Goat and Big Big Wolf Bright New Dawn",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Pleasant-Goat-and-Big-Big-Wolf-Bright-New-Dawn-2025-Movie-Hindi-Dubbed-Download-HD.jpg",
+      "featured": false,
+      "count": 2,
+      "items": [
+        {
+          "title": "Pleasant Goat and Big Big Wolf Bright New Dawn (2025)",
+          "url": "https://www.rareanimes.foo/pleasant-goat-and-big-big-wolf-bright-new-dawn-2025-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Pleasant-Goat-and-Big-Big-Wolf-Bright-New-Dawn-2025-Movie-Hindi-Dubbed-Download-HD.jpg",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Pleasant Goat and Big Big Wolf Bright New Dawn (2025)",
+          "url": "https://rareanimes.mov/pleasant-goat-and-big-big-wolf-bright-new-dawn-2025-movie-hindi-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/Pleasant-Goat-and-Big-Big-Wolf-Bright-New-Dawn-2025-Movie-Hindi-Dubbed-Download-HD.jpg",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "poohs-heffalump",
       "title": "Poohs Heffalump",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/06/Poohs-Heffalump-Movie-2005-Movie-Hindi-Dubbed-Download-HD.jpg",
@@ -40667,29 +42022,6 @@
           "title": "Radiant — Season 2 (2019)",
           "url": "https://www.rareanimes.foo/radiant-season-2-2019-hindi-dubbed-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/07/radiant-anime-season-2-in-hindi.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "ramparts-of-ice",
-      "title": "Ramparts of Ice",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/04/The-Ramparts-of-Ice-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
-      "featured": false,
-      "count": 2,
-      "items": [
-        {
-          "title": "The Ramparts of Ice — Season 1",
-          "url": "https://www.rareanimes.foo/the-ramparts-of-ice-season-1-hindi-tamil-telugu-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/04/The-Ramparts-of-Ice-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "The Ramparts of Ice — Season 2",
-          "url": "https://www.rareanimes.foo/the-ramparts-of-ice-season-2-hindi-tamil-telugu-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Ramparts-of-Ice-Season-2-Hindi-Tamil-Telugu-Dubbed-Episodes-Download-HD.png",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -40805,6 +42137,29 @@
           "title": "Rurouni Kenshin — Season 2",
           "url": "https://www.rareanimes.foo/rurouni-kenshin-season-2-hindi-dubbed-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/10/Rurouni-Kenshin-Season-2-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "scrooge-a-christmas-carol",
+      "title": "Scrooge a Christmas Carol",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/12/Scrooge-A-Christmas-Carol-2022-Hindi-Dubbed-Download-HD.jpeg",
+      "featured": false,
+      "count": 2,
+      "items": [
+        {
+          "title": "Scrooge a Christmas Carol (2022)",
+          "url": "https://www.rareanimes.foo/scrooge-a-christmas-carol-2022-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/12/Scrooge-A-Christmas-Carol-2022-Hindi-Dubbed-Download-HD.jpeg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Scrooge a Christmas Carol (2022)",
+          "url": "https://rareanimes.mov/scrooge-a-christmas-carol-2022-hindi-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2022/12/Scrooge-A-Christmas-Carol-2022-Hindi-Dubbed-Download-HD.jpeg",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -41012,6 +42367,29 @@
           "title": "Tarzan II (2005)",
           "url": "https://www.rareanimes.foo/tarzan-ii-2005-movie-hindi-dubbed-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/06/Tarzan-II-2005-Movie-Hindi-Dubbed-Download-HD.jpg",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "that-christmas",
+      "title": "That Christmas",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/That-Christmas-2024-Movie-Hindi-Download-HD-2048x1152.jpg",
+      "featured": false,
+      "count": 2,
+      "items": [
+        {
+          "title": "That Christmas (2024)",
+          "url": "https://www.rareanimes.foo/that-christmas-2024-movie-hindi-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/That-Christmas-2024-Movie-Hindi-Download-HD-2048x1152.jpg",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "That Christmas (2024)",
+          "url": "https://rareanimes.mov/that-christmas-2024-movie-hindi-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2024/12/That-Christmas-2024-Movie-Hindi-Download-HD.jpg",
           "type": "Movie",
           "language": "Hindi Dub"
         }
@@ -41790,22 +43168,6 @@
           "url": "https://www.rareanimes.foo/are-you-afraid-of-the-dark-hindi-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/03/Are-You-Afraid-of-the-Dark-Hindi-Episodes-Download-360p-480p-720p-HD.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "arthur-christmas",
-      "title": "Arthur Christmas",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/Arthur-Christmas-2011-Movie-Hindi-Download-HD-2048x1152.jpg",
-      "featured": false,
-      "count": 1,
-      "items": [
-        {
-          "title": "Arthur Christmas (2011)",
-          "url": "https://www.rareanimes.foo/arthur-christmas-2011-movie-hindi-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/Arthur-Christmas-2011-Movie-Hindi-Download-HD-2048x1152.jpg",
-          "type": "Movie",
           "language": "Hindi Dub"
         }
       ]
@@ -43251,22 +44613,6 @@
       ]
     },
     {
-      "id": "devils-crest",
-      "title": "Devils Crest",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/11/Devils-Crest-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpeg",
-      "featured": false,
-      "count": 1,
-      "items": [
-        {
-          "title": "Devils Crest — Season 1",
-          "url": "https://www.rareanimes.foo/devils-crest-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/11/Devils-Crest-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpeg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "dog-man",
       "title": "Dog Man",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/06/Dog-Man-2025-Movie-Hindi-Download-HD.jpg",
@@ -43715,22 +45061,6 @@
       ]
     },
     {
-      "id": "exiled-heavy-knight-knows-how-to-game-the-system",
-      "title": "Exiled Heavy Knight Knows How to Game the System",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/08/The-Exiled-Heavy-Knight-Knows-How-to-Game-the-System-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
-      "featured": false,
-      "count": 1,
-      "items": [
-        {
-          "title": "The Exiled Heavy Knight Knows How to Game: The System — Season 1",
-          "url": "https://www.rareanimes.foo/the-exiled-heavy-knight-knows-how-to-game-the-system-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/08/The-Exiled-Heavy-Knight-Knows-How-to-Game-the-System-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "exploding-kittens",
       "title": "Exploding Kittens",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/07/Exploding-Kittens-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
@@ -43859,22 +45189,6 @@
       ]
     },
     {
-      "id": "firefly-wedding",
-      "title": "Firefly Wedding",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Firefly-Wedding-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
-      "featured": false,
-      "count": 1,
-      "items": [
-        {
-          "title": "Firefly Wedding — Season 1",
-          "url": "https://www.rareanimes.foo/firefly-wedding-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Firefly-Wedding-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "first-dragon-carp-reborn",
       "title": "First Dragon Carp Reborn",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/First-Dragon-Yuan-Long-Season-1-Hindi-Dubbed-Episodes-Download-HD.webp",
@@ -43965,22 +45279,6 @@
           "title": "Flavors of Youth",
           "url": "https://www.rareanimes.foo/flavors-of-youth-movie-hindi-dubbed-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/02/Flavors-of-Youth-Movie-Hindi-Dubbed-Download-HD.jpg",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "flintstone-christmas",
-      "title": "Flintstone Christmas",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/A-Flintstone-Christmas-1977-Movie-Hindi-Dubbed-Download-HD.webp",
-      "featured": false,
-      "count": 1,
-      "items": [
-        {
-          "title": "A Flintstone Christmas (1977)",
-          "url": "https://www.rareanimes.foo/a-flintstone-christmas-1977-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/A-Flintstone-Christmas-1977-Movie-Hindi-Dubbed-Download-HD.webp",
           "type": "Movie",
           "language": "Hindi Dub"
         }
@@ -44605,22 +45903,6 @@
           "title": "The Grimm Variations — Season 1",
           "url": "https://www.rareanimes.foo/the-grimm-variations-season-1-hindi-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/The-Grimm-Variations-Season-1-Hindi-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "grotesqqque",
-      "title": "Grotesqqque",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/GROTESQQQUE-2026-Hindi-Tamil-Telugu-Dubbed-Download-HD.webp",
-      "featured": false,
-      "count": 1,
-      "items": [
-        {
-          "title": "Grotesqqque (2026)",
-          "url": "https://www.rareanimes.foo/grotesqqque-2026-hindi-tamil-telugu-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/GROTESQQQUE-2026-Hindi-Tamil-Telugu-Dubbed-Download-HD.webp",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -45459,22 +46741,6 @@
       ]
     },
     {
-      "id": "klaus",
-      "title": "Klaus",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/12/Klaus-2019-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
-      "featured": false,
-      "count": 1,
-      "items": [
-        {
-          "title": "Klaus (2019)",
-          "url": "https://www.rareanimes.foo/klaus-2019-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/12/Klaus-2019-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "konosuba-an-explosion-on-this-wonderful-world",
       "title": "Konosuba an Explosion on This Wonderful World",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/09/KONOSUBA-–-An-Explosion-on-This-Wonderful-World-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpg",
@@ -45549,22 +46815,6 @@
           "title": "Kusunokis Garden of Gods — Season 1",
           "url": "https://www.rareanimes.foo/kusunokis-garden-of-gods-season-1-hindi-dubbed-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/04/Kusunokis-Garden-of-Gods-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.png",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life",
-      "title": "Laid Off Cheat Granting Mage Enjoys a Second Lease on Life",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Laid-Off-Cheat-Granting-Mage-Enjoys-a-Second-Lease-on-Life-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
-      "featured": false,
-      "count": 1,
-      "items": [
-        {
-          "title": "The Laid Off Cheat Granting Mage Enjoys a Second Lease on Life — Season 1",
-          "url": "https://www.rareanimes.foo/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Laid-Off-Cheat-Granting-Mage-Enjoys-a-Second-Lease-on-Life-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -46573,22 +47823,6 @@
           "title": "Mickey Donald Goofy: The Three Musketeers (2004)",
           "url": "https://www.rareanimes.foo/mickey-donald-goofy-the-three-musketeers-2004-movie-hindi-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/06/Mickey-Donald-Goofy-The-Three-Musketeers-2004-Movie-Hindi-Download-HD.jpg",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "mickey-saves-christmas",
-      "title": "Mickey Saves Christmas",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Mickey-Saves-Christmas-2022-Movie-Hindi-Dubbed-Download-HD.webp",
-      "featured": false,
-      "count": 1,
-      "items": [
-        {
-          "title": "Mickey Saves Christmas (2022)",
-          "url": "https://www.rareanimes.foo/mickey-saves-christmas-2022-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Mickey-Saves-Christmas-2022-Movie-Hindi-Dubbed-Download-HD.webp",
           "type": "Movie",
           "language": "Hindi Dub"
         }
@@ -47699,22 +48933,6 @@
       ]
     },
     {
-      "id": "pleasant-goat-and-big-big-wolf-bright-new-dawn",
-      "title": "Pleasant Goat and Big Big Wolf Bright New Dawn",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Pleasant-Goat-and-Big-Big-Wolf-Bright-New-Dawn-2025-Movie-Hindi-Dubbed-Download-HD.jpg",
-      "featured": false,
-      "count": 1,
-      "items": [
-        {
-          "title": "Pleasant Goat and Big Big Wolf Bright New Dawn (2025)",
-          "url": "https://www.rareanimes.foo/pleasant-goat-and-big-big-wolf-bright-new-dawn-2025-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Pleasant-Goat-and-Big-Big-Wolf-Bright-New-Dawn-2025-Movie-Hindi-Dubbed-Download-HD.jpg",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "ploey-you-never-fly-alone",
       "title": "Ploey You Never Fly Alone",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/03/Ploey-You-Never-Fly-Alone-2018-Movie-Hindi-Dubbed-Download-HD.webp",
@@ -48637,22 +49855,6 @@
           "title": "Scott Pilgrim Takes Off — Season 1",
           "url": "https://www.rareanimes.foo/scott-pilgrim-takes-off-season-1-hindi-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/09/Scott-Pilgrim-Takes-Off-Season-1-Hindi-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "scrooge-a-christmas-carol",
-      "title": "Scrooge a Christmas Carol",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/12/Scrooge-A-Christmas-Carol-2022-Hindi-Dubbed-Download-HD.jpeg",
-      "featured": false,
-      "count": 1,
-      "items": [
-        {
-          "title": "Scrooge a Christmas Carol (2022)",
-          "url": "https://www.rareanimes.foo/scrooge-a-christmas-carol-2022-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/12/Scrooge-A-Christmas-Carol-2022-Hindi-Dubbed-Download-HD.jpeg",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -49774,22 +50976,6 @@
           "url": "https://www.rareanimes.foo/terror-in-resonance-season-1-hindi-dubbed-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/02/Terror-in-Resonance-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "that-christmas",
-      "title": "That Christmas",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/That-Christmas-2024-Movie-Hindi-Download-HD-2048x1152.jpg",
-      "featured": false,
-      "count": 1,
-      "items": [
-        {
-          "title": "That Christmas (2024)",
-          "url": "https://www.rareanimes.foo/that-christmas-2024-movie-hindi-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/That-Christmas-2024-Movie-Hindi-Download-HD-2048x1152.jpg",
-          "type": "Movie",
           "language": "Hindi Dub"
         }
       ]
