@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-27T04:51:43Z",
-  "items": 2007,
+  "updated": "2026-12-28T05:18:44Z",
+  "items": 2037,
   "franchises": [
     {
       "id": "naruto-and-shippuden",
       "title": "Naruto & Shippuden",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/08/Naruto-Season-1.jpg",
       "featured": true,
-      "count": 35,
+      "count": 36,
       "items": [
         {
           "title": "Naruto — Season 1",
@@ -2825,6 +2825,13 @@
           "title": "Naruto Shippuden — Season 19",
           "url": "https://rareanimes.mov/naruto-shippuden-season-19-episodes-hindi-dubbed-download-hd/",
           "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/Naruto-Shippuden-Season-19-–-Episodes-Hindi-Dubbed-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Naruto Shippuden — Season 19",
+          "url": "https://www.rareanimes.click/naruto-shippuden-season-19-episodes-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/12/Naruto-Shippuden-Season-19-–-Episodes-Hindi-Dubbed-Download-HD.jpg",
           "type": "Series",
           "language": "Hindi Dub"
         },
@@ -9490,7 +9497,7 @@
       "title": "Dragon Ball",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/09/dbs2.jpg",
       "featured": true,
-      "count": 57,
+      "count": 58,
       "items": [
         {
           "title": "Dragon Ball — Season 2 (1986)",
@@ -12346,6 +12353,13 @@
           "language": "Hindi Dub"
         },
         {
+          "title": "Dragon Ball Super Beerus Remake",
+          "url": "https://www.rareanimes.click/dragon-ball-super-beerus-remake-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/10/Dragon-Ball-Super-Beerus-REMAKE-Hindi-Subbed-Episodes-Download-HD.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
           "title": "Dragon Ball Super India Announcement",
           "url": "https://www.rareanimes.foo/dragon-ball-super-india-announcement/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/05/Dragon-Ball-Super-on-Cartoon-Network-India.jpg",
@@ -13055,7 +13069,7 @@
       "title": "Doraemon",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2019/02/Doraemon_1-1320x742.jpg",
       "featured": true,
-      "count": 67,
+      "count": 69,
       "items": [
         {
           "title": "Doraemon — Season 1",
@@ -16953,6 +16967,13 @@
           "language": "Hindi Dub"
         },
         {
+          "title": "Doraemon Christmas Connection Special (1979)",
+          "url": "https://www.rareanimes.click/doraemon-1979-christmas-connection-special-episode-hindi-tamil-telugu-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/12/Doraemon-1979-Christmas-Connection-–-Special-Episode-Hindi-Tamil-Telugu-Dubbed-Download-HD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
           "title": "Doraemon Kali Khopdi Ka Khazana Special",
           "url": "https://www.rareanimes.foo/doraemon-kali-khopdi-ka-khazana-hindi-special-episode-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/10/Doraemon-Kali-Khopdi-Ka-Khazana-Hindi-Special-Episode-Download-1320x742.png",
@@ -16970,6 +16991,13 @@
           "title": "Doraemon Santa Mail Special (1996)",
           "url": "https://rareanimes.mov/doraemon-1996-santa-mail-special-episode-hindi-tamil-telugu-dubbed-download-hd/",
           "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/Doraemon-1996-Santa-Mail-–-Special-Episode-Hindi-Tamil-Telugu-Dubbed-Download-HD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Doraemon Santa Mail Special (1996)",
+          "url": "https://www.rareanimes.click/doraemon-1996-santa-mail-special-episode-hindi-tamil-telugu-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/12/Doraemon-1996-Santa-Mail-–-Special-Episode-Hindi-Tamil-Telugu-Dubbed-Download-HD.png",
           "type": "Series",
           "language": "Hindi Dub"
         },
@@ -33801,6 +33829,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2018/12/Power-Rangers-Season-21-Super-Megaforce-Hindi-Episodes-Download-360p-480p-720p-HD-1320x742.jpg",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://www.rareanimes.foo/power-rangers-super-megaforce-season-21-2014-hindi-download-hd/",
           "episodes": [
             {
               "name": "Episode 01 – Super Megaforce Hindi",
@@ -33882,8 +33911,7 @@
               "name": "Episode 20 – Legendary Battle Hindi",
               "url": "https://animetoonhindi.com/zipper/?url=b5SiOFmakw8hWpXNhqyf0YtqIi644oTo%2BdOdogF8KS7Rgj3k1m%2FRT%2Bea00xXwU3hrJv7xFPbkdk5Uugm%2FysK2kjTR2sRZg%3D%3D"
             }
-          ],
-          "archive_url": "https://www.rareanimes.foo/power-rangers-super-megaforce-season-21-2014-hindi-download-hd/"
+          ]
         },
         {
           "title": "Power Rangers Super Ninja Steel — Season 25 (2018)",
@@ -33891,6 +33919,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2021/01/Power-Rangers-Super-Ninja-Steel-Season-25-2018-Hindi-Download-HD.jpg",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://www.rareanimes.foo/power-rangers-super-ninja-steel-season-25-2018-hindi-download-hd/",
           "episodes": [
             {
               "name": "Episode 01 – Echoes of Evil Hindi",
@@ -33980,8 +34009,7 @@
               "name": "Episode 22 – The Poisy Show Hindi",
               "url": "https://animetoonhindi.com/zipper/?url=E2sjA96EP9l9Q3%2BJ54U41KJq%2Fei1rdrEUWaZCOc%2F3LKpgKH14ru3yU7cuZk5qxCmQUwO08R%2FRD0DVHZRfVkn68iGGmYCEg%3D%3D"
             }
-          ],
-          "archive_url": "https://www.rareanimes.foo/power-rangers-super-ninja-steel-season-25-2018-hindi-download-hd/"
+          ]
         },
         {
           "title": "Power Rangers Super Samurai — Season 19 (2012)",
@@ -33989,6 +34017,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2018/07/Power-Rangers-Season-19-Super-Samurai-Hindi-Dubbed-Episodes-Download-360p-480p-720p-HD-1080p-FHD.jpg",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://www.rareanimes.foo/power-rangers-super-samurai-season-19-2012-hindi-download-hd/",
           "episodes": [
             {
               "name": "Episode 01 – Super Samurai Hindi",
@@ -34078,8 +34107,7 @@
               "name": "Episode 22 – Stuck on Christmas Hindi",
               "url": "https://animetoonhindi.com/zipper/?url=3x4jREbu0jk4pkZLRz56SVrCTmodGh%2BohIVG%2F%2BD3J7HgpqEFt3KVP3Vrp2goU%2BTbd2HF%2F8vDH9COj8SfNEjSr96PAyzoyA%3D%3D"
             }
-          ],
-          "archive_url": "https://www.rareanimes.foo/power-rangers-super-samurai-season-19-2012-hindi-download-hd/"
+          ]
         },
         {
           "title": "Power Rangers Time Force — Season 9 (2001)",
@@ -34087,6 +34115,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2018/08/Power-Rangers-Time-Force-Season-9-Hindi-Episodes-Download-720p-HD.jpg",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://www.rareanimes.foo/power-rangers-time-force-season-9-2001-hindi-download-hd/",
           "episodes": [
             {
               "name": "Episode 01 – Force from the Future (1) Hindi",
@@ -34248,8 +34277,7 @@
               "name": "Episode 40 – The End of Time (3) Hindi",
               "url": "https://animetoonhindi.com/zipper/?url=LyrekqP9moOOpQwOolotfmCUiDH3oMgED6iXF2qTL8mSBmLEu6OlMi3DAg41LlqV739DbDXqeX8STuImf9FXE6Qnbhx1Bw%3D%3D"
             }
-          ],
-          "archive_url": "https://www.rareanimes.foo/power-rangers-time-force-season-9-2001-hindi-download-hd/"
+          ]
         },
         {
           "title": "Power Rangers Turbo — Season 5 (1997)",
@@ -34257,6 +34285,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/01/Power-Rangers-Turbo-Season-5-1997-Hindi-Download-HD.png",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://www.rareanimes.foo/power-rangers-turbo-season-5-1997-hindi-download-hd/",
           "episodes": [
             {
               "name": "Episode 01 – Shift into Turbo (1) Hindi",
@@ -34426,8 +34455,7 @@
               "name": "Episode 45 – Chase Into Space (2) Hindi",
               "url": "https://animetoonhindi.com/zipper/?url=Onr9eTtSsoc1z%2Fx5BT%2FzF4fKmjJTeBLeZxiMNjURxaqY1en2mJvaqAVFjPpf6VDxoUlEkGoHFbyuA0Evh%2BeuoGFjt47J%2Fg%3D%3D"
             }
-          ],
-          "archive_url": "https://www.rareanimes.foo/power-rangers-turbo-season-5-1997-hindi-download-hd/"
+          ]
         },
         {
           "title": "Power Rangers Wild Force — Season 10 (2002)",
@@ -34435,6 +34463,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2018/12/Power-Rangers-Wild-Force-Season-10-Hindi-Episodes-Download-720p-HD-1320x742.jpg",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://www.rareanimes.foo/power-rangers-wild-force-season-10-2002-hindi-download-hd/",
           "episodes": [
             {
               "name": "Episode 01 – Lionheart Hindi",
@@ -34596,8 +34625,7 @@
               "name": "Episode 40 – The End of the Power Rangers (2) Hindi",
               "url": "https://animetoonhindi.com/zipper/?url=enbG7Ju6B4QiG5yjIKL7Zxz78jyy5Q9PWTNmHNwBVkDCmyHuT0eU2FgR6rNP1zC6ASBHN99TcGM8%2FaRduJXRZ0TMLGaXHQ%3D%3D"
             }
-          ],
-          "archive_url": "https://www.rareanimes.foo/power-rangers-wild-force-season-10-2002-hindi-download-hd/"
+          ]
         },
         {
           "title": "Power Rangers Zeo — Season 4 (1996)",
@@ -34605,6 +34633,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/01/Power-Rangers-Zeo-Season-4-1996-Hindi-Download-HD.png",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://www.rareanimes.foo/power-rangers-zeo-season-4-1996-hindi-download-hd/",
           "episodes": [
             {
               "name": "Episode 01 – A Zeo Beginning (1) Hindi",
@@ -34782,8 +34811,7 @@
               "name": "Episode 50 – A Season to Remember Hindi",
               "url": "https://animetoonhindi.com/zipper/?url=hwJuyu%2FTrM7VPoxSrA65c2T1JNDwCM%2Fre4A%2Brci12uHKcjHKWRm2hG76KKaV1YQeFSt72%2By0prOpX9WlLeQ4dbA1RO1zow%3D%3D"
             }
-          ],
-          "archive_url": "https://www.rareanimes.foo/power-rangers-zeo-season-4-1996-hindi-download-hd/"
+          ]
         },
         {
           "title": "Mighty Morphin Power Rangers Once Always (2023)",
@@ -34827,28 +34855,1180 @@
           "url": "https://www.rareanimes.foo/the-tom-and-jerry-show-season-1-hindi-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/09/The-Tom-and-Jerry-Show-Season-1-Hindi-Episodes-Download-HD-2048x1152.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
+          "language": "Hindi Dub",
+          "episodes": [
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 01",
+              "url": "https://animetoonhindi.com/zipper/?url=JGvsW%2B%2BJCNUBtN5qtMRr1MdkUJTRk2rjAzCTJf%2BuIKzXlOZiBxTeq9BhQoV%2B7GKS4cAjV5ssqlWdLq69pQmBpqBA9ROIFjwX7Zkoe1rTVm8%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 02",
+              "url": "https://animetoonhindi.com/zipper/?url=DcukfD%2F5vPLP4IJLq5PRqWeWOG1lFuCKafEHIw4hLw3kj0a9OOozpI4sBtVQeVU1%2BCiZ54rluW48LvJJokv8F0R1R9KFAxP2zgXPtq9GDxI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 03",
+              "url": "https://animetoonhindi.com/zipper/?url=rl6%2Bv3ipUavcLLsPNphDkpKAIJmJtkpzcmc3gHlS%2Fm%2F2aAe9UhDc41%2FiH1Qqr4U%2B3EAPQLnHGZ0cofff7bcMCc%2FxWpQiVo67LsCDs8oHYkc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 04",
+              "url": "https://animetoonhindi.com/zipper/?url=4Opm5XKd5Pn3c8Duwhn9vM%2BpIOxQIYxUGeik%2FpuBCy9QROT0lvMkJP5cSywBbknx9DQa9MqMOOPEV5u3EBs%2Fb9Gv35qbgdPe%2Bi6oDtjaviM%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 05",
+              "url": "https://animetoonhindi.com/zipper/?url=6A1Nj0LODRxlBbgVvHLeKt3jg8e5eODuTzLKsOVKyC3kpHu7HnOrTLfd73eiWH%2BIay2zBr95WY%2FfV2V8avnq9AIuUoFTgzG4Uu4G2u%2Br2%2FM%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 06",
+              "url": "https://animetoonhindi.com/zipper/?url=b3CahQlSCg9swYWgJMl0jlFyLJ4csDkS3pAKVd13FpdShY3XJFaVAGFkj7MBjGxjPrOegfmCbNcVIJBFETTC67bPkpWz7Y%2B1RbNbs3BdyhE%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 07",
+              "url": "https://animetoonhindi.com/zipper/?url=Njrrpx7dNx%2FxKcZc8dsHFeaMh1YSHI%2F%2FSNGhon5FpTIXyZZlZk9aH1aXQICu6ry8Ph40eIX38amcCtop6a%2Fp4kn%2BYNSgSOdV2gwEhDas5aU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 08",
+              "url": "https://animetoonhindi.com/zipper/?url=H0r1OG8tqogELITF5N2y%2B6HzuPf7k6nk6hKja5l7muJs0G%2BEwIjaeS2kG3YdVJFhqqm2wD%2Bu5Y3QfV2ncBvU33nE8VpmU7aecIHwIho7uTw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 09",
+              "url": "https://animetoonhindi.com/zipper/?url=E6qYmSbCwrxCejFjxLmlxQqiKjOuhMqKmKZ%2F8rKPsSmmnZARkJHGssDk%2BJg%2BtcEiIxdtfaK45AqA56ToJTss2FWO49QJs8mIAPd4Ntseeec%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 10",
+              "url": "https://animetoonhindi.com/zipper/?url=F%2BQmakKAOGSg0JKOvNeVrt7NmJxjD%2FkLznB7aC1tjvHBY1nlzt688Q%2B4rGvTgRkV4OG%2FVdZoqexlViSBpcXchGbgd10Z%2FL%2ByTEEzlqWg8A8%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 11",
+              "url": "https://animetoonhindi.com/zipper/?url=E%2FxGo%2B8YQC7BsQtCgka4tFWBJVRBC9PIw6zPb7%2FXpz812qFY3yuKgGec70Q%2BkL%2Fzfx0DbmNkWF2kd2HOzaiiQlcmoijFvCrWStyUXAxgycw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 12",
+              "url": "https://animetoonhindi.com/zipper/?url=8vVE%2FDio2CNs6gSNx3wVt5780c9PkXnY%2F5pRj4BtDzQlR9%2Fhq9AK7YXFlMI%2FeNwK8WWzdVI58dpS15ygd6%2BXoxPDdNyti3EwpC%2FDIgTxT2c%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 13",
+              "url": "https://animetoonhindi.com/zipper/?url=iEx30JTP8gx1gAKWhWpUPH3Kk9BdgF7KouP9cnYqe2bCXGJvnZ%2FuPFX4byvHYwB1LcnBx%2BojETUF4Ki7fR3tT2pTta8hXnlz%2BsKV0oXQulI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 14",
+              "url": "https://animetoonhindi.com/zipper/?url=6E%2BUtIXiSosGgKMdQy16eoJ542RNaPJ2G%2FQnIdx49%2BVlAM%2F7fKK9R7mXvAyqESB1GbJydS8L8Avm6FHz3LQTV8G5g%2BKZ9lRNywMCIAM3Tw0%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 15",
+              "url": "https://animetoonhindi.com/zipper/?url=xiroTxOKBFexXblqFk9zriT43cxO0gdoICee0Z1%2FVJCiI0Io9Qkjn%2B1lXZg5N6zwRj3T5ZS8%2Fjx2wZKEWsZ9MdsS%2FxZsZzuR9poAbHjirEo%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 16",
+              "url": "https://animetoonhindi.com/zipper/?url=h34RUtsXDaRnsVlWs4A5oLcGczSdc7XgVUQrAIpQxl%2BvERuvUosulfnFKR2RmwAprWPyvotMkev4oAJ9Eayp%2BmehJHBV09VfZBM8mT6rj%2FE%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 17",
+              "url": "https://animetoonhindi.com/zipper/?url=oU2FzVLZ7th8AkNCXy2K%2FQAiZyGnNanTELhE5t%2BjQyHWqkmCrCVUVzok79LMLG41h9N1qrv0U7B0190zjxXRoxs0zc5E83IeDWVVyIMADwc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 18",
+              "url": "https://animetoonhindi.com/zipper/?url=1xo%2Fx3JNgrk0fOKAk%2FOuamhlbZBxW8rBRnMvPJuYkL%2F1yT2XV1Kv0dpe6n9OoS795oQtbhBjAACaZZ3IZZbwxYJI5OQyIDZBH5%2BxhI3S8VU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 19",
+              "url": "https://animetoonhindi.com/zipper/?url=kmhalCQQ5HqS82KNBRZxEYe2VyTaCD%2FurupYSEG97w1T9jsNvRiQS9hJnQWLEJwKGjfS0tQVfReMnoQZVM1dWkfG1zcGthx2nkhQBgZ9Wos%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 20",
+              "url": "https://animetoonhindi.com/zipper/?url=8ecNXXi%2FwkX14iR%2FSsah%2Bg43nBXmP18p4hUTbmnq4sOIkC0Gier41ivJfz971jmu1jhFmN3NzPT8zv2Yn2jXW9BnRjNw7AGhKNtnnzasF48%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 21",
+              "url": "https://animetoonhindi.com/zipper/?url=da5O%2BvysNeE578P%2FN1QYuQmBFaR9Y0WdRw%2FQ%2Bc1rQaGUvS5agYeXqr8CCcmgLEZo2rJghmQIsjFs21p96749Sw6aayAJofj3uxnB1oggreQ%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 22",
+              "url": "https://animetoonhindi.com/zipper/?url=ym%2Fs%2F3KhLg10YBDA9BGubtdePCLoCpOREH2hHMrViZllM%2FJ5zZah1vkkFWnfx13AtHiNdzTKZawoYSs9r%2F12NIoUvgLmITyZNRfvndr00Xs%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 23",
+              "url": "https://animetoonhindi.com/zipper/?url=Er0W7739t7zUXMR7IfS4aOkCqkhE%2B5ThcnUJpeQuPQmzqp5nF16PGdEl9nnhx70psiXV7ngKCGYKFD3JNWET%2BE92quh4Ru8i%2B%2BIcGQkLnTA%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 24",
+              "url": "https://animetoonhindi.com/zipper/?url=J1uEbovxa7LHSEl8eyfCAZxVkS4zPfaTmdj74%2FAYhTQIh2aXADC5YZxdYroJZXdFvVz5hOh2wSQprLPGnWmloD4u1dDgwtIqllOt0zbfGEU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 25",
+              "url": "https://animetoonhindi.com/zipper/?url=2WJCmg%2FVnNmDqne9qfDTNPE809OG4OycgyOYYD7Vi5NVCWONhkgA%2B%2BSmDrNHYOO%2FoJMmnhol0tHstVzzbEORNI5yu7q2NGjb%2BZIHMM3Lhxo%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 26",
+              "url": "https://animetoonhindi.com/zipper/?url=FyLGeVO7ri2LzuTzdqmDkjaizmClIfZC03h5QhmLGI5StulsQIWyLYQI999sDOLkCM8NWzmWw5sThUMbgzqkuLum3lJ8rFfwrrCZHX8U%2BCg%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 27",
+              "url": "https://animetoonhindi.com/zipper/?url=zfEtGHr3pwzJDXFhsfDLi8WiEbIa8vz2y1fwAx%2FPYZGOuVUcd%2BmZWeZHlUep9gTokmF0ZAE%2FfRjL6l8pp0qLfjdEr8JET2i8LG8xLekUSiA%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 28",
+              "url": "https://animetoonhindi.com/zipper/?url=VwfrRP3zzW1GsTQEr7RMdZzE7vaAUf06k2pV3r2oBrdmZBW6wBbSZ0EBloSChGcCNfUyzadr2WyWetHbBMYPwYkIXNwBnZZnMJ7ZF0JEiEQ%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 29",
+              "url": "https://animetoonhindi.com/zipper/?url=Ka4kph2A%2BmXkz14cnwfm5La79PQZbm13jhtWH03oEoDhomIZRistwixlZSp2G6deis1ZNXf6cwhfU9Jl3arLdNJqaJPLul9QMiMpVVXBHss%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 30",
+              "url": "https://animetoonhindi.com/zipper/?url=1tFryD3bfwVsrHxxSvDowaAY%2BIj4vIUgfePwnzaJGRkAJFsaHOhJcFvMvsxgfEfH%2BKJH1NqsvXvSLhwSZwFjIwKJ79w%2FmW8QAztrRWESaDY%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 31",
+              "url": "https://animetoonhindi.com/zipper/?url=%2BYh3xMV3HdUehckd6kABSnPhXkQlAjXXGX4%2FCdzUTLHNNdfIFrCqbcOcOTQFM4ty%2B%2BDfZ7jVit%2Be3UlsQ0G9uEFncnCaOO%2FIK0On2z4Mgd4%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 32",
+              "url": "https://animetoonhindi.com/zipper/?url=az7lyvuaLpWATUvPUk%2Bc9mdWEQOMzHV45rxIqlEORSZpeXZEW29dNe%2FY5AoPnZssEUAdFMg3xXPluy08T92xED2mTpsXD8%2FX4VLsi3L2c2k%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 33",
+              "url": "https://animetoonhindi.com/zipper/?url=YeE5%2FIEQr5uybxY2MXvzyNhr29lWbAlSsvF7UmareT1aOvWHaOrLMw%2FzRcz8yuN0xN%2F0WN1hL22netCSAO%2BDn7dIHEA22zzXL4hNqzt1sPc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 34",
+              "url": "https://animetoonhindi.com/zipper/?url=ArEBxAsZqi7SEJyBZ%2BBVgXbqUCj1YQI%2FCXWJFhaCrQdcSKSDk0KoO5744yJpurkkoWh2ZKRrwp4wUg%2FYrEZjUHZ9CEFlnK1Hd2xYZIT%2BG3k%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 35",
+              "url": "https://animetoonhindi.com/zipper/?url=baZawIdU1sCZzwgDflAKN5oz7WDmP38Ie2vAGlfDfY2xPeVDPUyRl%2BdurFOSJRPjNGI8Vent%2BkzVU7jaIDyAlhoIV2TM%2Fd2C9Va%2FbA%2F0ofo%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 36",
+              "url": "https://animetoonhindi.com/zipper/?url=WeUroa%2BUj1XCvC9INIMmt0MBHxQdEqBslAGeqPx08rm6aUtXBrfHCfhkebtZnovrZFW%2BFld5ixQjgw3pyj3kSpqGWSDDAYfGTjB8NDippdg%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 37",
+              "url": "https://animetoonhindi.com/zipper/?url=XArghRiM3uc7YNa6adX1OMpYBWP6fXTus1GmjjBcofo2tmOGa2t3%2F2UH9tF9yEtpEvTZGE6RoswHVrtdjssmINdPmRYe0oBwnxyY%2Bw6p8Mo%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 38",
+              "url": "https://animetoonhindi.com/zipper/?url=Plxs%2BbfvC%2BLXpHvYkmnDN%2Fq2KorcooxwjfFLKV7YPBSFVrodM7Tni1Z8Gj%2FIUjnEdC5VPA%2BZZc4kdFVY2EPjnu7wr4UN0wC932G2zqWlnmo%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 39",
+              "url": "https://animetoonhindi.com/zipper/?url=w9Vwi0gc1YDjfbwrq2XJqapeDycLsxcpe7wHZpIxRr6GJRo2WPA0EJv%2Fozsi0u5jQX22ceDIo5ksSfXmTfVJmN3LGMi3YoSR2vKlj2y2nBc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 40",
+              "url": "https://animetoonhindi.com/zipper/?url=lyc2ViJ%2B%2B49d4kLVbpgjaxeizFG%2F%2Fr5V4lYTgcDSyVoo7PAkXGx82vh9sWp95BalgJexxk6m51pr%2BbhyHm0%2FpMYworacUIITdc2TjUoKrH4%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 41",
+              "url": "https://animetoonhindi.com/zipper/?url=%2BgstG5%2F8EEplpIdyQsV97Iic%2Bmw0O4GgOlY%2BmGGkWmeTGqLqG5t2UF6n2QIqOAtl2c96orOYQ5KMQpGm7tDTfZLHg%2FokP50tGEV3QIE2pbc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 42",
+              "url": "https://animetoonhindi.com/zipper/?url=VodOX2%2BI%2FhaZU7deeAOwe50GRHMXFiEXH8ocLMHS9DOFDIs7NjbcYTiDp4mm98k94TY93OcvJbJBWRDscIn9rAwu4Hr1uaTuJCoqZ8KhL%2Bw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 43",
+              "url": "https://animetoonhindi.com/zipper/?url=7XVpl6hCfI%2FyaV4KOstG1O5wbmzPRtW7sbuuvtb0uk40g6FoVjGZxBSEzHD5tcf4kogQfxa6ibVl3ouyReP8XdhP5fHD%2BmLXe5WrxrzZ6lM%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 44",
+              "url": "https://animetoonhindi.com/zipper/?url=z5xknlRLmz8JwjVvqLQhKeKzCbVq46HlLH6%2BpP4xKF3dGHIOfhHAyt6Uwjyoq8mAed4Od2ZFIC5Mn9PK3%2BdHuyeSONoJYXtde%2FeiCmMnzwg%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 45",
+              "url": "https://animetoonhindi.com/zipper/?url=8jmSCNRODyCT6tFYOI%2FlFWNpQqPMHn5iJLgBxYVU2nrVc4y0KNXslxzKUpZHPh6YBwwwojW18vcRVV8nMyZjEsbUennuxcODzjRdttdbaGs%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 46",
+              "url": "https://animetoonhindi.com/zipper/?url=cz7i1R%2FMnFcCRw3Z4tCvpIWHWHNXZ%2FG7Em0vZlhUqijr1NbQXxK47aKNBaIobZaw6PDnnqIi7CAKAucxpSig6blYR1MaaCs1DS%2BqtMblZH0%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 47",
+              "url": "https://animetoonhindi.com/zipper/?url=BzySqOLW2y6%2BRu%2FWf9xMnWI7Rdu%2Bn4mb0uQOvrBRHqsh9JpRZ0kTXdyl%2BClmLASMyD1T4oV%2BWk4lHzBfrRe1S%2BnWJtJd1DGBkSH70aBH6MU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 48",
+              "url": "https://animetoonhindi.com/zipper/?url=LGNstj189q8QKKALAfeNzxCS4POC%2FjfIdiYgsuQY9Ol1FcWaDQ9ZsILRhom3h1v6kK4RnLjPOjs7ZAlCHeijtDT8dVyzg5DfZV1qkoJjT9I%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 49",
+              "url": "https://animetoonhindi.com/zipper/?url=gOjjl%2BYix1hNjSPhZk1FY7IYoqIy%2FKlAaClel84UYUrSHWtPyG9eV1XB11OS1HdtbEPpS239tZjzgXQ3jUTLlCvLad%2BBkCwah1yBeymXMU4%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 50",
+              "url": "https://animetoonhindi.com/zipper/?url=MzsBs4uV%2FcxCtu2t1w%2BlNK7q3aVr4mzApGUuupDH45BsUu1kpcqATwplxuiGsshxJl41wCRsTBwOf1pIFYYFE6QwpPP%2FO5zjydMfCFtN9EY%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 51",
+              "url": "https://animetoonhindi.com/zipper/?url=mdWyWKetA9ppuyZTmPDXT%2BKBLFYtVCJFTA6ndbfizrRA1Ck402DUbt%2FpT%2FgHkLRZL5vTB62xMmowTvVnTcN5hveJ5aR30wDWkH%2Bt%2BIgls2Q%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 1 Episode 52",
+              "url": "https://animetoonhindi.com/zipper/?url=kDbUkzFpfWzHhEtJq7W8cSA6X0YmQTYr%2Fzbi9n62TxP6kPaEFWZMdvatbW8FpTruWgdFnwPU0hgxoJcukkemcnLkI6couo%2BC621c8%2F5a448%3D"
+            }
+          ],
+          "archive_url": "https://animetoonhindi.com/archives/16918"
         },
         {
           "title": "The Tom & Jerry Show — Season 2",
           "url": "https://www.rareanimes.foo/the-tom-and-jerry-show-season-2-hindi-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/09/The-Tom-and-Jerry-Show-Season-2-Hindi-Episodes-Download-HD.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
+          "language": "Hindi Dub",
+          "episodes": [
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 01",
+              "url": "https://animetoonhindi.com/zipper/?url=rw90PKKoUKYQ%2FMAkWH7Au4IZUwctiJquOOCXaAckKHAhSeCuke8ElnR5zzpHgT6fQVuqqxvRjpgyvoLKk7On7Oho1r6ygGk76m%2FN0ByMylU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 02",
+              "url": "https://animetoonhindi.com/zipper/?url=RPsSq%2FgGiDHXIFedmJNpJAXKUbrIHyIb7S88VNRkis0YJBpkXWHLkVJs3EkF19oSSBDvTKFKVc2ogGSU7mQ3x5e9YuCAXjwTY26cmaeBAFA%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 03",
+              "url": "https://animetoonhindi.com/zipper/?url=ZJ5ochRmFStlrGVGt%2BukH1MHjlacCX18Nr9pqFihmBbbZDvbbGGM9pU7C4QkLt6%2FI1PIO%2BqeKo%2Fugc3KpihCSzYrRUueryLM134ZwWUDmfE%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 04",
+              "url": "https://animetoonhindi.com/zipper/?url=Q5W8H8MqaQ8b9mGCGiVf7%2Fi90arMIq8AHIsZUPyoy7T8v6lK8%2B3szHoyPr1fVhkDVMnZOi85djTGp2z7R0dPf%2Fb8SDzjPTz4IPW79eHiA4M%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 05",
+              "url": "https://animetoonhindi.com/zipper/?url=CqjwZ8xkuQ%2B5Ufk0s15yfcwQ1PCGwflD7FIIY1PqBiAgZqeFrPQGwPc9mwcejXOjTB01UmZlaLEXNW9LkZLydiPmLvcnBCnnKGdaiez45Lw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 06",
+              "url": "https://animetoonhindi.com/zipper/?url=QIV7gY5GEdf3B294v5puynmDnd2Hv8DNSo4t9MxtRSbLgHpiNjxfb7T4sdC9VqvUpeIrzjGI5Mh2hVfEd3EIH4rNZu8AgJ709coqMltsrAs%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 07",
+              "url": "https://animetoonhindi.com/zipper/?url=sxgq1Zsw7ih6N66p8AkHDjhEkcddtAAmp6HkS4CGmA2w8%2FbcUSNj6m%2BbQEdBU0bshj3DiJ78i4ipI%2FSp24gwO%2Fyrkx4FKJtpOyceO%2BWF2Eg%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 08",
+              "url": "https://animetoonhindi.com/zipper/?url=yvaZqfc5wIgf8J9S6Kz5BgEx2NNqNKGkSj1yjzLFwXGEpiwBbizT%2BNvZTsC01kwHudICIPc%2FruG5BXoT5d4vuoWVJ9nie2y66dvKgyvMMoI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 09",
+              "url": "https://animetoonhindi.com/zipper/?url=7x9YwKhD72GHgL%2F6I26Y4qfrtQ3GtFGhpQKfQmpOfRtFsgP9eDHVvOKooIPEEAq9ezkVHEAipqYJP%2B1k2QP7vc0JgIzLFRf32Lw3ZSk1KSU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 10",
+              "url": "https://animetoonhindi.com/zipper/?url=R2MVOVbGQsIAvxu%2Fl1ooed1bopA8cWs2wdbO8fUdwmALx1ni0hW%2FUuAfaD2I%2FCAQxVUMrEk245X7lG7XopaQaw6SD9TGPdv7fQ9Y%2BIqRLqI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 11",
+              "url": "https://animetoonhindi.com/zipper/?url=OAHAdkcdT8A4UtBdjp0gfwYlrarSiTM3g8foUVAcDhhvZWNbgTVKXY%2FP2GTVI5lwzFqPv8yNJ1ssY5JFsl9%2B0YUzqZ2lVmonXRFRCi4nPHo%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 12",
+              "url": "https://animetoonhindi.com/zipper/?url=KKDHc%2FKpeBGGu08Gwcfc%2F0K3JoqvnCPRwOGvcFRbgNUqp%2BlelC9n8jE3ul2adizcveEigZwM3cRJfkF09z%2Byl%2Favbc%2BcvtEJ22yXJG4LdO0%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 13",
+              "url": "https://animetoonhindi.com/zipper/?url=7BPCWJAjjDBhaYD%2F1JBuiV8SzObnoTqdgo7hOx%2BILe%2FC5mwWp8%2F3PyPlKQIDFF5Qz%2FUwzrZ5HWAmt%2B7dQtgPOKMXqZEF%2BWpxtCKiQk7O8yE%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 14",
+              "url": "https://animetoonhindi.com/zipper/?url=qk0kjwnO20%2FdqX12HLhj0UHMwrs7I1Hkh%2FKFpaP9TsyEB2VDo24w7NGdtUfHezS8okLfUej3nS%2Bwkzn%2BCp1rCCsIqMh9p62tsbpEy9%2BuLoE%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 15",
+              "url": "https://animetoonhindi.com/zipper/?url=WN7pg4aMRgxy%2BVi1VaUR6BzaPsgtZ0RKPhyeiQ8%2F8z4EqED5SBmA7WmgDNdvn%2FL3Zm2iEXnTXucX11kaQXW7nnaHFqZGjBdeUHjKI3Ipx4Q%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 16",
+              "url": "https://animetoonhindi.com/zipper/?url=tQR%2FryOMTch52xAdxmvXqK9nndOfA7bNkXLmZSV%2F5431MBf1JbW%2B82MROt7pI9GyNuw52O7Z2MHds4k5na8IK3l1MRg6iTOOr1Fk37M%2FKLs%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 17",
+              "url": "https://animetoonhindi.com/zipper/?url=Oz5iYherI3bzDecQVKfTLaN2taxgNOJiQRUim8xS%2FGCltyZWyJWwFi8q0V7HRC%2BBeWAIBRGmpoO1rvnADT5%2FmChdPaQVAYye52c%2BHkMMcMw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 18",
+              "url": "https://animetoonhindi.com/zipper/?url=E8c13zZB5nZrM7NDruj2eVTosDcWhE1Mmx%2F4gpBMP%2Fb7BltIFakZhpLZvvFvIHvVho5V5x27F5wMGALa6AXfDdGjPiGlmabI8LQop6o7zP4%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 19",
+              "url": "https://animetoonhindi.com/zipper/?url=3zFCRc5Ggcw6%2FfIgiGBpT8AQ9uHidlgRl59K6qRpip%2BfwKD8ZbJSiiOwxVugp265G571wPOCFEBsxopn1GTLV%2FltgmcmVepSmgxM4anabAQ%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 20",
+              "url": "https://animetoonhindi.com/zipper/?url=lWSvFjxcOeQD%2BhnH21HWD0iy%2Fm7mXZfEzcNZDkP2SicB39V4ThyMvdL2SUDacrAD%2FMn8P80yjD4hLyTuiMYNejxY6DOaD6Dm0z8EQufhbio%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 21",
+              "url": "https://animetoonhindi.com/zipper/?url=o7AiW4IErHizMvduNj%2Ft%2Bj2GKW0j5cbNjfN1T3su6%2FmkKHNCfXMybgsdv7Jz4dw%2B84GPfRf2xFPxom9pDkESq72m77s1CpmZSG1V40cBrgc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 22",
+              "url": "https://animetoonhindi.com/zipper/?url=a9OVJoHSXC2dImXK1sPrjgtOOyPfOzDf5ndriyyjKCHqqGTCSxFb9VRJrsAm2LMGVjoa5LRvim7SqEu%2BimrYqsOJeMYeIKwZ7KCG%2Bzsulyo%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 23",
+              "url": "https://animetoonhindi.com/zipper/?url=yM0jRZ2sCvHAlisp9%2BHoWDEvjuARvyZZCOHl8BbqPVuhaP6rzhrqVci7pOj3YZn5WHphVqBhPUIPKaqLUW74eNcaJt1WfhZSw92MIX6OO3I%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 24",
+              "url": "https://animetoonhindi.com/zipper/?url=ZqIViGrj1gsZAATK5%2FxjEH96sb8EDBfawlFV0267BR1on3VB8y1kpkwRrGEKpC5Kb0H%2F%2B%2FF6IhH6FVrOH7RA9iYaDDv%2FRqPoa3FpQOwquVc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 25",
+              "url": "https://animetoonhindi.com/zipper/?url=0vFJ0p%2BrYO1bWwveGfplC11GfhOtCduzMbwTDoWVVe5ul4fTwUNVe9VV14yuTfuFv8c6D9nMgvzeQVCg4Ifk4OFhCCO9oJV9hXwqS%2B97cfc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 26",
+              "url": "https://animetoonhindi.com/zipper/?url=709JeYEGpmxr4vXnHNR3XuwfrJGYl0If9Z%2BH59br%2Fb26DWVQ7HyJiQYdqkOWlMkhdDGtVzG88%2FPd5pyQWmUtjSguMQOjL9dj%2FchfEqVQxrA%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 27",
+              "url": "https://animetoonhindi.com/zipper/?url=vp6PJ3HtvZjGx%2FYAT%2Fdp1WIBbujtxhmY4Cwh0qB09w0LGH1Tu1O%2BGfUo91DWQ2fX7GnUJ91IgBWQhI1TSiSLK7wVvfDxmrK9Md%2Bqe4O4MqU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 28",
+              "url": "https://animetoonhindi.com/zipper/?url=eGjOjTGUhunIcnYP9KlimukquV91vKWDFpcsHup0hVfSRcP639tBunhh1ZOvNFim%2FWSRA9n5SM04hwBzgeRBZuz1VvpRVVGTu%2FSekOYQ7%2Fg%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 29",
+              "url": "https://animetoonhindi.com/zipper/?url=Ssm1BLNebCXj1mdRifzlNVZ%2FTPU1OqDE465fZF9gcANOLxq343rEQY3DbT1QRH7bFoikLyVFRvw%2F13kPeeDhpkRS3wUDAuwY5EeL8BljNA4%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 30",
+              "url": "https://animetoonhindi.com/zipper/?url=oxW7XtTs6HQk3sczf46FDDN3wvbMg%2FjTIdFWYo8nqSnazrkJZQlPB3Nbz1%2BHmivbtNZAiqS7Wb7GQK9I3tZSCWAQAd3pu4aPaz9U35ZAD1c%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 31",
+              "url": "https://animetoonhindi.com/zipper/?url=GnJjSq6pMr69gwaoGiCcnj0pOytJrCMWKaasEJlfqnitcumWEIW%2FhB4QcNFEzvyx50a3cHAHiDg9VM8APaf1Dd52og2N2x43xFdgGwKqSv4%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 32",
+              "url": "https://animetoonhindi.com/zipper/?url=8WFH2rz%2FQh4LAO9Riaf9wv0CJ5wSTNpiH46qfoARVNxG%2F8sjWmrtjj7FgD25fNAbKNpVVxXq%2B4Izy9hQooPDMZM49tLlhqapy2c6Gq%2BNFgc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 33",
+              "url": "https://animetoonhindi.com/zipper/?url=tqHAaP2mwhwKMBmyh6wkX0TSOSeu%2FyXHAvZ26lRnTs7wiUgB17LIfmsNxfmwI%2FR5LxZ9OOYxlCNHtMXntP4xV2oLc93vGTgdpu5F%2FoSNadE%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 34",
+              "url": "https://animetoonhindi.com/zipper/?url=wVwuf21AiD6um5l1%2BSaOUWdPtC26wUPTDKb5%2Bql6WCEFBD6UzUrXU6bQXzheWqvU2UJOxHgt%2FsccbakvSXG5eW%2B5wWBxodPQVRx9ZxaLzWQ%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 35",
+              "url": "https://animetoonhindi.com/zipper/?url=rofBNptD4G3OyxGsxtIioraHmJ%2Fe51IyjgQHv4FnIIeStHefacgG3Wu14ZO7FTceYiv7f1lpaWCBGc%2Bp5Yu2Jh3j1l%2BnhIwmYo4TZAaC0Xw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 36",
+              "url": "https://animetoonhindi.com/zipper/?url=e4SY9E0ib4kRuvbxRn2Wfa66bDBQb8SklUUlMcBByNfgLWEihfl7dbBuRyis0HVtT1N4FGH5gS9AAbsM2A3wNWYKsJaXZpQLShrfc4P9a10%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 37",
+              "url": "https://animetoonhindi.com/zipper/?url=c7HAUpy%2B2uJ7arDKJfks6jIctDcE86cYEnkTOEC7LcrdVY%2BTfQlKlfsjKma0KmfqB%2BqoaLgqY1BsCO4kfUi%2BvJl3Y97mK92JRmEZKWpN9Pw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 38",
+              "url": "https://animetoonhindi.com/zipper/?url=9MZocnQoTSdoW5kWtR42TwmaGVs8c8YI6jKWfH%2FgbpegTOSmPRBVwN1ESkaQDZO8J5JHlJqWAsT31pGM%2BLyoir6bk7kwsloskcbaWEy3SsA%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 39",
+              "url": "https://animetoonhindi.com/zipper/?url=F5UoWMI5vikc6eEIQNly1dIYa81z9nlrv%2FlwUc7wWr%2FG2dBTNW4Zd%2F6sTXse8gZ%2FeV1iISH85XeaWU5Jkm2CWYTUJi%2FeLpcJg5xlCEr88y4%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 40",
+              "url": "https://animetoonhindi.com/zipper/?url=2Ip6OIhtycL0Mc1MeJazxXlabQMh%2FOntqyVThZJ6Ntp%2FHIts8VybA5QUirf3KNj4FjjR5T7BnN9JHPS%2B72c8ZdWqHfJSbkIUk0TEnD6MxmI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 41",
+              "url": "https://animetoonhindi.com/zipper/?url=%2BU3%2BSHfHbR1McDqsVYLQ2X3fVM56Ld3ZOQ9ccHbx7wYKfMq%2B1IeoPuZo2laBRek9fcHSnhFJsaxrP3CKqOqBzjTElsjubNGojMZf21x0yvI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 42",
+              "url": "https://animetoonhindi.com/zipper/?url=%2FMH3F2Me2bLCbIoaE%2BAINUNb7OEVCoVUF4q7SD7q7lj%2BaBbP%2FZznU8UaeNBmPI88zI3msVORefY%2FK%2FOe27rGeIuvnfrYUntgordAevC98Uw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 43",
+              "url": "https://animetoonhindi.com/zipper/?url=KFo33%2BEcqlTA2HVOptRM1KOtJjtzX503yUuQzDPL3cOeEvbCPH7hdAs9iuk33kEP%2FQ%2BEdP9mNt6RGBQtLwkx8GVlWmRScfQERXQzqqL3G3s%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 44",
+              "url": "https://animetoonhindi.com/zipper/?url=KzmSFzTOtvm9LOdlMLuAurfNswL%2FLL9NI9HQfsPn%2BPPLmjNq94Nq6FkRMtOEsP4EKQxViIpt2SxibhCLhi82XRyBwnshhuqcB8rvedRb1f4%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 45",
+              "url": "https://animetoonhindi.com/zipper/?url=zd34dXwYjYZeppCGKrZL5q9p2WUxQe4FriytH8k1iQ3oDlS0AxdVclI27MdUuK2C23Ru6UXqY%2BTodri1DFvBwcbd00R5IkiObIXIotkNIS4%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 46",
+              "url": "https://animetoonhindi.com/zipper/?url=eYPaR4OgJmHjasXJp%2FqtWRDBZ4RRDJsyDt2AgNJfxzn0%2B9jnfMOcDWkAfvM4I5FPEda%2B6k2aJ5LrZt9khiIlszmbS4QANWCIrIEDLisrX1o%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 47",
+              "url": "https://animetoonhindi.com/zipper/?url=bTB3VJguonS30ZvNt5q5MvsJjMGII5H2PwuNbnWvxp%2FKQW2hI1tOl4%2Bt0TawGX%2BbWLOaHGgcgNXlzCndAlw9A93%2B%2BW650GCzBVhYbUzmEvU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 48",
+              "url": "https://animetoonhindi.com/zipper/?url=nYojL0gY%2FTGUXTEqz0UD6UFzJAKtuActQnaqo8x%2FpN85Qgpnl0SpKClti38Wt0qO02xSNhezcLHpY3lA4qM1k6rXpz6fSoKUQrcXHlCKyMo%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 49",
+              "url": "https://animetoonhindi.com/zipper/?url=M4v%2FnKKah6oKmlrbTZ25e%2BgaiiiMZ%2BRy2AE%2F1L7pHB84rmYMtTqd36if9MUwlxLoftbuAVMPI765CbA2TkIUFAFgUuYTSISkCXmCWiCLdKU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 50",
+              "url": "https://animetoonhindi.com/zipper/?url=FaeqTgtWnNgZxetj6hlbyEbDD1uiVLjd8utdBjboY%2Fj49S8KhByA4PGQryiNu1v1fXvOsqU%2B8POMPnC4P8hXGBWoca1KeLV7Fk9IC0G8Zho%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 51",
+              "url": "https://animetoonhindi.com/zipper/?url=%2FXni8TM93%2FdC7Ji0qGtZ264vRi%2BUBO4%2FsxY4blnPFWQBZgq6sfrgZV1Pf%2FS25oq%2B1mCO%2FGdPV7bdboABVFh7p7I0%2BvluypORgDsLIywPvVs%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 52",
+              "url": "https://animetoonhindi.com/zipper/?url=qqQ8n3dBzOgmOAei1G0lJ%2Ftrz11pkKkO8ocZQP8ikHQZyumggB%2BTej7ewQU5c9M54JYwuHLEG9FNF7IbSJpENH9I2Ea%2F1QRvDgVDNQNW0Mo%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 53",
+              "url": "https://animetoonhindi.com/zipper/?url=Jiu7YdLlX5av%2BKxNHuQzdGlEdvy6FGY%2FdiJc%2FT4ZcTmyt%2B%2Fv1Cj%2FtTZkDophyjKOC15k0ppBhBdyEumNHPZN7vHLpO8RUOTNtXONN8%2BiLkk%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 54",
+              "url": "https://animetoonhindi.com/zipper/?url=SsxKGlC9YRTx3tQPV0qcGsx35rJI%2BXMH%2FqqaEiImJBQr8aTw6plQ5%2FO7F1YhVHmflesSux0SlsQ0io8ulmORLMbmkhQN%2FCOfyGo17rBnmeg%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 55",
+              "url": "https://animetoonhindi.com/zipper/?url=6xW9Hphod8iIr1b17ejXpI5n%2F28UNxnjK6OI87zO1ehiLP3RB3NZu4hYOFjukJKGnxSIXqxYf2hHpiVrRJGVYjNxEir7S8Sw21XsqP5U1VU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 56",
+              "url": "https://animetoonhindi.com/zipper/?url=5kape6IL6eQ4CRflp7lKxQFI4pJtKU%2FElDHUjuvIwo4epHnOGsgUhwmNbErhJHHTlzlBy%2BKMU17iKwIZDHiUlGUFkF5k5zQRaweCPPx1ybQ%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 57",
+              "url": "https://animetoonhindi.com/zipper/?url=Q9Bw%2F3gdvR5ri%2FVwu2PDnR0fMEt0GMANbjZVYZoQ28rFIGu6YmHdpOnG%2BhKVVvpoU7uVf4%2Bdq0GjqryVUMmU3kuwf8%2F6bq%2Bp%2B0ZSGv%2BWo80%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 58",
+              "url": "https://animetoonhindi.com/zipper/?url=lVIZS8%2B5nPJ%2Fg96UdL20DhnKiTG1GQUpC%2B9AMMtKW0%2B1jMseV6wy3UjF4wOQ1yBBlQOCu7BmFn6kwp62Ng9WoOGJUe3yEB7WvWrrTPsLvxY%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 59",
+              "url": "https://animetoonhindi.com/zipper/?url=0uoRe2JWaNyGE534EO7QefzKMtItaUqKiABUPUIfphiiNoWs%2BftyVCg0PdKS5Vzl1nel5jARTzA8%2BRMljj2eb%2FdTuu6FoVU7e1UVVyXnRuA%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 60",
+              "url": "https://animetoonhindi.com/zipper/?url=VhwiHio3ZIW%2F%2FrAMPCUONubburaIXaxwILXrVt9dj7x5m%2BO0TdCMilD%2FKlEEYSHAs%2FYrmp1heh4qxQNtT%2B0D%2FWlDAIP345uYbueWi7duWXI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 61",
+              "url": "https://animetoonhindi.com/zipper/?url=f1dRunR0aQAnv4m1di1NJbqcJm7WI4ekhURNhrQnKjcvVQgT5QGPosTioG0Tuppq%2FTgmxdbMePG9RfW9tFckHuUzdcRzjP8gOFawQGBXCwk%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 62",
+              "url": "https://animetoonhindi.com/zipper/?url=GFqWp565qUszb%2FD3NI2U5LL8nqj05Wy6dz0TcWyiGE96%2Bd4pYMPYp3XxoxNUFtF91VJgvvk%2BlVpa2orteQ8TiQOUPx4cRhyRq8XPGfoZyfI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 63",
+              "url": "https://animetoonhindi.com/zipper/?url=ZSpZL%2FYGAO%2FOd%2FUy7wNQE4BZf8XCzz51WhsuQ9Z3%2Bpb%2BdSoMTaMBJcytomSD4ILP8pK0ZxhUJwS%2BlWv3oRG76u8aNXWl2EKrSfECKM2HNqk%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 64",
+              "url": "https://animetoonhindi.com/zipper/?url=Hd1ZxICJE1a5szfa0lV4U2cryxP24J2xF4DMJ3TB71u28CpbuJo%2FiYzCjalacoZq3hYIDWtw8hK9FCmK5uuv9kES5VbT1z3DlgdiF8lp9Uo%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 65",
+              "url": "https://animetoonhindi.com/zipper/?url=CUOhWVlBLoo60FT5NcogTuAEsjzkoTQunmsjMU2k66O92a0l9nvrRktMwdvTLdzoKRXfacmXcGDoZpQZYaiKxKxr%2BESXxQ%2Fvm0ESQGo4jBA%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 66",
+              "url": "https://animetoonhindi.com/zipper/?url=XEXcnqMo%2BDcO1BTRdD6U4qQsD2Kk6H99LGudvvp0OdLH%2F%2Fv%2B9Au5KM0ICAQTUOvarRdtAuSxA3W3T%2F4EsrYceewkpq1eABPz0jWEUtR4O%2B8%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 67",
+              "url": "https://animetoonhindi.com/zipper/?url=Rl3lMweCcpLN%2BDVYCAqFC2g5zkv3MB3O34kyOmrJ7MhBzdmQQSrC3EJsJIP0k0vjVKoeP51EaZYPIsaWguLzIZTug%2BADScyZFDqpSgvLpOg%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 68",
+              "url": "https://animetoonhindi.com/zipper/?url=wUI%2F1PjLD1t%2BpnASGjifHGmV8Hz5Y%2B%2BgSiYWpzvnBiuQv5Ye4k%2FruJngQLBlSlUfeijeJpsOQbPWah4U1GerE9Q8EQmgMAHA2G6%2F6wBO5mE%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 69",
+              "url": "https://animetoonhindi.com/zipper/?url=CN2IultscTUFkWhyjvdh8YsCRcEQS%2FSi0gYo1GKWwPJsbPGZ2Nt%2FrWTakJTsX%2FV1iW7cOCix5k26RCplbyBhEjFjQJjAPMspCeM13hWffU4%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 70",
+              "url": "https://animetoonhindi.com/zipper/?url=ZkJmy0Dhuvc9x6%2FP5BaljJWk%2Fuk4qLY%2B3rODz2IBn%2FnLPuLcfrpKotcw67TA5okIZVKIShOSURl59QasrxRvdzEnDtYbxHulKniVGJzH2Ws%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 71",
+              "url": "https://animetoonhindi.com/zipper/?url=E5HwuQ5P0BNHCQTGJwYbG%2Bf99FY%2FFlGvKasocqy3S1bcvR7BxwXBdNBZembe7NKpWwSnMZQeJJDsuQ7iNf%2FR1mJUimCAfktjROCJC1BvJWQ%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 72",
+              "url": "https://animetoonhindi.com/zipper/?url=5nwWYoigJuUVlD8PY5mQqR58Tab%2BAj%2BpvXlzofmo5zgotoBPnwWuaIMnP3PdbhgPYg8pTr1tdUkkUb3CTcQ7t5o%2Bk%2BvO7qzXu9g19c7nKfo%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 73",
+              "url": "https://animetoonhindi.com/zipper/?url=tqhDj0Y4oEoiBJpKUk0v%2FyH%2BV1iBSxR2J5oJwx6wA8qfDuWE7x1IwhgC56N2r6OEtu4GdfcIWmsrrNNLQ4ZCCt%2BpI%2BjTHbwT0jXN6lgkoCw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 74",
+              "url": "https://animetoonhindi.com/zipper/?url=lqlSvdV1zqg86Mui90Hm3wnPhtbEdf4iO7I1YTgXRRN56UNYtjzXLQC53vlVcZlNyHf5dWXZ2RSk%2Br6Os6ex1DK31Gg7hSrocB2%2Bnp2HqSc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 75",
+              "url": "https://animetoonhindi.com/zipper/?url=sRQ60XZsgHiLcxNldRQHa3qY7ARi7c%2BagUnEvW3Mcd9Lbly%2FgHlFx9elw4b8%2FkZEIsKgjY6JYLa16owwMUPdZpVViSTYGh%2FCii36EDxuF%2Fg%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 76",
+              "url": "https://animetoonhindi.com/zipper/?url=Af2qVWBt9ZZq7pbjNPARQB9B2YIBteyb5XtUdQDqwmKrZc3jI7IUTBJ%2FjI2m4cZZ8N1PELeFk6WQvL7pkV68BSAe8rcoZlEmP5QgJm%2FYSzI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 77",
+              "url": "https://animetoonhindi.com/zipper/?url=G7PDNSp0at4j7eTKEC70gAcvj2gB6FfN7BlNQ3tTDsGnaLWUGfTOo0MIC47GKQFOaVzoLEOuQWUJ09ucwhubIL%2BSmv2jovsMCCKRrivzOik%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 2 Episode 78",
+              "url": "https://animetoonhindi.com/zipper/?url=AOvZ6mDtrqPxdGbeWZthgsKSuBGrutlop8e%2FM3NyGRSo98t9pSZhZfzdcmX0xTFOyTIaFbGX3WS%2FM7SUBLNP3ZcMkFjRUFnnVdnY93%2FCY1M%3D"
+            }
+          ],
+          "archive_url": "https://animetoonhindi.com/archives/16919"
         },
         {
           "title": "The Tom & Jerry Show — Season 3",
           "url": "https://www.rareanimes.foo/the-tom-and-jerry-show-season-3-hindi-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/09/The-Tom-and-Jerry-Show-Season-3-Hindi-Episodes-Download-HD.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
+          "language": "Hindi Dub",
+          "episodes": [
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 01",
+              "url": "https://animetoonhindi.com/zipper/?url=ZoYE8riMuh0%2FocXXEsExWypQVAnHoFjk7979DeHeSA0PGJnBm6W8Z4UKmzPm8xjFWQZ3tgQff0vOO9mvNreX%2BrLiQgP9WwIJ%2BlrMIsklpjc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 02",
+              "url": "https://animetoonhindi.com/zipper/?url=YgrpGNasAwHUqm0l6enUVR79QxHN%2F7JGeqhD4EX9pbmPbcI3zPxk%2F4vOxgVfAs4LLeNH2a%2BWNo2V2nDexcn29N31Ti63GWfhaA1krJD4v%2Fw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 03",
+              "url": "https://animetoonhindi.com/zipper/?url=jL9YWKOxZ3%2F70Qa%2FKTvXPldnATGV3CVSX7qWibduUgYnbjQFFMXmyAsBuEOHgCLTnSiq0vcDufiPd1p1kQ6OqyybIEXIlrbYGJx10bBWxB8%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 04",
+              "url": "https://animetoonhindi.com/zipper/?url=POoPpjV8HJkQDmF5ipEi4mzrNbyn6yTxc0rtY%2B%2FzGSWvsqjytU%2B3eAbYbWX4L7tq0TPKfT3MNdxf42vUX0189%2F0bSSa1G64DaRf6YT3b4Gg%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 05",
+              "url": "https://animetoonhindi.com/zipper/?url=njY6K6qJl%2BDNt9JHP3FUyuGp5%2FW3UO%2F%2F1Ueade74ZNlcVypkzXucoP8kCnGL7VTjf6IT7zhpmTVqF8i6wRMSFxTDgT35mfZHTl0HVYsnc%2Fo%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 06",
+              "url": "https://animetoonhindi.com/zipper/?url=r3Mm5%2FR%2Fka0ZWZrJKcVOqzCi6kFUau7yi60spe83X73Nd0tQdE7MtoQ3Gde1vmXPpIePlWhPygDWmGLwMaGwmcjYF3Wu7O91fpWQsYf3PEk%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 07",
+              "url": "https://animetoonhindi.com/zipper/?url=v%2F7Uf%2BtlS33QgvCBEL49PRn%2FcdkzlP2qzNZDf4gsYiNsGDCGtW%2F03bdBAT2E5G7LWEJ3Cex3qmz3kz0ZDlrkmY%2BetKTotU2nN%2FV7K5SRkvU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 08",
+              "url": "https://animetoonhindi.com/zipper/?url=hWbVKjQzy6%2FkcnthQblTyS9%2F%2BM1LXd5qTtQbEAtoDV75t087LSr6Y4JDCCwOtSdHsggfMe7dd6vVQb5ruwDT4beXqi%2FF0ZN33dMrDk3QWGg%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 09",
+              "url": "https://animetoonhindi.com/zipper/?url=oW%2F0oXoEXaSAGyyvREf9pju838yZvTkdQQx01PfEtINMspUCp4v4tbqGSmumaErjI3Vl9eMZnOIHKct8eOcLUmKdLZ06ZbuF8QO4Zic5B%2FE%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 10",
+              "url": "https://animetoonhindi.com/zipper/?url=Roiq0wech6WGSrvvn8DI88Nd8c2YpXPCVwoFkY3NWXzmj2tr2SIl3Cz7Dps4b7NrpuSpw1j%2FCmftGaNQ7kP9QIbhra8rmI4RVp%2FNT7%2BwqDY%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 11",
+              "url": "https://animetoonhindi.com/zipper/?url=q0hJLyKUhw0OL%2FvYXqOHnhA4g67V6XX6le1qTilNcR7UbPNl6%2FNgNdMQz2yrHvJ1JTCTeBxS6DJ7nfIh79UzyP0OWRjqfwkfs8Jaz1unnZQ%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 12",
+              "url": "https://animetoonhindi.com/zipper/?url=JsG5yTyq4ZIjI753APm%2BHCmicx1N5RXJuPtyKTNWg9mNtFw36CJ92T%2F3Y2GgTNfrFY47P56FDDy4pw%2BVqlvgm5uCwQN%2BQX0TJPfQLCDeDgU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 13",
+              "url": "https://animetoonhindi.com/zipper/?url=ovX5k3foa69RJfxRBFursV8WnbNHEUISl7ZTBAv1oHJBCaUmFvYb0%2FB7xyY8qaRZWbSgCFDf6Vvy%2BN83UOgGGqvDb0QaKf4DwmrzOGzdBik%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 14",
+              "url": "https://animetoonhindi.com/zipper/?url=iI0iWOr1r2wKMpR1rSy1oV3CoAJrx0LjAohnkTo9nrHBNvVwgPxwVMuU%2F5xP33M7ncmPIUrutlh4DSH6ecF3no6ViExZuVxGY2Tgb2oMvPg%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 15",
+              "url": "https://animetoonhindi.com/zipper/?url=Ta7k%2BkbxtdTJ3bxRK7Wnp5SQXJAtOY2kP3KNhfilEre1U83ghZadr5XkN4e55LpI8wDQqAJSWzqKDu3JvsGhDayUBR%2F0%2BVswAsUs3Kii%2BBI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 16",
+              "url": "https://animetoonhindi.com/zipper/?url=GEEuAXFA1yGg%2BO03VHm7bDv8EReunj%2FNDtzoPWJEjDkfS3LKwSw%2FJm1WA8UzAzetpwdvOu4InwjE7cBhSCPSJvMpq5nlBbmnUFFf%2BxJaIWE%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 17",
+              "url": "https://animetoonhindi.com/zipper/?url=xSQSbgUVsxRL0Aty5iZMqwsywm9MSvFmLmWMG3B2nva8WFMXX4oMU4mrb5SqGkOgpzdiunp5eW6djKpga3R7ewQjijtwRbEh26GwEdbwahA%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 18",
+              "url": "https://animetoonhindi.com/zipper/?url=6KCc90w7PaVFcNfxuY%2BNi2EuaGNyy88ma4aeQZlr3oaAQUKr%2FcUL47oKlK94vuphwVu64kQ03lmcVu7EQNls6aqAIHoSyxHcl8Ve0myOlzQ%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 19",
+              "url": "https://animetoonhindi.com/zipper/?url=LyqYs%2BXyTFpfpI4vKEq1p5zILJL0tiFeB0Godabc5SdmQwCOr3aQc7jnPEdxMPxteK1bDSKwhlNmfYCgZuIcoF%2F6FGeMe3eekUnPR6gYqmg%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 20",
+              "url": "https://animetoonhindi.com/zipper/?url=5KoeEnDOpz0T6lhA5h4sQ8KjI9z1oUDwzTMRFOQp2yRMilkm9ttMvgLszI%2Bm%2Ft%2Fib1%2BQD5gp19edyvVHCn%2BhTvIuk57LMC6Eda2yDfUVZik%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 21",
+              "url": "https://animetoonhindi.com/zipper/?url=nyuFvuexkgSIYNxAHNamKoHqqS5Jlcjl48w7kzgw4jyg4iTc8il8hKZTire7ukpljrfTm27s4zD8ZQbqudFQxNu8cTCQL0nE1PAi7yAS5tg%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 22",
+              "url": "https://animetoonhindi.com/zipper/?url=v0rZ3Vr4VnU7jo7JdodPaQUirkLQt6xxr86GF37Ot11zDldhQN3NccUw857uvNJHkidQM2fldlW3zXYUlyUgmmi2DO6%2BE0hX1JmLT1TisgI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 23",
+              "url": "https://animetoonhindi.com/zipper/?url=n%2FzwJ1GuU0ZVUQBf9Lgzel9weV%2FOBqCAZLw%2F6yPn3xP4PcPDnBX9fLEVpdX%2BI%2BisDoCih2mbt4tuD%2FU5bN8FeERZFbmtQep0BVlEFWXwT%2FE%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 24",
+              "url": "https://animetoonhindi.com/zipper/?url=u0kxsqkDPeoTeJ8cdG8%2BG082JD%2F0cdptBntKneOJ%2Fb3XdjC0htgHWg7LlD8TGKksrwLOW37fJXDh04dti6SiSjERA3pdUfjWjxsP5%2FJuhPM%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 25",
+              "url": "https://animetoonhindi.com/zipper/?url=MU4M2hE%2FaQrbvp%2BUBHNA67aISeOKV%2F1dGR%2FHo5vMyWcnna%2Fu%2BeJvU2uIW6GkYoiqSoBzeasd9swMw8qabWtcbuE0ChQ4IBglwrHdkJNIyJw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 26",
+              "url": "https://animetoonhindi.com/zipper/?url=FeoiP%2F6W83eRT%2FWaH3v2AX4gxHCW%2FxAAl%2BR5mj537JY5pqq%2F%2FOrQtj6m3KCsoTsf%2BfzGZD5T3vPOPyOg2gdn9Wnz9SjHjH9bVtUpluNKuYA%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 27",
+              "url": "https://animetoonhindi.com/zipper/?url=eGltMVgn3iVS0EpUGzMuJYBY%2Fu393aP6%2FchkEQnGfu4%2F2pLqM3lLVjDul3W9sGRT7r3uy%2BxtmruSa%2B%2BpocUYYEI9Vowq0aenWw6ysTtDWGw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 28",
+              "url": "https://animetoonhindi.com/zipper/?url=ko8FW0heZc4CVzSpJ4bBkFgWx0PDUl5G7xufzpvNqHkTRNzodGpAcJR0xGa2Gdh%2BDQwNsQufI2f64oIYqSsoxeILhQWAlqgSU2CNZsWyNIc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 29",
+              "url": "https://animetoonhindi.com/zipper/?url=zVUvHQwML2N2EFgjRzX1ohBACg7gsadAHtsfH8PvoLa0CBjFukhihtL9eqsGvPt923BSFiYo6jqcw%2BxtM4bS30qfGjn8j9z5E24UGpy1D5M%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 30",
+              "url": "https://animetoonhindi.com/zipper/?url=kjyoTigFstKGN87Oaan3G%2FZvZ04shUeE7qLSst9XrYM6BtzaplxjSFp6xR2sL6tAEqBr53aGEij5VSw7kFeDG6PFrGpNdjY9YeqtPSOAt5c%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 31",
+              "url": "https://animetoonhindi.com/zipper/?url=APFi%2BypkrhC94XRA3cTfeJo%2BY%2BLYaGpAPzvUmJdUHYybylA8v4bUGO1f8Em7wEHRaIhvFbeqfpfrBaqQaQ2RDBAdVamrIbMe1f3YyLMcLeY%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 32",
+              "url": "https://animetoonhindi.com/zipper/?url=%2F8msdwwFiubfMagfBaEu76gKKhAYfuPEi5pvBpODz3IojVSq8rn8qvo4ukXaUrinR%2Baj3nmI0uxLQROVL9NaFZak4jbuGhNrHDYCqUsUHDg%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 33",
+              "url": "https://animetoonhindi.com/zipper/?url=er9AVIK9PnBpgvWF%2Byz%2Bo141WBAl8eioEi%2F2fjTZl6HmY6OKMSnjoO%2BevSzgGDBMkqBE5wJwjB8rIFUjYAZfuDmPTkyfsO3O8bZRAOloML8%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 34",
+              "url": "https://animetoonhindi.com/zipper/?url=%2Fv1T1pDnaeLpF%2FkNSu3wE5ltInwY%2BMXQFp9MIFqoh1jOVoc2DKy2tB3xkVwmJp5VKU5wtZMT%2BAvKv8dzJ8QednwRruW8mFKzp4l%2BBgmUihc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 35",
+              "url": "https://animetoonhindi.com/zipper/?url=V7cYUsxtKY%2Fja6S6NLz3drMdQMFy6%2BscG4w%2FeWtL8aQ0lIM4nR6V3SQRiXolvrtShBncdgVbRilu0qBBMIn%2FfDkaSqpJO283EH7kAzJLJv4%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 36",
+              "url": "https://animetoonhindi.com/zipper/?url=VMcf3cyO3TJLnnDTDrKPjM4OK0sTN1tU3GyoDYPKJrHp10FVQE604RU%2FWHhwAijFv%2BxrTqdmy9j0XNiK5UlifZmcGwru5pC1ISs8iTrc5%2F4%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 37",
+              "url": "https://animetoonhindi.com/zipper/?url=8dxkdW682Gi0o4K8gvG7LBrWcZMEsmlOmGtnRiaFP9iDBgU%2FhDjcCzbswKYO2nZWjTjIVAIOcwZ3okXyq72t0u1ztM8A0XuDKkubFagBZeU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 38",
+              "url": "https://animetoonhindi.com/zipper/?url=T4ip4dxgZ2gLtS6P1TQy%2BTTvq3vVNtOh2xjb8YztbFffriGrgov2sS8%2FKUu6yK%2Bp1M9w5Wycly4jmgoJFQ2SYnm2uxGbjON1gYPAdEkllP0%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 39",
+              "url": "https://animetoonhindi.com/zipper/?url=ZZ0LMQ%2Fb0fuC94WW%2B2COprtzGnoXL2uV%2B3KefWBM4NLKUzuzSrvmf8lbd%2B9WgpSfx7LMavtziLCU%2F%2B86FG7StcjUextsYl0r786TOEuvaBM%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 40",
+              "url": "https://animetoonhindi.com/zipper/?url=Ea1nJ9GjRb9OxO4grk5NJu7VS%2B%2BicedzU%2FmnrWAQS0xXeQpj1aUC2djs4ulrc6tqLDPTyh%2FeYi26%2BPw7%2FjRmUU%2F%2FF0mRieeWR8OqBTLXFTM%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 41",
+              "url": "https://animetoonhindi.com/zipper/?url=1jblsA5toHhVXam8ku7STkfotzNZzQQIEuxjIkNB7CNsYUxYsQRgCfjE3NgQqg4LB%2FampQMeAJepl78d96kzVmrv%2FZz07Q2WSPwHBnqc%2BRs%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 42",
+              "url": "https://animetoonhindi.com/zipper/?url=c271XxFQNbww%2B6L0flbsOX0na4cbB5dy%2BB84qZiWYqF6j5cdTYu3VorjAcOGECP7dXcb0AkBHoXIx4q%2BDl1YTBPMm9rcXaBGrdUZgbxiUaw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 43",
+              "url": "https://animetoonhindi.com/zipper/?url=g9%2FZYUYewdm0URZFJCaiLl3LQYL6z45c1bHuH6xUHT%2F4jCqsHVZW%2FDJZKnaRzBdZXNG3T7o2Hbe2Q%2FhQIsxSSlmr8khHb%2FkTMZ3Gxb5yE%2FI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 44",
+              "url": "https://animetoonhindi.com/zipper/?url=uhn8Y%2FOvSJMIYcHjpBTlNQjdbP%2BXyKyCU%2B%2BnG8ED%2BsgfCBAr7ny5Kn0%2BO2ZGSrPN6JycE6gWLZgfO7H2eX7xwIUdznUbGHzx33k4sM3zMNo%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 45",
+              "url": "https://animetoonhindi.com/zipper/?url=7Tb9pEhpaYQosQ9wQxJioohAdr20tlKpJKuTPnP%2B1e6ng2HZruRgbGlef1NJ5RThoNXZUHGWFV0cgOsWev1V07x3aBmXmdi0BPAH%2FKNa64k%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 46",
+              "url": "https://animetoonhindi.com/zipper/?url=7HwxPLiqSFTMJHwUkwux7yWn7TaqZyTCgzKz5OeGdQRnnak2nAA3DcuflFgvgxiKUFKimuFC9mVmSfa2RlhvpqkoU4k0%2FEQPRxxgmI7zw%2Fk%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 47",
+              "url": "https://animetoonhindi.com/zipper/?url=qNGkfT5yF1r8MorkLyZaT29FSOyj3cVN8Tp%2B8Dad8e2XlXcl0IO8GSMlNY782I9aR6KLT7dv1MDHLkxZPRtsjJ%2BYu%2BFeKmPSML0cDX3Noc8%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 48",
+              "url": "https://animetoonhindi.com/zipper/?url=TI%2BIx7V4JhBnfhwU1X5cR%2BVletrkssLmClf0T2qnqHVM0jUHOILI6Lp5svW7adOc%2BKPyD7gmUxdWUPyQq2K8uVdN%2BLawJJfy3tOLu6CcHT8%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 49",
+              "url": "https://animetoonhindi.com/zipper/?url=m%2FrXP1CTEvNpEv8iaK4M5jzrm%2FOOc8gI2pw0uptrkD4suyzs0bOjWrmUTB07g%2BTIIHek3k1aCIbO%2BY7B%2BgvxLwZ8AjbR1CenEAi7TD%2FZlI8%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 50",
+              "url": "https://animetoonhindi.com/zipper/?url=6j4o1ofZnyL87Z%2FIELdlPGRC0ZZ%2F%2FH7FTVPuxiY9sE84WziV5OGM50DUwhgqYncOpmQK83o4KIQSfPhsu3hklxfJHZfOIM8WBDAx%2FnFsRbs%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 51",
+              "url": "https://animetoonhindi.com/zipper/?url=h%2FZwDZNpFdmdd9wFuDWRS320KKX32GOBvEbgPtbIN0%2B2C3lMvNl4j0kkC4wEey0U5paPWEVXASbk8r4CgJ6hRit52jW%2F8txFXM3YLo0epsw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 52",
+              "url": "https://animetoonhindi.com/zipper/?url=6jtEylPBaFA3ci%2F7i9bPAu5zOLnBMHDae9lBtJre4Is73AQeeZYoomjFA0UAt0DX4sOCYZDuZLh9i7DOFNNhGKvjtBs%2F8tVWPRVcm8GiE%2BY%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 53",
+              "url": "https://animetoonhindi.com/zipper/?url=kRPeD6mXGcgEszgQiQED4p5OKemTmIr4O5wuQJoCJTfrgD7Iye9ChMmH9uCC6s2mzuBsMRa%2BnJlkkfiS3ViRf%2BXKU4yHMoRkVJvqyhTPfMw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 54",
+              "url": "https://animetoonhindi.com/zipper/?url=YzKLlpQR3BqoxOP48pkRiuEdgLRqHDLjC2ZCk%2Bdg%2FBpBy%2Ft9Gimv7hwA2DowixZbs7o51GBGuiFNsVh35IZG%2B%2BwxOxWcY1UlOP4j2fqOAxM%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 55",
+              "url": "https://animetoonhindi.com/zipper/?url=HqewrkA%2FpWOgG3iFyDMIIB%2FZZmfADLXkS8JXdr0rk6Wmli0iCXlqvD3M8zBMEtUErsRpRL0pNBtChX%2B2BXiQ4larQTacLtf%2BPqVzfeaMEiM%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 56",
+              "url": "https://animetoonhindi.com/zipper/?url=SCDb%2FMxC6G9OJ1jpsPkIRg%2BqEVeDd5fwZWH7zWoa9vLEkQS4yo9lMYLTokWlTZusa7PNC2O9XdpGwDf9CsC445OvzbsPYKHNwyPlOXQjy2A%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 57",
+              "url": "https://animetoonhindi.com/zipper/?url=GNDhbpFROyvIANoZxCmssbRD6LHhRCWYDFeBkYaFd26dWCf4HgbwBwZ%2BEgTvJ%2FZnAEoC%2BCWgUAfPWhNgjQ8KiWYg6JYuPfzKuiwc8DrmwEg%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 58",
+              "url": "https://animetoonhindi.com/zipper/?url=yW8r9YgHl%2Fyos91Fp5LAYUA48ipFQx4IsDfd2EXncruHUFlHUfUauA9wiRvf1BfgK%2FNZrrfnyzwrwpOCpW2lwvegZ8ARstx21N92Vw8Rmww%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 59",
+              "url": "https://animetoonhindi.com/zipper/?url=%2BXaAGGmzLhh4ROPPT%2F%2BcfQOHxI1ULUf%2BD1JwalSG7a%2F4x%2Fpb4%2FAeq2qXVD9aMzIS0uMUaQalJpRRwOH9yLHDN60yofmg4pJIf7pGck9iB1E%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 60",
+              "url": "https://animetoonhindi.com/zipper/?url=%2FnRMDDPClZQk8Mxkj%2Fu43VGyqk2PzZCEds8V6R%2FQzIaMJHxJzw3DkZU7BsGqFaZYWvvaW9hFn0%2F5dC3g4Q96zgNX5SLe%2BnW4ntunUn5UQoI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 61",
+              "url": "https://animetoonhindi.com/zipper/?url=5lMatdUuzsWq60yfrmN3ewTODzaxNFoPxgy%2BKRJ9awE3f7TUzcx5l4oWyUJ1yhlB9FnXh2FOOhOHLjYgnHbNxVaslCedUB%2BUPH%2FoaL2rJPU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 62",
+              "url": "https://animetoonhindi.com/zipper/?url=plPAvw04wkjvmHNZLShgZ%2BSbUozSeNYCj1AHQBMNlFyXwpX9o5WXNp4wxOH1vC%2F0gAG%2FHUGllI%2FZbmFLCGA63xgXbhrM%2BXky%2FM8IjkssAeU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 63",
+              "url": "https://animetoonhindi.com/zipper/?url=kThU4hCPBSFcOElM7ky3sSEgfh9Jp98RbZdTJQvZ2STJPavqgZtpZNk2%2BWGSpzEDOrWGByDiZSfEoDSoagp26qJEy1weypONPHYRAF%2Bn15s%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 64",
+              "url": "https://animetoonhindi.com/zipper/?url=n%2FdFXuOCnxQq1mz8X8c2ZP5w38oX5GW72RSkAuCC8%2FphWdGJEWONAkM8sj74bvgr%2BDrBX2WHP0KGIX%2FnvBb6Iiy%2FZU%2FlwVqddR0Gw6NttLY%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 65",
+              "url": "https://animetoonhindi.com/zipper/?url=JwCAy0RXRK6sHCpMTdguxnxYaBIDOUAp3cA31FYWH1eFqt%2FiAypIjGGdgZ35Mnpz9OzB9BC%2BcL1qNGrYVkFZ3PO%2FmHnKmgaeZ%2FI2pvhvT08%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 66",
+              "url": "https://animetoonhindi.com/zipper/?url=wKWbq2Vb3eqiJ9vzmsGdcchr%2FxBgTWdRWNXqHo1LSH0z8Wycu6wpvx6pY2gk4OCM9YuVf1p75fw9iXfB%2F2IzCOzWRKa54Gnqco%2BH47LlvA4%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 67",
+              "url": "https://animetoonhindi.com/zipper/?url=tXtsOobg9WecKhkUelJ2e1nsjEzHjHZarVUu12FTmHCP0%2BKaTz%2BFIj%2FqHEVMzwsaELaqGdD5W4ZntO8oJaPqNZ6a3KuDrIhzNEWGg4n%2BX6s%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 68",
+              "url": "https://animetoonhindi.com/zipper/?url=BDZhdGLgNnlEqNIorz9CbCO1hqeXTZx33QDtuag962LsJagBzoNOeJ9cKHkUf%2BsXW%2FhCTXzefdRakq9czV5WtDoaCriDkzrOvS4FEza%2F5TU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 69",
+              "url": "https://animetoonhindi.com/zipper/?url=WGtrshsVXVKdzTmn2K%2FYLrwr6PjmtTFue8fe5H3SUKlOZfnhHe0X6q16qPc9KA7xsHcatFemdCJeCxa95cS0FpU4abXGaOgWfFUW9fbkgQo%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 70",
+              "url": "https://animetoonhindi.com/zipper/?url=safMhwEKVgg5UQfO33g9EnsEd2Bz9InznhZmujbEz%2BsRo%2BKu2dis7H1Q6kUba13Nt7VBOq0UWsrRi0Q0ZM8N45FnifvAjzHzP3KQTu8L%2FJI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 71",
+              "url": "https://animetoonhindi.com/zipper/?url=MKfbn%2FVCeceV6SJN%2B9J8%2Bi23g5cHYDJ%2F47Qy4s3wYEyUWxuF5NMg8zYtfEKdRF25UF9dL21rsmLrBI3m93fePfCNUE7OgqrdxpViXbNFFKk%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 72",
+              "url": "https://animetoonhindi.com/zipper/?url=gdA7q5aCUmgehJ%2F2iM81SGOPV7CgUod7LqRG9TGCOI4AL30RtJJp86tQo3d5O22uOGFwcc%2Ftkh%2FaJhIU8za4cN%2B%2F4VW3MQolv7JdAkeA0g8%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 73",
+              "url": "https://animetoonhindi.com/zipper/?url=w8FtvFn9Zqzg6aRV%2BpTSfI2cik%2FTANOXAEg7Zb%2F3htSOAHpiuM0%2F6pQlJSzeI9VBqOfaP4UZeyi3iwUghvWi%2FLyE0aR42VFNLIUl%2FV%2BQX%2Fk%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 74",
+              "url": "https://animetoonhindi.com/zipper/?url=Wujy3HKFGsS96euCTJU%2B7NmXC7eX3%2Ba3%2FWSrvHsqJ6USnrhR0xcxbQiRnc%2BWKEkG7XvtNh%2FzVQOAhLuoPWl1T7p3YBFtY3ZXL%2B6jYuVD7Io%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 75",
+              "url": "https://animetoonhindi.com/zipper/?url=xPxqOaOHJbrL0yljLqo%2FkdZwwL%2FCc4NIBKWnk%2F8%2BO967HfvTEofybNqqwqtn%2FhZBU3NYXT%2FG3XCDSeSdDt7wGQeMjCdb77TDOBo4RQ%2FKHsM%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 76",
+              "url": "https://animetoonhindi.com/zipper/?url=nuGvsVh5DlAJxDNpx4QgHHnQkyggylyUPoTaRlo5eQCHGt9TeQTFKUnh4bi%2B8bzCaiVo6hUxHENvwk3q0nyoM5qefsIQYQBuW2lA3kIWBT4%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 3 Episode 77",
+              "url": "https://animetoonhindi.com/zipper/?url=CA3pVPsng7Pu1LDJUnn6l%2B5aON4ALfSIRwT8dbl1uexxEDJIIgUCST52MXRU4e%2FpCVxpDtkuBcxzEeKM%2FeAXKip5EOTpJKMDTmait%2BJUZoQ%3D"
+            }
+          ],
+          "archive_url": "https://animetoonhindi.com/archives/16920"
         },
         {
           "title": "The Tom & Jerry Show — Season 4",
           "url": "https://www.rareanimes.foo/the-tom-and-jerry-show-season-4-hindi-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/09/Justice-League-Season-4-Hindi-Episodes-Download-HD.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
+          "language": "Hindi Dub",
+          "episodes": [
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 01",
+              "url": "https://animetoonhindi.com/zipper/?url=Hd9jT6dkfkZ6HLGTD4qNff6C57fEsqBRqB2Fbk4kL0yvt807%2BOcG5dyo0KPBW7vKrU4sGzhTk71sH4mD%2B9RZPo1NCAy0ZjU0p3eom0Ze%2FLk%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 02",
+              "url": "https://animetoonhindi.com/zipper/?url=voOJx2RXSTMDaHa5Y3X9ZWl3vP5hhWQTo6E26F88vpXq6OBL9uju0u1zvrt27iSwDXkx4ezg0cCCz62V%2Bqbbo5PFf7%2FRGTSaLoF0S%2BKuKkM%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 03",
+              "url": "https://animetoonhindi.com/zipper/?url=ridJOqBQJUIMX371Ex8Ish59KmV%2B66IBGvbMoBYAZsu%2BNxoPydyO78hF%2FDYr2GQf5vZXF8ycBDJSyY1NxyP2JqV7XdDDoDt%2B11kCHrDL1e0%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 04",
+              "url": "https://animetoonhindi.com/zipper/?url=jHOz8X2Qmr10q59lhwKCM5DHJVvuSvUdF6QObSDQshTkEP019%2BpmcMpamZ7Fy9tN6Jwrqk%2F3Mtk6i1Volvmh%2BeMWH5mbBv50ltFQ8Bow%2B28%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 05",
+              "url": "https://animetoonhindi.com/zipper/?url=itmUjZe6jp5HGb2By1b%2FGSLUWFsqmmZHJQ7t2UWxkdDheBpRnA4yu0232mr1ARcu6BWisKcSWt8jFMWUCIUP%2FKlLUmad0tWg6r29z0WHwlc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 06",
+              "url": "https://animetoonhindi.com/zipper/?url=sR3dLa7BI2lgtVFMpMfDdNQW1Wp1R4L6OABDXtJ%2Bcu7y4wZd1dvL%2Bbk4CeuzBUYc3w%2FrbTjzNVvM1fIYNpkIlxuv6KZ9LclQgX7xDkCq6os%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 07",
+              "url": "https://animetoonhindi.com/zipper/?url=Sy1MwMY%2BV1fvVNf%2BaJkdZtzvbeV0Os1kHG15A3mxKHpwpXe0QnbUwXHcuJbmlpgEkaSjUp9PZxmqbALm6WYUhvs4IBxynNmKKVS%2B65xHInU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 08",
+              "url": "https://animetoonhindi.com/zipper/?url=t8Ot1QMq8ytkubTr6EC5me%2BYQrqnFV93nccqnC%2BW5zHeeLjbXM7RxLv5WK%2FR8eunaMYKmoCg5cZeCu8oJQzt0hJ5EJyCgy6hsn1Nahh89Mw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 09",
+              "url": "https://animetoonhindi.com/zipper/?url=SX0PJ4w01uM3Fmr9lnOwqaczb8iLBdiUdC%2BFaF6qf2HkEZV4nxNelThVLnopeICEv3c45g8Uvs6FW1G1irA5E53MTtPSZhlQ6Cn4UqKmF%2BM%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 10",
+              "url": "https://animetoonhindi.com/zipper/?url=anKardXxLLT06Q8%2B1V%2Fp%2BiPMGvDFmyrocTWrtm8kGKASfGj%2B5pC%2B5xuhsUsBw2YJLTOLQJ6JzWWbXHkC8VD4W21QK2%2Bj0ioxCtVjDmNnim0%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 11",
+              "url": "https://animetoonhindi.com/zipper/?url=83yWjCEJ0qzQYGwHcwJBO59NLZkWA5IkfFbDpgI8OYdpWoiKjq2JxN4F7nRe6jhZPXWlbLkZrNr6dZqwJiPrNP5HkrkVCZsCisaHO0lNzlk%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 12",
+              "url": "https://animetoonhindi.com/zipper/?url=2vCBzp7Xhtkky3n94K0BwuRppn33TP2SPMlz88osVfwpW0BgesxoPGzfv24of6BbZTR7s%2F7Ke99agNdrsvsCKBADEiuFefitDH4bkT8ebk8%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 13",
+              "url": "https://animetoonhindi.com/zipper/?url=%2BVps4oDh6nZ%2B4T50v7yqnu%2BQqOgnrU7gzECeRhDULojcTgabLRsPk7v2bfYHI4xOzGyAID8Jm%2F4XhYP4srRFsHQORQCxeggtb6uMxLCizas%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 14",
+              "url": "https://animetoonhindi.com/zipper/?url=tv9iqIa%2BkWwHvam5oWKua7QNfwt7dhShc%2F%2FKvspNOsJwCbHAg65sGeNIN%2BDnnx3LAAf%2BKPoHN6CRYRgxYCQuD9BnJ2IKp9RYyrs4ccgFPEU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 15",
+              "url": "https://animetoonhindi.com/zipper/?url=Bgjps8yL6Pj8MsQ2u1RK661wkdwlxKuTlH%2F5HO1zPnOugimSsYqxvSeft0MVm43eCRO0jeMJOwAeQA5cE%2BurBZ744s4aysQy7q9TDCZbs2A%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 16",
+              "url": "https://animetoonhindi.com/zipper/?url=QHBwtPIG2q52AKu8u04tJCCVmWmmv5p4HMYsP%2BFdVnY2AShbdGU2Rm%2B3VaHg5C6NQRom8cxn3hWjjS8gzaQ7yWwgnhk6L3of8yQutjdjICs%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 17",
+              "url": "https://animetoonhindi.com/zipper/?url=rOrELcu7238d%2BDY9hPlXW53C%2BZYgGsjYHxs77RcK7Tsoj0DtfsaR%2FpwEeVwQaoeP7YKpPUg1Byz2vPS%2Fbqniw8HJY%2Fa0Y5qJV6AUpSkyEwo%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 18",
+              "url": "https://animetoonhindi.com/zipper/?url=qdwHl2Qoi%2FL1fI5Z6jfwp8IGrcC6PiAqQfWESUSscVJBQCwzLpJuZgEr9BNMMxbHQ9gYBlooxmNlFVtKxXQIAj22xs%2B6vEd%2BPW%2FpbzsrkDY%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 19",
+              "url": "https://animetoonhindi.com/zipper/?url=qEp9WP1ECeFc5X0KLgDUV0l7mtnMz0W8puB2%2B1%2BI1sjPP0Qta9tDXTJXD8IEm%2Bd4fjxURYaU9PZJ8W%2Btyy7wQfbR1%2BGvCufxeuMuDX6iqTg%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 20",
+              "url": "https://animetoonhindi.com/zipper/?url=W1PCOIkNAGGUBkXS6IWmymzxd%2BQsN%2Fr6t4AFylSI%2BRtb8b76vigQbnlmXHei%2F45vjTmVcg4m7SdsVmTQxlraKYgpKJr1VIkrgux81%2FIGb%2B4%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 21",
+              "url": "https://animetoonhindi.com/zipper/?url=wNYJjw0NhIJTUkg1pEsE9PJQcHX5QQ4iqdlh83piUAVglX6%2F8fCA5pVxz9PtcSXK%2FfbtQPElqSGyyIunvFWO%2BCk5IX%2Ba7ctIM4qS8a%2BBNI0%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 22",
+              "url": "https://animetoonhindi.com/zipper/?url=v59UzYZte6a12xB%2FIO8%2FqWauUx8%2BIv21SCLS3P6JEOuXnCCMQ6TaWwhKUTNHLgFPpVnPEKMnwnV9LYDcXXxU7HbaCR5WuWCfFYwHIn%2B8xak%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 23",
+              "url": "https://animetoonhindi.com/zipper/?url=m%2FFP%2Fl2AdPDqnZ9ZP1MTJBCEKYu7wLmbAGm%2FkbiX2qsR3EPLAu1UWyvC%2BLzWZSmIH2BbBHbFQy%2Bq5qun832JDsXFtR%2FWrnDtQUEuqhH35bU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 24",
+              "url": "https://animetoonhindi.com/zipper/?url=YUOE8k0OLWPnkFqHkVOByD8dxkbkHBDWa72CEKdZ3hVdvTptUnrbXXCSXbJoKPt%2B2IUrsHE48WjZthwUx448gqMTPWe9TKsO3afh3ZFeLYk%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 25",
+              "url": "https://animetoonhindi.com/zipper/?url=tWboBNWShfnLaUjjsHl0gcWwnXzGdEQ2Xt6uA%2BWM%2Frf8mqN4mE7bf3SRXI7o2wdwZ16Czf%2FwIsYalk33g4EPT4Q5Q0vEF%2BT%2BvBbpR04IAJY%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 26",
+              "url": "https://animetoonhindi.com/zipper/?url=lgeftEXLXfyxcpuzJvltzlr8MuBWUBxLWCEm1B2oAgAzaiS3%2B3D39mkRCHeF4yB4Jv%2Fp9RXDLoVEgJ3iKjngKPWaHxTV0UEXBNzgncFSjDA%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 27",
+              "url": "https://animetoonhindi.com/zipper/?url=XNKos%2Fg4vjjHH5NP1k4AK60mVZLg8KKQ6NFCGdkEVDpr%2FmkIf%2BsjhDEPv2X8yffkKgvN8IUflZsaj5J1u5ZUOjXtKTJKDTY0oLXccVth5JI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 28",
+              "url": "https://animetoonhindi.com/zipper/?url=oc9qvRfN0oXW32Y%2B66npMri3CHy465UTMBpLVSba7x6Kn7Wuy6AJ8we1Sk4gUfX59vCTJHEn3S7%2FahRLRPSKaPXaT4OzZQASMEuxb7onf%2BA%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 29",
+              "url": "https://animetoonhindi.com/zipper/?url=OuSNu0VuEJw2i9smRmruHeSXQLC8%2B8JXagZsTNTfZuOdoEmEZ42FeIBsimIkjhuEgAC2oLVLHIOx60mnEoGceUmo0609cNWX5cTkY%2F0%2B63s%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 30",
+              "url": "https://animetoonhindi.com/zipper/?url=1teQ878L2e1M9aCDFYqMlWEKc2L5R8UNUEDgLi9%2FT%2FF2yMwKUhwhFiPOGiCGPDgD%2F5z7PefINYhSjCt9gDFfYYPuD%2Fnofo9jAHHMG5jaJ94%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 31",
+              "url": "https://animetoonhindi.com/zipper/?url=oWA178LykHoOvZXAQArrPyV24Op%2B%2BwjNP1I7DWc6C9F1LJ8BCiyuEAf9UAd6xDGakw%2BoALsqweMGlLR4H2pKrNefktTEOhhaDVjOTU%2BPRi0%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 32",
+              "url": "https://animetoonhindi.com/zipper/?url=FaYUBAke0fQYGsk2Vj01EGnwadiyDzw%2FzrWxbJ7ZvUYNVxqMExbg2%2BaBoY3YMBi8m3bJ4VtbxnRjGjck715EA8Nxoah3diRXqAzcPOucQKs%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 33",
+              "url": "https://animetoonhindi.com/zipper/?url=1SaGpfr87LcH5OOCSvj2Vz3xxQc0FQMOTDaQ9LoIHXiQaXgE0yBoFfkr8FwvIqCoGgAnuFK6FhP4RNN2gZFzZdv37HVXWnmcArz0LSjJ4Gg%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 34",
+              "url": "https://animetoonhindi.com/zipper/?url=5h5NbENgt9rWjXP7PT9My1hPGZuwgFFx2MmhwpRX0V5L8b3%2FLlaWa%2FGgps5bhpeyIoxmN0u3DZ6n3fd0kuOHEN8p3R7G9Ll38Fk%2Bhp64Y5c%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 35",
+              "url": "https://animetoonhindi.com/zipper/?url=m5qs91kDNpEU9T6QAoyn3kXPeguEL2T7yB44yGwZC0hSnQwjVB7Gyp31RZa7qXvOtfpC%2FRVpNvBprkE4ViYuGMw%2BRLg3KscDR4MXOFywz9g%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 36",
+              "url": "https://animetoonhindi.com/zipper/?url=F5OUuqzJb4DusWq3AMj6dK72pvbdk1b5PsPIB1EEY7MYcKXIWZ4cPMcooje1GFcT1FW5MexIcfFbLa8ODFkm382kwOqUNnvC3wcuPoGujKU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 37",
+              "url": "https://animetoonhindi.com/zipper/?url=2JUJ0ImPOUpYTtpgzHguekbjVx0KNGcufcSCHdymoBDehjDdghFR1oppOVdGNsXbNydVybMjAGHSwhIWneO3upOFpkVfsDsHV2tRJo1GIdk%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 38",
+              "url": "https://animetoonhindi.com/zipper/?url=0irpja67%2FMt5JIjTsnRCglNWbBfYtqA1LJXh0f3mM8I3k%2BTHAlSqS%2BLUFFQ6E2e6XvWMaOtnuqz2GvmA5x8XQ10DnVOb3Y0PEC%2FJRSBo8gU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 39",
+              "url": "https://animetoonhindi.com/zipper/?url=z0yM4JH68SzSQ8A5oOiL3nDVi6%2Flrj9a78uV6oGiZdWmoZtnePiXjtIRJu9J6kZiG19Oo%2BKQDKkhUJYXrTeu98sSmFQxKnVwPWS%2FhiMxsHQ%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 40",
+              "url": "https://animetoonhindi.com/zipper/?url=ni7Oy4KesiVFfCJMBInY6SvYMUXkpfYw%2Fvq0mWrwG8MvUNLocVTKAy3O99iiQOc0S8RAlykDARH%2B%2FLgAYdLGg4x8wKLv3vswYLAvtgbAVAc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 41",
+              "url": "https://animetoonhindi.com/zipper/?url=LYEdcIBpes6%2FIepZrL6mhR7paKYs6zziwfgYVvs1LD0LNDl8206HP7VaJIYAHiuFTvg%2FsWjm77BG6hSTIXABtqJ6ME4O5sGqYs2vuqRNX%2BQ%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 42",
+              "url": "https://animetoonhindi.com/zipper/?url=OqNffgqbOcRVhO%2BmNsv3dRuRQb9I7nEuSDW7YbKUOK7JTCDqUQ9Y9UDomoZEHd7LcqeHYBlhsBPYdeuny903qiEFf7aSwOg7R9U9igyDh2c%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 43",
+              "url": "https://animetoonhindi.com/zipper/?url=ru3cTSr6sQ%2B32rYixuEOOefcaG%2FrCklrPDsslIMtwSfAqHPj%2F19195dDPjSTPVl0wvc%2B5HnR7r3Nitzew3%2F3WN0jrI43vIEwBLyVggeoiOU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 44",
+              "url": "https://animetoonhindi.com/zipper/?url=QlkW8DvSUaMqGTIWrz%2FkKJOaxx7vyctp87Z3BuUreWqk1ZsjXg6auhikSfVG1R2NJsUKDVjYOvBgJ2K%2FD9hlTnAoDRfrO%2F5JWZjlQ0evtbc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 45",
+              "url": "https://animetoonhindi.com/zipper/?url=tPUdgQushBvMKsIOaSubj4PkbLxLEiYnSdu9rvHlEy5iqgkuHvqA4I%2F%2Fn431lRDke1MPdrpJ%2Fd2K9Smv4d9NxnkAXLXGxFl0VT5SW%2BS6OCI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 46",
+              "url": "https://animetoonhindi.com/zipper/?url=LaJUCiFfvVOcYK5NFRQX%2FJ8TAY%2FgXNwK3ZsQSMJBA5BcqRBVk7oyrYDR%2Fmjpvt9iNka4PMM9myef0IxArdeX%2BP9ijuexmz4YADtWJ%2FxuOaM%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 47",
+              "url": "https://animetoonhindi.com/zipper/?url=rNyqJ1pZStX%2FWTrEmbrrmCclsC3fwGYL0%2Bq3n%2BI3Oeg7wRcvvPFkr0b5%2BoNeSZlZRFmu2TEXo499smwyMeC0tphMPx2BgR4RmYosdzy5hUM%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 48",
+              "url": "https://animetoonhindi.com/zipper/?url=lVi9dKLNaEGyswsjMFrFoHeObNitduAa7hLroo0MUGRK4bclsFSqDy1Zy9u8%2B1HnHgnHkjjm86OePCsHQFX7fBtnTBBBFcakQij77mvDYws%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 49",
+              "url": "https://animetoonhindi.com/zipper/?url=dUQKwNUDHUUFNT%2FuDSPD7k3Ja1KiAxlQibdi33wUUBXhCBH7zrujanyZirYRtewWHSwum4SgxuqKmWDFf4xrkOV%2BECWvc1%2FuPkwLjlBLP%2Bw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 50",
+              "url": "https://animetoonhindi.com/zipper/?url=BJGWdlzIG3zLY6jKF5CeugcDbwVRvatkPjIZxP8ACN8H2b5tV6jDqKW7Pge%2F9lpZ8K8rhzUp8%2BvCqsHnZruQlWeAuq5LPFIIXphgqnCRr%2Bc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 51",
+              "url": "https://animetoonhindi.com/zipper/?url=XtbbkmTIIXUa8EfXT%2FO%2FJg4%2B%2FW1rjjuXLbCI3Zmt9%2FS2tLffAWURYNEfZTloOsfFS6RUdVnmr8ITjCMvge8L3q2M0uM8dNDCQTWPaT4QJZc%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 52",
+              "url": "https://animetoonhindi.com/zipper/?url=fJhNGF6lprN%2FDJAbNq5JOkrRpAv4yPPrOZVw%2BxwK2fjSzDTKw3i8M37VUkkjCwWTnZelpMO%2FdouIq4Lg8hzJjeCuf%2F8c0Q%2BtyqCR%2F%2FAgPBU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 53",
+              "url": "https://animetoonhindi.com/zipper/?url=oOqfBa8u6XtcwaYd6rOJ%2Fb8WbyKgOA2zUhiHzjUnR9dVGJDGmFrEleFnltPBPMYQOuVsIntMOMtFlMRj7sLHRshEh3PH7VvDCMbxm8FndmE%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 54",
+              "url": "https://animetoonhindi.com/zipper/?url=LGm5NOzrLG5N6XP%2BA5llDSCDOElyQkpmKnt78%2BEfKXLtcJcL6KxBfcpBLL2Kt7xbQczURKDp1I8QuvuO%2BY2Q3Yo4q%2FX3%2FOdLpak%2BxA5yjH8%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 55",
+              "url": "https://animetoonhindi.com/zipper/?url=VyyXYdJ6c2V0yNunrrUhyf9hBTyF26B8joc2gyn68h4xhdHQ8Tyh7MELCWy3qK7c6tj49b5R0uKnZRpIUfMXFxFJdNqofC9LYefVdfnxnAU%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 56",
+              "url": "https://animetoonhindi.com/zipper/?url=Hf7IfEwE%2B7WA1tyuvwBNsaBJ0g07ebJOYzfxPiTW1W9B49DvNpARbTMvguiN6ltG%2BuKKAxQ5bpUc3zZZb8LiaDYAR914ylrgkephgKdP%2FjM%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 57",
+              "url": "https://animetoonhindi.com/zipper/?url=ObXbGtC%2BPnVlvNuQta2Ks6Tr27OUAy8XEkz7%2FKVb%2BqgHgYVauzX3bTw%2BUOI6FRVCZhq7BGmeNqvL72g6sq0F7roqP5fsPJC5lR%2F18PROUJI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 58",
+              "url": "https://animetoonhindi.com/zipper/?url=ePf2QALOVxnrWNwwS6NAGQ%2F4IVNRgWvjjZ7qNWfXxtct8KyPlv5YK6II69JKfgTZ7IMDBmGx6urkyTbWS2oqR3%2BAy1erMBh7P4NMJzbj32c%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 59",
+              "url": "https://animetoonhindi.com/zipper/?url=Hw5Y4OcOAvczxZqnjBSGo0R12U0RqASAE320MpvuvRNUfUs5aiDzNb0Wve8YhHHnKtRLEdHrxrY%2FsgO8fkOL98UeS32vJD4g0R5zmIzOYKM%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 60",
+              "url": "https://animetoonhindi.com/zipper/?url=mef1sofB7UK3SSWNqB3DndTca5SjaBlaUdviI0HYdVmrkG%2BtmA1FVVSFZmF0OZuUR4OzqbsxGtZRXojAfNYPnR8htY%2FUvWCFaa1eKfNW8Sw%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 61",
+              "url": "https://animetoonhindi.com/zipper/?url=H51uk7PJkw1yqWA1L5Yh3Isyh3JOJ3eCzsmTgus%2FaA1KrK2Xi4ZipmEF%2FKEPAt79YDsEP%2BtGjpCR4qmgmgwmzN0l2xjp6VaHoxYcVe%2FFgLI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 62",
+              "url": "https://animetoonhindi.com/zipper/?url=2Vhfw1vJOUXDRM4K8qhAlwicWE7Tu%2FSNpz7Htf5zlhbCioOJagkMQt5iJkIuTQfA%2F7CiPFjYeuzadpnJWvkNiOiZceIpmoE4O%2FZNi%2Bb%2Ftt0%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 63",
+              "url": "https://animetoonhindi.com/zipper/?url=Fo1t%2F1MH6CnRWVvsF7czfdqaGf3X%2F0rPZJac8YvzIwEE4DQn08xkdjd%2F2EicCVfvdyacu4SCW%2FZi0hirDXjpA5cbx1C8ftpJrdZ0qFf2kRE%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 64",
+              "url": "https://animetoonhindi.com/zipper/?url=QjtQf1yuhjNoY2VlBIFoXvbHYMA6jw2PmcL6F9L3tEoO62ERST7XaFSD7BUpXHz5LdM4m1rwNPN8S0Gesz0hc3kZosz0RbEOL2QJvHOjmsY%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 65",
+              "url": "https://animetoonhindi.com/zipper/?url=CMXpeLHRJ2ISbcsa7TkMDUFr3OrlrA%2BmApcydzVvjPQhixsfz7p804zAQCDydgSRb3hE3ABL2wmiKxhggVOxMYPlif69LZiSyIJrCP%2FJABk%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 66",
+              "url": "https://animetoonhindi.com/zipper/?url=M4KH1HE3f1%2BwSZv3J7CDsxml5k8Vzo940zrAToryvEoYx3H1kgVm8ZUgYMCHJTgDyXWRq7tjJG7Y5mSo6wF%2FmfR4lWmpGQQkoprUcTX8d5E%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 67",
+              "url": "https://animetoonhindi.com/zipper/?url=to%2F0jPfumfQiiFnvfXwp47Hps9rT0xQdKZ7L1ctw0plV%2Bd0B5cbO25V2smvSFF8OBA843XAbaKwESPb4d%2FO4gZDRsk4VYQS%2FCXnmnR5XtzY%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 68",
+              "url": "https://animetoonhindi.com/zipper/?url=1%2FNxSx71JGlVzAVnzknTPXz%2B5NaZtCGy6RHHTKkKpHSpEI%2FPo9DtETIG%2B5WIRn1Yyiqj10EvManqhqXPCMpzn22KyISkPqeOFVwnJ8MjlbQ%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 69",
+              "url": "https://animetoonhindi.com/zipper/?url=Sv2ejJaBrREUvV2ozwloibkX4OzFUrUJhVv2Y17Q9VxZRJGS9JmOg3YYxZ1wMkJ1EWB5uTvA21KEfckvDViMnvRxT3JKAmqzaDMqeEMQNfM%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 70",
+              "url": "https://animetoonhindi.com/zipper/?url=OFf6WFtXIgfNWfB0QaZpqStKn%2Fe0KV%2BmM4Phy3okzBZLVIinlMQGk5yoPWJvONuinAXH7K5phkbU6X9HqBp3K2l3CPGiJ%2B7nYjHGG9eHyPE%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 71",
+              "url": "https://animetoonhindi.com/zipper/?url=4GjeWDUSdvXiiAxEVOVVCfgGrkJ0f467I016TF7UAl62VZ6Hvahkt%2BN0CsBkoqfVVdvSE2Sx2njnF4F1EN%2FzbCfGPGr6mXmgzPI0Q5LCS0A%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 72",
+              "url": "https://animetoonhindi.com/zipper/?url=qCjy6MzYewMPdMQaid4%2F%2BM7pSA25wSsVC5AV3ZIJvyOmZc8NJDLY1BNTRrRwbMg99ytte5FvcCxmwzioVmcxcU89QWGQLWyyC21Jb3c4boQ%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 73",
+              "url": "https://animetoonhindi.com/zipper/?url=uD1rbxH3SKTrNckehMEUc2NNQUzqPzUR7eobz6QMamwrQziEB%2FNZq%2Fd5ZB3A6RhzoVnaAPmrfBZaq1YkNKKAiIuPKBmAk882A6p9ojL3mGI%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 74",
+              "url": "https://animetoonhindi.com/zipper/?url=3CkUVG%2BtuMSN%2BfjEsOCae9etDBQtSDgk725VKCFiOzj3rndy2u7Ykbtpguccd12BGNKf0sNrIWDChB9718vQ9aI%2FmlHz%2F6V%2BMhs%2B7pkgIl0%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 75",
+              "url": "https://animetoonhindi.com/zipper/?url=G6PA6PblHAVWQfhLbedWOMknP0IY0d5TV1xntQtKBDKdPwrEKvzn1i8Sm3Yp32zz5dkmaipn7M0hN9Rtjb%2BsLQZ6MDUObxNwoikxIlUkZfE%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 76",
+              "url": "https://animetoonhindi.com/zipper/?url=k3nawGv2uNt1EOYBt%2FJTs0lIXYevdzBqSZ4VYbfYAZzi9P%2FgEK14TmbvFgbdEGVl9JYrsItE7dlLF48taEqu2pHZVD4aLNpSRjNXstcAs2o%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 77",
+              "url": "https://animetoonhindi.com/zipper/?url=aRD7m0VyemWaGZ5NiKgr%2BCHYbLBNljMxdXRq4kTiICxDoIR7jgGDxGgo8%2BNzze4dEw0gnTdecSwlNA7F7OuPbpIJ4SsUfrCG1goftSeFrtY%3D"
+            },
+            {
+              "name": "The Tom and Jerry Show Season 4 Episode 78",
+              "url": "https://animetoonhindi.com/zipper/?url=LBglzswKQyJ2abmwlTBSanckNzAkfoZrCDWMCkkIbTS7E3ACKoS6aViFpseedgDwRHQSHUUII9k3n00xJX3Lr1%2FWzSb4QIQa04x%2BdW3xRRM%3D"
+            }
+          ],
+          "archive_url": "https://animetoonhindi.com/archives/16921"
         },
         {
           "title": "Tom & Jerry Tales — Season 1",
@@ -35878,6 +37058,157 @@
       ]
     },
     {
+      "id": "miraculous-tales-of-ladybug-cat-noir",
+      "title": "Miraculous Tales of Ladybug Cat Noir",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2019/09/Miraculous-Tales-of-Ladybug-Cat-Noir-Hindi-Dubbed-Episodes-720p-HD.jpg",
+      "featured": false,
+      "count": 10,
+      "items": [
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir — Season 1",
+          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-1-hindi-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2019/09/Miraculous-Tales-of-Ladybug-Cat-Noir-Hindi-Dubbed-Episodes-720p-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir — Season 2",
+          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-2-hindi-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/12/2.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir — Season 3",
+          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-3-hindi-episodes-download-in-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2021/05/Miraculous-Tales-Of-Ladybug-Cat-Noir-Season-3-Hindi-Episodes-Download-FHD-Disney-Channel-India.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir — Season 4",
+          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-4-hindi-episodes-watch-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/05/E3T07c6XIAILoqT-1320x742.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir — Season 5",
+          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-5-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/06/miraculous-season-5.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir — Season 6",
+          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-6-english-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/05/Miraculous-Tales-of-Ladybug-Cat-Noir-Season-6-English-Dubbed-Episodes-Download-HD.png",
+          "type": "Series",
+          "language": "Sub / Multi"
+        },
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir a Christmas Special",
+          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-a-christmas-special-hindi-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/10/Miraculous-Tales-of-Ladybug-Cat-Noir-–-A-Christmas-Special-Hindi-Download-FHD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir a Christmas Special",
+          "url": "https://rareanimes.mov/miraculous-tales-of-ladybug-cat-noir-a-christmas-special-hindi-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2020/10/Miraculous-Tales-of-Ladybug-Cat-Noir-–-A-Christmas-Special-Hindi-Download-FHD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir a Christmas Special",
+          "url": "https://www.rareanimes.click/miraculous-tales-of-ladybug-cat-noir-a-christmas-special-hindi-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2020/10/Miraculous-Tales-of-Ladybug-Cat-Noir-–-A-Christmas-Special-Hindi-Download-FHD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Miraculous Tales of Ladybug Cat Noir All Movies",
+          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-all-hindi-episodes-movies-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2021/08/Miraculous-Tales-Of-Ladybug-Cat-Noir-All-Hindi-EpisodesMovies-DownloadWatch-Online.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "black-clover",
+      "title": "Black Clover",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/Black-Clover-Season-01-in-Hindi.jpg",
+      "featured": false,
+      "count": 9,
+      "items": [
+        {
+          "title": "Black Clover — Season 1",
+          "url": "https://www.rareanimes.foo/black-clover-season-01-episodes-hindi-tamil-telugu-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/Black-Clover-Season-01-in-Hindi.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Black Clover — Season 1",
+          "url": "https://rareanimes.mov/black-clover-season-01-episodes-hindi-tamil-telugu-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2024/04/Black-Clover-Season-01-in-Hindi.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Black Clover — Season 1",
+          "url": "https://www.rareanimes.click/black-clover-season-01-episodes-hindi-tamil-telugu-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2024/04/Black-Clover-Season-01-in-Hindi.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Black Clover — Season 2",
+          "url": "https://www.rareanimes.foo/black-clover-season-02-episodes-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/07/Black-Clover-Season-02-in-Hindi.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Black Clover",
+          "url": "https://www.rareanimes.foo/black-clover-171-183-episodes-hindi-subbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Black-Clover-171-183-Episodes-Hindi-Subbed-Download-HD.jpg",
+          "type": "Series",
+          "language": "Sub / Multi"
+        },
+        {
+          "title": "Black Clover",
+          "url": "https://www.rareanimes.foo/black-clover-episodes-hindi-subbed-download-fhd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/06/Black-Clover-Episodes-Hindi-Subbed-Download-FHD-2048x1152.jpg",
+          "type": "Series",
+          "language": "Sub / Multi"
+        },
+        {
+          "title": "Black Clover",
+          "url": "https://rareanimes.mov/black-clover-171-183-episodes-hindi-subbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/Black-Clover-171-183-Episodes-Hindi-Subbed-Download-HD.jpg",
+          "type": "Series",
+          "language": "Sub / Multi"
+        },
+        {
+          "title": "Black Clover",
+          "url": "https://www.rareanimes.click/black-clover-171-183-episodes-hindi-subbed-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/10/Black-Clover-171-183-Episodes-Hindi-Subbed-Download-HD.jpg",
+          "type": "Series",
+          "language": "Sub / Multi"
+        },
+        {
+          "title": "Black Clover Sword of the Wizard King (2023)",
+          "url": "https://www.rareanimes.foo/black-clover-sword-of-the-wizard-king-2023-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/06/Black-Clover-Sword-of-the-Wizard-King-Movie-Hindi-Dubbed-Download-Netflix-Dub.jpg",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "fairy-tail",
       "title": "Fairy Tail",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/Fairy-Tail-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
@@ -35944,78 +37275,6 @@
           "title": "Fairy Tail 100 Years Quest — Season 1",
           "url": "https://www.rareanimes.foo/fairy-tail-100-years-quest-season-1-hindi-dubbed-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/08/Fairy-Tail-100-Years-Quest-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "miraculous-tales-of-ladybug-cat-noir",
-      "title": "Miraculous Tales of Ladybug Cat Noir",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2019/09/Miraculous-Tales-of-Ladybug-Cat-Noir-Hindi-Dubbed-Episodes-720p-HD.jpg",
-      "featured": false,
-      "count": 9,
-      "items": [
-        {
-          "title": "Miraculous Tales of Ladybug Cat Noir — Season 1",
-          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-1-hindi-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2019/09/Miraculous-Tales-of-Ladybug-Cat-Noir-Hindi-Dubbed-Episodes-720p-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Miraculous Tales of Ladybug Cat Noir — Season 2",
-          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-2-hindi-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/12/2.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Miraculous Tales of Ladybug Cat Noir — Season 3",
-          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-3-hindi-episodes-download-in-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2021/05/Miraculous-Tales-Of-Ladybug-Cat-Noir-Season-3-Hindi-Episodes-Download-FHD-Disney-Channel-India.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Miraculous Tales of Ladybug Cat Noir — Season 4",
-          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-4-hindi-episodes-watch-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/05/E3T07c6XIAILoqT-1320x742.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Miraculous Tales of Ladybug Cat Noir — Season 5",
-          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-5-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/06/miraculous-season-5.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Miraculous Tales of Ladybug Cat Noir — Season 6",
-          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-season-6-english-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/05/Miraculous-Tales-of-Ladybug-Cat-Noir-Season-6-English-Dubbed-Episodes-Download-HD.png",
-          "type": "Series",
-          "language": "Sub / Multi"
-        },
-        {
-          "title": "Miraculous Tales of Ladybug Cat Noir a Christmas Special",
-          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-a-christmas-special-hindi-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/10/Miraculous-Tales-of-Ladybug-Cat-Noir-–-A-Christmas-Special-Hindi-Download-FHD.png",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Miraculous Tales of Ladybug Cat Noir a Christmas Special",
-          "url": "https://rareanimes.mov/miraculous-tales-of-ladybug-cat-noir-a-christmas-special-hindi-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2020/10/Miraculous-Tales-of-Ladybug-Cat-Noir-–-A-Christmas-Special-Hindi-Download-FHD.png",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Miraculous Tales of Ladybug Cat Noir All Movies",
-          "url": "https://www.rareanimes.foo/miraculous-tales-of-ladybug-cat-noir-all-hindi-episodes-movies-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2021/08/Miraculous-Tales-Of-Ladybug-Cat-Noir-All-Hindi-EpisodesMovies-DownloadWatch-Online.png",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -36289,6 +37548,71 @@
       ]
     },
     {
+      "id": "ice-age",
+      "title": "Ice Age",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-2002-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
+      "featured": false,
+      "count": 8,
+      "items": [
+        {
+          "title": "Ice Age (2002)",
+          "url": "https://www.rareanimes.foo/ice-age-2002-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-2002-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Ice Age a Mammoth Christmas (2011)",
+          "url": "https://www.rareanimes.foo/ice-age-a-mammoth-christmas-2011-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-A-Mammoth-Christmas-2011-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Ice Age a Mammoth Christmas (2011)",
+          "url": "https://rareanimes.mov/ice-age-a-mammoth-christmas-2011-movie-hindi-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/06/Ice-Age-A-Mammoth-Christmas-2011-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Ice Age a Mammoth Christmas (2011)",
+          "url": "https://www.rareanimes.click/ice-age-a-mammoth-christmas-2011-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/06/Ice-Age-A-Mammoth-Christmas-2011-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Ice Age Collision Course (2016)",
+          "url": "https://www.rareanimes.foo/ice-age-collision-course-2016-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-Collision-Course-2016-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Ice Age Continental Drift (2012)",
+          "url": "https://www.rareanimes.foo/ice-age-continental-drift-2012-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-Continental-Drift-2012-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Ice Age Dawn of the Dinosaurs (2009)",
+          "url": "https://www.rareanimes.foo/ice-age-dawn-of-the-dinosaurs-2009-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-Dawn-of-the-Dinosaurs-2009-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Ice Age: The Meltdown (2006)",
+          "url": "https://www.rareanimes.foo/ice-age-the-meltdown-2006-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-The-Meltdown-2006-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "spider-man",
       "title": "Spider-Man",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/09/Spider-Man-1994-Season-1-Hindi-Episodes-Download-HD.jpg",
@@ -36484,64 +37808,6 @@
       ]
     },
     {
-      "id": "black-clover",
-      "title": "Black Clover",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/Black-Clover-Season-01-in-Hindi.jpg",
-      "featured": false,
-      "count": 7,
-      "items": [
-        {
-          "title": "Black Clover — Season 1",
-          "url": "https://www.rareanimes.foo/black-clover-season-01-episodes-hindi-tamil-telugu-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/Black-Clover-Season-01-in-Hindi.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Black Clover — Season 1",
-          "url": "https://rareanimes.mov/black-clover-season-01-episodes-hindi-tamil-telugu-dubbed-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2024/04/Black-Clover-Season-01-in-Hindi.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Black Clover — Season 2",
-          "url": "https://www.rareanimes.foo/black-clover-season-02-episodes-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/07/Black-Clover-Season-02-in-Hindi.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Black Clover",
-          "url": "https://www.rareanimes.foo/black-clover-171-183-episodes-hindi-subbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Black-Clover-171-183-Episodes-Hindi-Subbed-Download-HD.jpg",
-          "type": "Series",
-          "language": "Sub / Multi"
-        },
-        {
-          "title": "Black Clover",
-          "url": "https://www.rareanimes.foo/black-clover-episodes-hindi-subbed-download-fhd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/06/Black-Clover-Episodes-Hindi-Subbed-Download-FHD-2048x1152.jpg",
-          "type": "Series",
-          "language": "Sub / Multi"
-        },
-        {
-          "title": "Black Clover",
-          "url": "https://rareanimes.mov/black-clover-171-183-episodes-hindi-subbed-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/Black-Clover-171-183-Episodes-Hindi-Subbed-Download-HD.jpg",
-          "type": "Series",
-          "language": "Sub / Multi"
-        },
-        {
-          "title": "Black Clover Sword of the Wizard King (2023)",
-          "url": "https://www.rareanimes.foo/black-clover-sword-of-the-wizard-king-2023-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/06/Black-Clover-Sword-of-the-Wizard-King-Movie-Hindi-Dubbed-Download-Netflix-Dub.jpg",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "dragon-prince",
       "title": "Dragon Prince",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/09/The-Dragon-Prince-Season-1-Dual-Audio-Hindi-English-DD5.1-480p-720p-1080p-HD-WEB-DL-10bit-HEVC-ESub.jpg",
@@ -36595,64 +37861,6 @@
           "url": "https://www.rareanimes.foo/the-dragon-prince-season-7-hindi-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/The-Dragon-Prince-Season-7-Hindi-Episodes-Download-HD.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "ice-age",
-      "title": "Ice Age",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-2002-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
-      "featured": false,
-      "count": 7,
-      "items": [
-        {
-          "title": "Ice Age (2002)",
-          "url": "https://www.rareanimes.foo/ice-age-2002-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-2002-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Ice Age a Mammoth Christmas (2011)",
-          "url": "https://www.rareanimes.foo/ice-age-a-mammoth-christmas-2011-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-A-Mammoth-Christmas-2011-Movie-Hindi-Dubbed-Download-HD.webp",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Ice Age a Mammoth Christmas (2011)",
-          "url": "https://rareanimes.mov/ice-age-a-mammoth-christmas-2011-movie-hindi-dubbed-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2026/06/Ice-Age-A-Mammoth-Christmas-2011-Movie-Hindi-Dubbed-Download-HD.webp",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Ice Age Collision Course (2016)",
-          "url": "https://www.rareanimes.foo/ice-age-collision-course-2016-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-Collision-Course-2016-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Ice Age Continental Drift (2012)",
-          "url": "https://www.rareanimes.foo/ice-age-continental-drift-2012-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-Continental-Drift-2012-Movie-Hindi-Dubbed-Download-HD.webp",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Ice Age Dawn of the Dinosaurs (2009)",
-          "url": "https://www.rareanimes.foo/ice-age-dawn-of-the-dinosaurs-2009-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-Dawn-of-the-Dinosaurs-2009-Movie-Hindi-Dubbed-Download-HD.webp",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Ice Age: The Meltdown (2006)",
-          "url": "https://www.rareanimes.foo/ice-age-the-meltdown-2006-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Ice-Age-The-Meltdown-2006-Movie-Hindi-Dubbed-Download-HD.webp",
-          "type": "Movie",
           "language": "Hindi Dub"
         }
       ]
@@ -37597,6 +38805,57 @@
       ]
     },
     {
+      "id": "tokyo-revengers",
+      "title": "Tokyo Revengers",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/11/Tokyo-Revengers-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
+      "featured": false,
+      "count": 6,
+      "items": [
+        {
+          "title": "Tokyo Revengers — Season 1",
+          "url": "https://www.rareanimes.foo/tokyo-revengers-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/11/Tokyo-Revengers-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Tokyo Revengers — Season 2",
+          "url": "https://www.rareanimes.foo/tokyo-revengers-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/01/Tokyo-Revengers-Episodes-in-Hindi-Subbed-Download-1080p-FHD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Tokyo Revengers — Season 3",
+          "url": "https://www.rareanimes.foo/tokyo-revengers-season-3-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/Tokyo-Revengers-Season-3-Episodes-Hindi-Subbed-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Tokyo Revengers — Season 4",
+          "url": "https://www.rareanimes.foo/tokyo-revengers-season-4-episodes-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Tokyo-Revengers-Season-4-Episodes-Hindi-Subbed-Download-HD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Tokyo Revengers — Season 4",
+          "url": "https://rareanimes.mov/tokyo-revengers-season-4-episodes-hindi-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/Tokyo-Revengers-Season-4-Episodes-Hindi-Subbed-Download-HD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Tokyo Revengers — Season 4",
+          "url": "https://www.rareanimes.click/tokyo-revengers-season-4-episodes-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/10/Tokyo-Revengers-Season-4-Episodes-Hindi-Subbed-Download-HD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "we-bare-bears",
       "title": "We Bare Bears",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/03/We-Bare-Bears-Season-1-Hindi-Episodes-Download-HD.jpg",
@@ -37643,6 +38902,50 @@
           "url": "https://www.rareanimes.foo/we-bare-bears-the-movie-2020-hindi-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/05/We-Bare-Bears-The-Movie-2020-Hindi-Tamil-Telugu-Download-HD-990x556.jpg",
           "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "apothecary-diaries",
+      "title": "Apothecary Diaries",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/880a9a293ef5b71e1122e85543f8e86d-_1_.jpeg",
+      "featured": false,
+      "count": 5,
+      "items": [
+        {
+          "title": "The Apothecary Diaries — Season 1",
+          "url": "https://www.rareanimes.foo/the-apothecary-diaries-season-1-hindi-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/880a9a293ef5b71e1122e85543f8e86d-_1_.jpeg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Apothecary Diaries — Season 2",
+          "url": "https://www.rareanimes.foo/the-apothecary-diaries-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/02/The-Apothecary-Diaries-Season-2-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Apothecary Diaries — Season 3",
+          "url": "https://www.rareanimes.foo/the-apothecary-diaries-season-3-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Apothecary-Diaries-Season-3-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Apothecary Diaries — Season 3",
+          "url": "https://rareanimes.mov/the-apothecary-diaries-season-3-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/The-Apothecary-Diaries-Season-3-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Apothecary Diaries — Season 3",
+          "url": "https://www.rareanimes.click/the-apothecary-diaries-season-3-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/10/The-Apothecary-Diaries-Season-3-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
           "language": "Hindi Dub"
         }
       ]
@@ -38132,50 +39435,6 @@
       ]
     },
     {
-      "id": "tokyo-revengers",
-      "title": "Tokyo Revengers",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/11/Tokyo-Revengers-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
-      "featured": false,
-      "count": 5,
-      "items": [
-        {
-          "title": "Tokyo Revengers — Season 1",
-          "url": "https://www.rareanimes.foo/tokyo-revengers-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/11/Tokyo-Revengers-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Tokyo Revengers — Season 2",
-          "url": "https://www.rareanimes.foo/tokyo-revengers-season-2-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/01/Tokyo-Revengers-Episodes-in-Hindi-Subbed-Download-1080p-FHD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Tokyo Revengers — Season 3",
-          "url": "https://www.rareanimes.foo/tokyo-revengers-season-3-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/Tokyo-Revengers-Season-3-Episodes-Hindi-Subbed-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Tokyo Revengers — Season 4",
-          "url": "https://www.rareanimes.foo/tokyo-revengers-season-4-episodes-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Tokyo-Revengers-Season-4-Episodes-Hindi-Subbed-Download-HD.png",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Tokyo Revengers — Season 4",
-          "url": "https://rareanimes.mov/tokyo-revengers-season-4-episodes-hindi-dubbed-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/Tokyo-Revengers-Season-4-Episodes-Hindi-Subbed-Download-HD.png",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "toy-story",
       "title": "Toy Story",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/03/Toy-Story-1995-Movie-Hindi-Dubbed-Download-HD.webp",
@@ -38251,43 +39510,6 @@
           "title": "The Adventures of Tintin Complete Series",
           "url": "https://www.rareanimes.foo/the-adventures-of-tintin-complete-series-episodes-hindi-dubbed-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/03/The-Adventures-of-Tintin-Complete-Series-Episodes-Hindi-Dubbed-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "apothecary-diaries",
-      "title": "Apothecary Diaries",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/880a9a293ef5b71e1122e85543f8e86d-_1_.jpeg",
-      "featured": false,
-      "count": 4,
-      "items": [
-        {
-          "title": "The Apothecary Diaries — Season 1",
-          "url": "https://www.rareanimes.foo/the-apothecary-diaries-season-1-hindi-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/880a9a293ef5b71e1122e85543f8e86d-_1_.jpeg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "The Apothecary Diaries — Season 2",
-          "url": "https://www.rareanimes.foo/the-apothecary-diaries-season-2-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/02/The-Apothecary-Diaries-Season-2-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "The Apothecary Diaries — Season 3",
-          "url": "https://www.rareanimes.foo/the-apothecary-diaries-season-3-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Apothecary-Diaries-Season-3-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "The Apothecary Diaries — Season 3",
-          "url": "https://rareanimes.mov/the-apothecary-diaries-season-3-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/The-Apothecary-Diaries-Season-3-Hindi-Dubbed-Episodes-Download-HD.jpg",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -38479,6 +39701,43 @@
       ]
     },
     {
+      "id": "detective-is-already-dead",
+      "title": "Detective Is Already Dead",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/11/The-Detective-Is-Already-Dead-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
+      "featured": false,
+      "count": 4,
+      "items": [
+        {
+          "title": "The Detective Is Already Dead — Season 1",
+          "url": "https://www.rareanimes.foo/the-detective-is-already-dead-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/11/The-Detective-Is-Already-Dead-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Detective Is Already Dead — Season 2",
+          "url": "https://www.rareanimes.foo/the-detective-is-already-dead-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Detective-Is-Already-Dead-Season-2-Hindi-Subbed-Episodes-Download-HD-2048x1152.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Detective Is Already Dead — Season 2",
+          "url": "https://rareanimes.mov/the-detective-is-already-dead-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/The-Detective-Is-Already-Dead-Season-2-Hindi-Subbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Detective Is Already Dead — Season 2",
+          "url": "https://www.rareanimes.click/the-detective-is-already-dead-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/10/The-Detective-Is-Already-Dead-Season-2-Hindi-Subbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "ducktales",
       "title": "Ducktales",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/03/DuckTales-1987-Season-1-Hindi-Episodes-Download-HD.jpg",
@@ -38553,6 +39812,43 @@
       ]
     },
     {
+      "id": "eminence-shadow",
+      "title": "Eminence Shadow",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/The-Eminence-in-Shadow-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
+      "featured": false,
+      "count": 4,
+      "items": [
+        {
+          "title": "The Eminence in Shadow — Season 1",
+          "url": "https://www.rareanimes.foo/the-eminence-in-shadow-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/The-Eminence-in-Shadow-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Eminence in Shadow — Season 2",
+          "url": "https://www.rareanimes.foo/the-eminence-in-shadow-season-2-hindi-subbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/11/The-Eminence-in-Shadow-Season-2-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Sub / Multi"
+        },
+        {
+          "title": "The Eminence in Shadow — Season 2",
+          "url": "https://www.rareanimes.foo/the-eminence-in-shadow-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/11/The-Eminence-in-Shadow-Season-2-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Eminence in Shadow — Season 2",
+          "url": "https://www.rareanimes.click/the-eminence-in-shadow-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/11/The-Eminence-in-Shadow-Season-2-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "guardians-of-the-galaxy",
       "title": "Guardians of the Galaxy",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/12/Guardians-of-the-Galaxy-Season-1-Hindi-Episodes-Download-FHD.jpg",
@@ -38584,6 +39880,43 @@
           "title": "Guardians of the Galaxy All Season",
           "url": "https://www.rareanimes.foo/guardians-of-the-galaxy-all-season-hindi-tamil-telugu-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/07/Guardians-of-the-Galaxy-All-Season-Hindi-Tamil-Telugu-Episodes-Watch-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "iceblade-sorcerer-shall-rule-the-world",
+      "title": "Iceblade Sorcerer Shall Rule the World",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/The-Iceblade-Sorcerer-Shall-Rule-the-World-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1151.webp",
+      "featured": false,
+      "count": 4,
+      "items": [
+        {
+          "title": "The Iceblade Sorcerer Shall Rule: The World — Season 1",
+          "url": "https://www.rareanimes.foo/the-iceblade-sorcerer-shall-rule-the-world-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/The-Iceblade-Sorcerer-Shall-Rule-the-World-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1151.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Iceblade Sorcerer Shall Rule: The World — Season 2",
+          "url": "https://www.rareanimes.foo/the-iceblade-sorcerer-shall-rule-the-world-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Iceblade-Sorcerer-Shall-Rule-the-World-Season-2-Hindi-Subbed-Episodes-Download-HD-2048x1152.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Iceblade Sorcerer Shall Rule: The World — Season 2",
+          "url": "https://rareanimes.mov/the-iceblade-sorcerer-shall-rule-the-world-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/The-Iceblade-Sorcerer-Shall-Rule-the-World-Season-2-Hindi-Subbed-Episodes-Download-HD.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Iceblade Sorcerer Shall Rule: The World — Season 2",
+          "url": "https://www.rareanimes.click/the-iceblade-sorcerer-shall-rule-the-world-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/10/The-Iceblade-Sorcerer-Shall-Rule-the-World-Season-2-Hindi-Subbed-Episodes-Download-HD.webp",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -38775,6 +40108,43 @@
       ]
     },
     {
+      "id": "lupin-the-3rd",
+      "title": "Lupin the 3rd",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Lupin-the-3rd-Part-IV-The-Italian-Adventure-Hindi-Dubbed-Episodes-Download-HD.jpg",
+      "featured": false,
+      "count": 4,
+      "items": [
+        {
+          "title": "Lupin the 3rd Part IV: The Italian Adventure",
+          "url": "https://www.rareanimes.foo/lupin-the-3rd-part-iv-the-italian-adventure-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Lupin-the-3rd-Part-IV-The-Italian-Adventure-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Lupin the 3rd Part IV: The Italian Adventure",
+          "url": "https://rareanimes.mov/lupin-the-3rd-part-iv-the-italian-adventure-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/Lupin-the-3rd-Part-IV-The-Italian-Adventure-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Lupin the 3rd Part IV: The Italian Adventure",
+          "url": "https://www.rareanimes.click/lupin-the-3rd-part-iv-the-italian-adventure-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/12/Lupin-the-3rd-Part-IV-The-Italian-Adventure-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Lupin the 3rd vs Cats Eye (2023)",
+          "url": "https://www.rareanimes.foo/lupin-the-3rd-vs-cats-eye-movie-2023-hindi-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/01/Lupin-the-3rd-vs-Cats-Eye-Movie-2023-Hindi-Download-HD.jpg",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "my-gym-partners-a-monkey-samsher-sikander-chuddie-buddie",
       "title": "My Gym Partners a Monkey Samsher Sikander Chuddie Buddie",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/02/My-Gym-Partners-a-Monkey-Samsher-Sikander-Chuddie-Buddie-Season-1-Episodes-in-Hindi-Tam-Tel-Eng-Multi-Audio-Download-2048x1152.jpg",
@@ -38843,6 +40213,43 @@
           "title": "Overlord — Season 4",
           "url": "https://www.rareanimes.foo/overlord-season-4-hindi-dubbed-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/07/Overlord-Season-4-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "ramparts-of-ice",
+      "title": "Ramparts of Ice",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/04/The-Ramparts-of-Ice-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
+      "featured": false,
+      "count": 4,
+      "items": [
+        {
+          "title": "The Ramparts of Ice — Season 1",
+          "url": "https://www.rareanimes.foo/the-ramparts-of-ice-season-1-hindi-tamil-telugu-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/04/The-Ramparts-of-Ice-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Ramparts of Ice — Season 2",
+          "url": "https://www.rareanimes.foo/the-ramparts-of-ice-season-2-hindi-tamil-telugu-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Ramparts-of-Ice-Season-2-Hindi-Tamil-Telugu-Dubbed-Episodes-Download-HD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Ramparts of Ice — Season 2",
+          "url": "https://rareanimes.mov/the-ramparts-of-ice-season-2-hindi-tamil-telugu-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/The-Ramparts-of-Ice-Season-2-Hindi-Tamil-Telugu-Dubbed-Episodes-Download-HD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Ramparts of Ice — Season 2",
+          "url": "https://www.rareanimes.click/the-ramparts-of-ice-season-2-hindi-tamil-telugu-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/10/The-Ramparts-of-Ice-Season-2-Hindi-Tamil-Telugu-Dubbed-Episodes-Download-HD.png",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -39108,6 +40515,43 @@
       ]
     },
     {
+      "id": "wild-last-boss-appeared",
+      "title": "Wild Last Boss Appeared",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/10/A-Wild-Last-Boss-Appeared-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpg",
+      "featured": false,
+      "count": 4,
+      "items": [
+        {
+          "title": "A Wild Last Boss Appeared — Season 1",
+          "url": "https://www.rareanimes.foo/a-wild-last-boss-appeared-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/10/A-Wild-Last-Boss-Appeared-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "A Wild Last Boss Appeared — Season 2",
+          "url": "https://www.rareanimes.foo/a-wild-last-boss-appeared-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/A-Wild-Last-Boss-Appeared-Season-2-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "A Wild Last Boss Appeared — Season 2",
+          "url": "https://rareanimes.mov/a-wild-last-boss-appeared-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/A-Wild-Last-Boss-Appeared-Season-2-Hindi-Dubbed-Episodes-Download-HD.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "A Wild Last Boss Appeared — Season 2",
+          "url": "https://www.rareanimes.click/a-wild-last-boss-appeared-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/10/A-Wild-Last-Boss-Appeared-Season-2-Hindi-Dubbed-Episodes-Download-HD.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "winnie-the-pooh",
       "title": "Winnie the Pooh",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/07/Winnie-the-Pooh-All-Season-Episodes-Hindi-–-Tamil-–-Telugu-Download-HD.jpg",
@@ -39265,6 +40709,36 @@
       ]
     },
     {
+      "id": "arthur-christmas",
+      "title": "Arthur Christmas",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/Arthur-Christmas-2011-Movie-Hindi-Download-HD-2048x1152.jpg",
+      "featured": false,
+      "count": 3,
+      "items": [
+        {
+          "title": "Arthur Christmas (2011)",
+          "url": "https://www.rareanimes.foo/arthur-christmas-2011-movie-hindi-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/Arthur-Christmas-2011-Movie-Hindi-Download-HD-2048x1152.jpg",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Arthur Christmas (2011)",
+          "url": "https://rareanimes.mov/arthur-christmas-2011-movie-hindi-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2024/12/Arthur-Christmas-2011-Movie-Hindi-Download-HD.jpg",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Arthur Christmas (2011)",
+          "url": "https://www.rareanimes.click/arthur-christmas-2011-movie-hindi-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2024/12/Arthur-Christmas-2011-Movie-Hindi-Download-HD.jpg",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill",
       "title": "As a Reincarnated Aristocrat I'll Use My Appraisal Skill",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/03/As-a-Reincarnated-Aristocrat-Ill-Use-My-Appraisal-Skill-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
@@ -39350,6 +40824,36 @@
           "url": "https://www.rareanimes.foo/baki-hanma-vs-kengan-ashura-2024-movie-hindi-dubbed-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/06/Baki-Hanma-VS-Kengan-Ashura-2024-Movie-Hindi-Dubbed-Download-HD.jpg",
           "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "blue-box",
+      "title": "Blue Box",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Blue-Box-Season-1-Hindi-Episodes-Download-HD.webp",
+      "featured": false,
+      "count": 3,
+      "items": [
+        {
+          "title": "Blue Box — Season 1",
+          "url": "https://www.rareanimes.foo/blue-box-season-1-hindi-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Blue-Box-Season-1-Hindi-Episodes-Download-HD.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Blue Box — Season 2",
+          "url": "https://www.rareanimes.foo/blue-box-season-2-hindi-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Blue-Box-Season-2-Hindi-Episodes-Download-HD-1.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Blue Box — Season 2",
+          "url": "https://www.rareanimes.click/blue-box-season-2-hindi-episodes-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/10/Blue-Box-Season-2-Hindi-Episodes-Download-HD-1.png",
+          "type": "Series",
           "language": "Hindi Dub"
         }
       ]
@@ -39565,30 +41069,30 @@
       ]
     },
     {
-      "id": "detective-is-already-dead",
-      "title": "Detective Is Already Dead",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/11/The-Detective-Is-Already-Dead-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
+      "id": "devils-crest",
+      "title": "Devils Crest",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/11/Devils-Crest-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpeg",
       "featured": false,
       "count": 3,
       "items": [
         {
-          "title": "The Detective Is Already Dead — Season 1",
-          "url": "https://www.rareanimes.foo/the-detective-is-already-dead-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/11/The-Detective-Is-Already-Dead-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "title": "Devils Crest — Season 1",
+          "url": "https://www.rareanimes.foo/devils-crest-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/11/Devils-Crest-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpeg",
           "type": "Series",
           "language": "Hindi Dub"
         },
         {
-          "title": "The Detective Is Already Dead — Season 2",
-          "url": "https://www.rareanimes.foo/the-detective-is-already-dead-season-2-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Detective-Is-Already-Dead-Season-2-Hindi-Subbed-Episodes-Download-HD-2048x1152.jpg",
+          "title": "Devils Crest — Season 1",
+          "url": "https://rareanimes.mov/devils-crest-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/11/Devils-Crest-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpeg",
           "type": "Series",
           "language": "Hindi Dub"
         },
         {
-          "title": "The Detective Is Already Dead — Season 2",
-          "url": "https://rareanimes.mov/the-detective-is-already-dead-season-2-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/The-Detective-Is-Already-Dead-Season-2-Hindi-Subbed-Episodes-Download-HD.jpg",
+          "title": "Devils Crest — Season 1",
+          "url": "https://www.rareanimes.click/devils-crest-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/11/Devils-Crest-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpeg",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -39625,30 +41129,30 @@
       ]
     },
     {
-      "id": "eminence-shadow",
-      "title": "Eminence Shadow",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/The-Eminence-in-Shadow-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
+      "id": "exiled-heavy-knight-knows-how-to-game-the-system",
+      "title": "Exiled Heavy Knight Knows How to Game the System",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/08/The-Exiled-Heavy-Knight-Knows-How-to-Game-the-System-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
       "featured": false,
       "count": 3,
       "items": [
         {
-          "title": "The Eminence in Shadow — Season 1",
-          "url": "https://www.rareanimes.foo/the-eminence-in-shadow-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/The-Eminence-in-Shadow-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
+          "title": "The Exiled Heavy Knight Knows How to Game: The System — Season 1",
+          "url": "https://www.rareanimes.foo/the-exiled-heavy-knight-knows-how-to-game-the-system-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/08/The-Exiled-Heavy-Knight-Knows-How-to-Game-the-System-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
           "type": "Series",
           "language": "Hindi Dub"
         },
         {
-          "title": "The Eminence in Shadow — Season 2",
-          "url": "https://www.rareanimes.foo/the-eminence-in-shadow-season-2-hindi-subbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/11/The-Eminence-in-Shadow-Season-2-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "title": "The Exiled Heavy Knight Knows How to Game: The System — Season 1",
+          "url": "https://rareanimes.mov/the-exiled-heavy-knight-knows-how-to-game-the-system-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/08/The-Exiled-Heavy-Knight-Knows-How-to-Game-the-System-Season-1-Hindi-Dubbed-Episodes-Download-HD.webp",
           "type": "Series",
-          "language": "Sub / Multi"
+          "language": "Hindi Dub"
         },
         {
-          "title": "The Eminence in Shadow — Season 2",
-          "url": "https://www.rareanimes.foo/the-eminence-in-shadow-season-2-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/11/The-Eminence-in-Shadow-Season-2-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "title": "The Exiled Heavy Knight Knows How to Game: The System — Season 1",
+          "url": "https://www.rareanimes.click/the-exiled-heavy-knight-knows-how-to-game-the-system-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/08/The-Exiled-Heavy-Knight-Knows-How-to-Game-the-System-Season-1-Hindi-Dubbed-Episodes-Download-HD.webp",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -39685,6 +41189,66 @@
       ]
     },
     {
+      "id": "firefly-wedding",
+      "title": "Firefly Wedding",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Firefly-Wedding-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
+      "featured": false,
+      "count": 3,
+      "items": [
+        {
+          "title": "Firefly Wedding — Season 1",
+          "url": "https://www.rareanimes.foo/firefly-wedding-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Firefly-Wedding-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Firefly Wedding — Season 1",
+          "url": "https://rareanimes.mov/firefly-wedding-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/Firefly-Wedding-Season-1-Hindi-Dubbed-Episodes-Download-HD.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Firefly Wedding — Season 1",
+          "url": "https://www.rareanimes.click/firefly-wedding-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/10/Firefly-Wedding-Season-1-Hindi-Dubbed-Episodes-Download-HD.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "flintstone-christmas",
+      "title": "Flintstone Christmas",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/A-Flintstone-Christmas-1977-Movie-Hindi-Dubbed-Download-HD.webp",
+      "featured": false,
+      "count": 3,
+      "items": [
+        {
+          "title": "A Flintstone Christmas (1977)",
+          "url": "https://www.rareanimes.foo/a-flintstone-christmas-1977-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/A-Flintstone-Christmas-1977-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "A Flintstone Christmas (1977)",
+          "url": "https://rareanimes.mov/a-flintstone-christmas-1977-movie-hindi-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/A-Flintstone-Christmas-1977-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "A Flintstone Christmas (1977)",
+          "url": "https://www.rareanimes.click/a-flintstone-christmas-1977-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/12/A-Flintstone-Christmas-1977-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "grand-blue-dreaming",
       "title": "Grand Blue Dreaming",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/04/Grand-Blue-Dreaming-Season-1-Hindi-Dubbed-Episodes-Download-HD-1320x742.jpg",
@@ -39709,6 +41273,36 @@
           "title": "Grand Blue Dreaming — Season 3",
           "url": "https://www.rareanimes.foo/grand-blue-dreaming-season-3-hindi-dubbed-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/08/Grand-Blue-Dreaming-Season-3-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "grotesqqque",
+      "title": "Grotesqqque",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/GROTESQQQUE-2026-Hindi-Tamil-Telugu-Dubbed-Download-HD.webp",
+      "featured": false,
+      "count": 3,
+      "items": [
+        {
+          "title": "Grotesqqque (2026)",
+          "url": "https://www.rareanimes.foo/grotesqqque-2026-hindi-tamil-telugu-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/GROTESQQQUE-2026-Hindi-Tamil-Telugu-Dubbed-Download-HD.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Grotesqqque (2026)",
+          "url": "https://rareanimes.mov/grotesqqque-2026-hindi-tamil-telugu-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/GROTESQQQUE-2026-Hindi-Tamil-Telugu-Dubbed-Download-HD.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Grotesqqque (2026)",
+          "url": "https://www.rareanimes.click/grotesqqque-2026-hindi-tamil-telugu-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/12/GROTESQQQUE-2026-Hindi-Tamil-Telugu-Dubbed-Download-HD.webp",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -39800,36 +41394,6 @@
           "url": "https://www.rareanimes.foo/how-to-train-your-dragon-3-2019-movie-hindi-download-360p-480p-720p-hd-1080p-fhd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2019/03/How-to-Train-Your-Dragon-3-2019-Movie-Hindi-Download-360p-480p-720p-HD-1080p-FHD.jpg",
           "type": "Movie",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "iceblade-sorcerer-shall-rule-the-world",
-      "title": "Iceblade Sorcerer Shall Rule the World",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/The-Iceblade-Sorcerer-Shall-Rule-the-World-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1151.webp",
-      "featured": false,
-      "count": 3,
-      "items": [
-        {
-          "title": "The Iceblade Sorcerer Shall Rule: The World — Season 1",
-          "url": "https://www.rareanimes.foo/the-iceblade-sorcerer-shall-rule-the-world-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/04/The-Iceblade-Sorcerer-Shall-Rule-the-World-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1151.webp",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "The Iceblade Sorcerer Shall Rule: The World — Season 2",
-          "url": "https://www.rareanimes.foo/the-iceblade-sorcerer-shall-rule-the-world-season-2-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Iceblade-Sorcerer-Shall-Rule-the-World-Season-2-Hindi-Subbed-Episodes-Download-HD-2048x1152.webp",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "The Iceblade Sorcerer Shall Rule: The World — Season 2",
-          "url": "https://rareanimes.mov/the-iceblade-sorcerer-shall-rule-the-world-season-2-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/The-Iceblade-Sorcerer-Shall-Rule-the-World-Season-2-Hindi-Subbed-Episodes-Download-HD.webp",
-          "type": "Series",
           "language": "Hindi Dub"
         }
       ]
@@ -39955,6 +41519,36 @@
       ]
     },
     {
+      "id": "klaus",
+      "title": "Klaus",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/12/Klaus-2019-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
+      "featured": false,
+      "count": 3,
+      "items": [
+        {
+          "title": "Klaus (2019)",
+          "url": "https://www.rareanimes.foo/klaus-2019-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/12/Klaus-2019-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Klaus (2019)",
+          "url": "https://rareanimes.mov/klaus-2019-movie-hindi-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2025/12/Klaus-2019-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Klaus (2019)",
+          "url": "https://www.rareanimes.click/klaus-2019-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2025/12/Klaus-2019-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "last-kids-on-earth",
       "title": "Last Kids on Earth",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/04/The-Last-Kids-On-Earth-Season-2-Hindi-Episodes-Download-360p-480p-720p-HD-1080p-FHD.jpg",
@@ -40045,31 +41639,31 @@
       ]
     },
     {
-      "id": "lupin-the-3rd",
-      "title": "Lupin the 3rd",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Lupin-the-3rd-Part-IV-The-Italian-Adventure-Hindi-Dubbed-Episodes-Download-HD.jpg",
+      "id": "love-unseen-beneath-the-clear-night-sky",
+      "title": "Love Unseen Beneath the Clear Night Sky",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/11/Love-Unseen-Beneath-the-Clear-Night-Sky-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
       "featured": false,
       "count": 3,
       "items": [
         {
-          "title": "Lupin the 3rd Part IV: The Italian Adventure",
-          "url": "https://www.rareanimes.foo/lupin-the-3rd-part-iv-the-italian-adventure-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Lupin-the-3rd-Part-IV-The-Italian-Adventure-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "title": "Love Unseen Beneath: The Clear Night Sky — Season 1",
+          "url": "https://www.rareanimes.foo/love-unseen-beneath-the-clear-night-sky-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/11/Love-Unseen-Beneath-the-Clear-Night-Sky-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
           "type": "Series",
           "language": "Hindi Dub"
         },
         {
-          "title": "Lupin the 3rd Part IV: The Italian Adventure",
-          "url": "https://rareanimes.mov/lupin-the-3rd-part-iv-the-italian-adventure-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/Lupin-the-3rd-Part-IV-The-Italian-Adventure-Hindi-Dubbed-Episodes-Download-HD.jpg",
+          "title": "Love Unseen Beneath: The Clear Night Sky — Season 1",
+          "url": "https://rareanimes.mov/love-unseen-beneath-the-clear-night-sky-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/11/Love-Unseen-Beneath-the-Clear-Night-Sky-Season-1-Hindi-Dubbed-Episodes-Download-HD.webp",
           "type": "Series",
           "language": "Hindi Dub"
         },
         {
-          "title": "Lupin the 3rd vs Cats Eye (2023)",
-          "url": "https://www.rareanimes.foo/lupin-the-3rd-vs-cats-eye-movie-2023-hindi-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/01/Lupin-the-3rd-vs-Cats-Eye-Movie-2023-Hindi-Download-HD.jpg",
-          "type": "Movie",
+          "title": "Love Unseen Beneath: The Clear Night Sky — Season 1",
+          "url": "https://www.rareanimes.click/love-unseen-beneath-the-clear-night-sky-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/11/Love-Unseen-Beneath-the-Clear-Night-Sky-Season-1-Hindi-Dubbed-Episodes-Download-HD.webp",
+          "type": "Series",
           "language": "Hindi Dub"
         }
       ]
@@ -40100,6 +41694,36 @@
           "url": "https://www.rareanimes.foo/mechamato-season-3-hindi-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/06/Mechamato-Season-3-Hindi-Episodes-Download-HD.png",
           "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "mickey-saves-christmas",
+      "title": "Mickey Saves Christmas",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Mickey-Saves-Christmas-2022-Movie-Hindi-Dubbed-Download-HD.webp",
+      "featured": false,
+      "count": 3,
+      "items": [
+        {
+          "title": "Mickey Saves Christmas (2022)",
+          "url": "https://www.rareanimes.foo/mickey-saves-christmas-2022-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Mickey-Saves-Christmas-2022-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Mickey Saves Christmas (2022)",
+          "url": "https://rareanimes.mov/mickey-saves-christmas-2022-movie-hindi-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/Mickey-Saves-Christmas-2022-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Mickey Saves Christmas (2022)",
+          "url": "https://www.rareanimes.click/mickey-saves-christmas-2022-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/12/Mickey-Saves-Christmas-2022-Movie-Hindi-Dubbed-Download-HD.webp",
+          "type": "Movie",
           "language": "Hindi Dub"
         }
       ]
@@ -40375,36 +41999,6 @@
       ]
     },
     {
-      "id": "ramparts-of-ice",
-      "title": "Ramparts of Ice",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/04/The-Ramparts-of-Ice-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
-      "featured": false,
-      "count": 3,
-      "items": [
-        {
-          "title": "The Ramparts of Ice — Season 1",
-          "url": "https://www.rareanimes.foo/the-ramparts-of-ice-season-1-hindi-tamil-telugu-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/04/The-Ramparts-of-Ice-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "The Ramparts of Ice — Season 2",
-          "url": "https://www.rareanimes.foo/the-ramparts-of-ice-season-2-hindi-tamil-telugu-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Ramparts-of-Ice-Season-2-Hindi-Tamil-Telugu-Dubbed-Episodes-Download-HD.png",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "The Ramparts of Ice — Season 2",
-          "url": "https://rareanimes.mov/the-ramparts-of-ice-season-2-hindi-tamil-telugu-dubbed-episodes-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/The-Ramparts-of-Ice-Season-2-Hindi-Tamil-Telugu-Dubbed-Episodes-Download-HD.png",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "ranma1",
       "title": "Ranma1",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/10/Ranma-1-2-Season-1-Hindi-Dubbed-Episodes-Download-HD.png",
@@ -40550,6 +42144,66 @@
           "url": "https://www.rareanimes.foo/sausage-party-2016-movie-hindi-dubbed-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/07/Sausage-Party-2016-Movie-Hindi-Dubbed-Download-HD.webp",
           "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "scrooge-a-christmas-carol",
+      "title": "Scrooge a Christmas Carol",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/12/Scrooge-A-Christmas-Carol-2022-Hindi-Dubbed-Download-HD.jpeg",
+      "featured": false,
+      "count": 3,
+      "items": [
+        {
+          "title": "Scrooge a Christmas Carol (2022)",
+          "url": "https://www.rareanimes.foo/scrooge-a-christmas-carol-2022-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/12/Scrooge-A-Christmas-Carol-2022-Hindi-Dubbed-Download-HD.jpeg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Scrooge a Christmas Carol (2022)",
+          "url": "https://rareanimes.mov/scrooge-a-christmas-carol-2022-hindi-dubbed-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2022/12/Scrooge-A-Christmas-Carol-2022-Hindi-Dubbed-Download-HD.jpeg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Scrooge a Christmas Carol (2022)",
+          "url": "https://www.rareanimes.click/scrooge-a-christmas-carol-2022-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2022/12/Scrooge-A-Christmas-Carol-2022-Hindi-Dubbed-Download-HD.jpeg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "seven-knights-of-the-marronnier-kingdom",
+      "title": "Seven Knights of the Marronnier Kingdom",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Seven-Knights-of-the-Marronnier-Kingdom-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.png",
+      "featured": false,
+      "count": 3,
+      "items": [
+        {
+          "title": "The Seven Knights of the Marronnier Kingdom — Season 1",
+          "url": "https://www.rareanimes.foo/the-seven-knights-of-the-marronnier-kingdom-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Seven-Knights-of-the-Marronnier-Kingdom-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Seven Knights of the Marronnier Kingdom — Season 1",
+          "url": "https://rareanimes.mov/the-seven-knights-of-the-marronnier-kingdom-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/The-Seven-Knights-of-the-Marronnier-Kingdom-Season-1-Hindi-Dubbed-Episodes-Download-HD.png",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The Seven Knights of the Marronnier Kingdom — Season 1",
+          "url": "https://www.rareanimes.click/the-seven-knights-of-the-marronnier-kingdom-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/10/The-Seven-Knights-of-the-Marronnier-Kingdom-Season-1-Hindi-Dubbed-Episodes-Download-HD.png",
+          "type": "Series",
           "language": "Hindi Dub"
         }
       ]
@@ -40795,6 +42449,36 @@
       ]
     },
     {
+      "id": "that-christmas",
+      "title": "That Christmas",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/That-Christmas-2024-Movie-Hindi-Download-HD-2048x1152.jpg",
+      "featured": false,
+      "count": 3,
+      "items": [
+        {
+          "title": "That Christmas (2024)",
+          "url": "https://www.rareanimes.foo/that-christmas-2024-movie-hindi-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/That-Christmas-2024-Movie-Hindi-Download-HD-2048x1152.jpg",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "That Christmas (2024)",
+          "url": "https://rareanimes.mov/that-christmas-2024-movie-hindi-download-hd/",
+          "poster": "https://rareanimes.mov/wp-content/uploads/2024/12/That-Christmas-2024-Movie-Hindi-Download-HD.jpg",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "That Christmas (2024)",
+          "url": "https://www.rareanimes.click/that-christmas-2024-movie-hindi-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2024/12/That-Christmas-2024-Movie-Hindi-Download-HD.jpg",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "timon-and-pumbaa",
       "title": "Timon and Pumbaa",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/04/Timon-Pumbaa-Season-1-Hindi-Episodes-Download-360p-480p.jpg",
@@ -40915,36 +42599,6 @@
       ]
     },
     {
-      "id": "wild-last-boss-appeared",
-      "title": "Wild Last Boss Appeared",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/10/A-Wild-Last-Boss-Appeared-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpg",
-      "featured": false,
-      "count": 3,
-      "items": [
-        {
-          "title": "A Wild Last Boss Appeared — Season 1",
-          "url": "https://www.rareanimes.foo/a-wild-last-boss-appeared-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/10/A-Wild-Last-Boss-Appeared-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "A Wild Last Boss Appeared — Season 2",
-          "url": "https://www.rareanimes.foo/a-wild-last-boss-appeared-season-2-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/A-Wild-Last-Boss-Appeared-Season-2-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "A Wild Last Boss Appeared — Season 2",
-          "url": "https://rareanimes.mov/a-wild-last-boss-appeared-season-2-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/A-Wild-Last-Boss-Appeared-Season-2-Hindi-Dubbed-Episodes-Download-HD.webp",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "young-justice",
       "title": "Young Justice",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2021/03/Young-Justice-Season-1-Hindi-Episodes-Download-FHD.jpg",
@@ -41046,29 +42700,6 @@
           "url": "https://www.rareanimes.foo/the-angel-next-door-spoils-me-rotten-season-2-hindi-dubbed-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/04/The-Angel-Next-Door-Spoils-Me-Rotten-Season-2-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "arthur-christmas",
-      "title": "Arthur Christmas",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/Arthur-Christmas-2011-Movie-Hindi-Download-HD-2048x1152.jpg",
-      "featured": false,
-      "count": 2,
-      "items": [
-        {
-          "title": "Arthur Christmas (2011)",
-          "url": "https://www.rareanimes.foo/arthur-christmas-2011-movie-hindi-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/Arthur-Christmas-2011-Movie-Hindi-Download-HD-2048x1152.jpg",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Arthur Christmas (2011)",
-          "url": "https://rareanimes.mov/arthur-christmas-2011-movie-hindi-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2024/12/Arthur-Christmas-2011-Movie-Hindi-Download-HD.jpg",
-          "type": "Movie",
           "language": "Hindi Dub"
         }
       ]
@@ -41321,29 +42952,6 @@
           "title": "Blazing Team Masters of Yo Kwon Do — Season 2",
           "url": "https://www.rareanimes.foo/blazing-team-masters-of-yo-kwon-do-season-2-hindi-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/01/Blazing-Team-Masters-of-Yo-Kwon-Do-Season-2-Hindi-Episodes-Download-HD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "blue-box",
-      "title": "Blue Box",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Blue-Box-Season-1-Hindi-Episodes-Download-HD.webp",
-      "featured": false,
-      "count": 2,
-      "items": [
-        {
-          "title": "Blue Box — Season 1",
-          "url": "https://www.rareanimes.foo/blue-box-season-1-hindi-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Blue-Box-Season-1-Hindi-Episodes-Download-HD.webp",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Blue Box — Season 2",
-          "url": "https://www.rareanimes.foo/blue-box-season-2-hindi-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Blue-Box-Season-2-Hindi-Episodes-Download-HD-1.png",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -41718,29 +43326,6 @@
       ]
     },
     {
-      "id": "devils-crest",
-      "title": "Devils Crest",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/11/Devils-Crest-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpeg",
-      "featured": false,
-      "count": 2,
-      "items": [
-        {
-          "title": "Devils Crest — Season 1",
-          "url": "https://www.rareanimes.foo/devils-crest-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/11/Devils-Crest-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.jpeg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Devils Crest — Season 1",
-          "url": "https://rareanimes.mov/devils-crest-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2026/11/Devils-Crest-Season-1-Hindi-Dubbed-Episodes-Download-HD.jpeg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "digimon-xros-wars",
       "title": "Digimon Xros Wars",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/03/Digimon-Xros-Wars-Season-1-Hindi-Episodes-Download-e1583404651388-1317x742.jpg",
@@ -41856,23 +43441,23 @@
       ]
     },
     {
-      "id": "exiled-heavy-knight-knows-how-to-game-the-system",
-      "title": "Exiled Heavy Knight Knows How to Game the System",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/08/The-Exiled-Heavy-Knight-Knows-How-to-Game-the-System-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
+      "id": "even-though-i-m-a-super-timid-noble-girl-accepted-the-bet-from-my-cunning-fiance",
+      "title": "Even Though I'm a Super Timid Noble Girl Accepted the Bet from My Cunning Fiance",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Even-Though-Im-a-Super-Timid-Noble-Girl-I-Accepted-the-Bet-from-My-Cunning-Fiance-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
       "featured": false,
       "count": 2,
       "items": [
         {
-          "title": "The Exiled Heavy Knight Knows How to Game: The System — Season 1",
-          "url": "https://www.rareanimes.foo/the-exiled-heavy-knight-knows-how-to-game-the-system-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/08/The-Exiled-Heavy-Knight-Knows-How-to-Game-the-System-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
+          "title": "Even Though I'm a Super Timid Noble Girl I Accepted: The Bet from My Cunning Fiance — Season 1",
+          "url": "https://www.rareanimes.foo/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Even-Though-Im-a-Super-Timid-Noble-Girl-I-Accepted-the-Bet-from-My-Cunning-Fiance-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
           "type": "Series",
           "language": "Hindi Dub"
         },
         {
-          "title": "The Exiled Heavy Knight Knows How to Game: The System — Season 1",
-          "url": "https://rareanimes.mov/the-exiled-heavy-knight-knows-how-to-game-the-system-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2026/08/The-Exiled-Heavy-Knight-Knows-How-to-Game-the-System-Season-1-Hindi-Dubbed-Episodes-Download-HD.webp",
+          "title": "Even Though I'm a Super Timid Noble Girl I Accepted: The Bet from My Cunning Fiance — Season 1",
+          "url": "https://www.rareanimes.click/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/10/Even-Though-Im-a-Super-Timid-Noble-Girl-I-Accepted-the-Bet-from-My-Cunning-Fiance-Season-1-Hindi-Dubbed-Episodes-Download-HD.webp",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -41897,52 +43482,6 @@
           "url": "https://www.rareanimes.foo/farming-life-in-another-world-season-2-hindi-dubbed-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/06/Farming-Life-in-Another-World-Season-2-Hindi-Dubbed-Episodes-Download-HD.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "firefly-wedding",
-      "title": "Firefly Wedding",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Firefly-Wedding-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
-      "featured": false,
-      "count": 2,
-      "items": [
-        {
-          "title": "Firefly Wedding — Season 1",
-          "url": "https://www.rareanimes.foo/firefly-wedding-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Firefly-Wedding-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Firefly Wedding — Season 1",
-          "url": "https://rareanimes.mov/firefly-wedding-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/Firefly-Wedding-Season-1-Hindi-Dubbed-Episodes-Download-HD.webp",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "flintstone-christmas",
-      "title": "Flintstone Christmas",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/A-Flintstone-Christmas-1977-Movie-Hindi-Dubbed-Download-HD.webp",
-      "featured": false,
-      "count": 2,
-      "items": [
-        {
-          "title": "A Flintstone Christmas (1977)",
-          "url": "https://www.rareanimes.foo/a-flintstone-christmas-1977-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/A-Flintstone-Christmas-1977-Movie-Hindi-Dubbed-Download-HD.webp",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "A Flintstone Christmas (1977)",
-          "url": "https://rareanimes.mov/a-flintstone-christmas-1977-movie-hindi-dubbed-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/A-Flintstone-Christmas-1977-Movie-Hindi-Dubbed-Download-HD.webp",
-          "type": "Movie",
           "language": "Hindi Dub"
         }
       ]
@@ -42103,29 +43642,6 @@
           "title": "Goldie Bear — Season 2",
           "url": "https://www.rareanimes.foo/goldie-bear-season-2-hindi-episodes-download-fhd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/12/Goldie-Bear-Season-2-Multi-Audio-Episodes-Download-FHD.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "grotesqqque",
-      "title": "Grotesqqque",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/GROTESQQQUE-2026-Hindi-Tamil-Telugu-Dubbed-Download-HD.webp",
-      "featured": false,
-      "count": 2,
-      "items": [
-        {
-          "title": "Grotesqqque (2026)",
-          "url": "https://www.rareanimes.foo/grotesqqque-2026-hindi-tamil-telugu-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/GROTESQQQUE-2026-Hindi-Tamil-Telugu-Dubbed-Download-HD.webp",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Grotesqqque (2026)",
-          "url": "https://rareanimes.mov/grotesqqque-2026-hindi-tamil-telugu-dubbed-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/GROTESQQQUE-2026-Hindi-Tamil-Telugu-Dubbed-Download-HD.webp",
           "type": "Series",
           "language": "Hindi Dub"
         }
@@ -42362,29 +43878,6 @@
       ]
     },
     {
-      "id": "klaus",
-      "title": "Klaus",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/12/Klaus-2019-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
-      "featured": false,
-      "count": 2,
-      "items": [
-        {
-          "title": "Klaus (2019)",
-          "url": "https://www.rareanimes.foo/klaus-2019-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/12/Klaus-2019-Movie-Hindi-Dubbed-Download-HD-2048x1152.webp",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Klaus (2019)",
-          "url": "https://rareanimes.mov/klaus-2019-movie-hindi-dubbed-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2025/12/Klaus-2019-Movie-Hindi-Dubbed-Download-HD.webp",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "kpop-demon-hunters",
       "title": "Kpop Demon Hunters",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/06/KPop-Demon-Hunters-2025-Movie-Hindi-Dubbed-Download-HD.jpg",
@@ -42523,29 +44016,6 @@
       ]
     },
     {
-      "id": "love-unseen-beneath-the-clear-night-sky",
-      "title": "Love Unseen Beneath the Clear Night Sky",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/11/Love-Unseen-Beneath-the-Clear-Night-Sky-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
-      "featured": false,
-      "count": 2,
-      "items": [
-        {
-          "title": "Love Unseen Beneath: The Clear Night Sky — Season 1",
-          "url": "https://www.rareanimes.foo/love-unseen-beneath-the-clear-night-sky-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/11/Love-Unseen-Beneath-the-Clear-Night-Sky-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Love Unseen Beneath: The Clear Night Sky — Season 1",
-          "url": "https://rareanimes.mov/love-unseen-beneath-the-clear-night-sky-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2026/11/Love-Unseen-Beneath-the-Clear-Night-Sky-Season-1-Hindi-Dubbed-Episodes-Download-HD.webp",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "marvels-spider-man",
       "title": "Marvels Spider-Man",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/12/Marvels-Spider-Man-2017-Season-1-Hindi-Episodes-Download-HD.jpg",
@@ -42610,29 +44080,6 @@
           "url": "https://www.rareanimes.foo/mashle-magic-and-muscles-season-2-hindi-dubbed-episodes-download-hd-2/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/01/7ce6bedc77c1c73383d404e7c1de2e4e.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "mickey-saves-christmas",
-      "title": "Mickey Saves Christmas",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Mickey-Saves-Christmas-2022-Movie-Hindi-Dubbed-Download-HD.webp",
-      "featured": false,
-      "count": 2,
-      "items": [
-        {
-          "title": "Mickey Saves Christmas (2022)",
-          "url": "https://www.rareanimes.foo/mickey-saves-christmas-2022-movie-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/Mickey-Saves-Christmas-2022-Movie-Hindi-Dubbed-Download-HD.webp",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Mickey Saves Christmas (2022)",
-          "url": "https://rareanimes.mov/mickey-saves-christmas-2022-movie-hindi-dubbed-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2026/12/Mickey-Saves-Christmas-2022-Movie-Hindi-Dubbed-Download-HD.webp",
-          "type": "Movie",
           "language": "Hindi Dub"
         }
       ]
@@ -43144,29 +44591,6 @@
       ]
     },
     {
-      "id": "scrooge-a-christmas-carol",
-      "title": "Scrooge a Christmas Carol",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/12/Scrooge-A-Christmas-Carol-2022-Hindi-Dubbed-Download-HD.jpeg",
-      "featured": false,
-      "count": 2,
-      "items": [
-        {
-          "title": "Scrooge a Christmas Carol (2022)",
-          "url": "https://www.rareanimes.foo/scrooge-a-christmas-carol-2022-hindi-dubbed-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/12/Scrooge-A-Christmas-Carol-2022-Hindi-Dubbed-Download-HD.jpeg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "Scrooge a Christmas Carol (2022)",
-          "url": "https://rareanimes.mov/scrooge-a-christmas-carol-2022-hindi-dubbed-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2022/12/Scrooge-A-Christmas-Carol-2022-Hindi-Dubbed-Download-HD.jpeg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "secret-life-of-pets",
       "title": "Secret Life of Pets",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/03/The-Secret-Life-of-Pets-2016-Movie-Hindi-Dubbed-Download-HD.webp",
@@ -43185,29 +44609,6 @@
           "url": "https://www.rareanimes.foo/the-secret-life-of-pets-2-2019-movie-hindi-dubbed-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/03/The-Secret-Life-of-Pets-2-2019-Movie-Hindi-Dubbed-Download-HD.webp",
           "type": "Movie",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "seven-knights-of-the-marronnier-kingdom",
-      "title": "Seven Knights of the Marronnier Kingdom",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Seven-Knights-of-the-Marronnier-Kingdom-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.png",
-      "featured": false,
-      "count": 2,
-      "items": [
-        {
-          "title": "The Seven Knights of the Marronnier Kingdom — Season 1",
-          "url": "https://www.rareanimes.foo/the-seven-knights-of-the-marronnier-kingdom-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/The-Seven-Knights-of-the-Marronnier-Kingdom-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.png",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "The Seven Knights of the Marronnier Kingdom — Season 1",
-          "url": "https://rareanimes.mov/the-seven-knights-of-the-marronnier-kingdom-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2026/10/The-Seven-Knights-of-the-Marronnier-Kingdom-Season-1-Hindi-Dubbed-Episodes-Download-HD.png",
-          "type": "Series",
           "language": "Hindi Dub"
         }
       ]
@@ -43391,29 +44792,6 @@
           "title": "Tarzan II (2005)",
           "url": "https://www.rareanimes.foo/tarzan-ii-2005-movie-hindi-dubbed-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2023/06/Tarzan-II-2005-Movie-Hindi-Dubbed-Download-HD.jpg",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "that-christmas",
-      "title": "That Christmas",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/That-Christmas-2024-Movie-Hindi-Download-HD-2048x1152.jpg",
-      "featured": false,
-      "count": 2,
-      "items": [
-        {
-          "title": "That Christmas (2024)",
-          "url": "https://www.rareanimes.foo/that-christmas-2024-movie-hindi-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/12/That-Christmas-2024-Movie-Hindi-Download-HD-2048x1152.jpg",
-          "type": "Movie",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "That Christmas (2024)",
-          "url": "https://rareanimes.mov/that-christmas-2024-movie-hindi-download-hd/",
-          "poster": "https://rareanimes.mov/wp-content/uploads/2024/12/That-Christmas-2024-Movie-Hindi-Download-HD.jpg",
           "type": "Movie",
           "language": "Hindi Dub"
         }
@@ -46040,22 +47418,6 @@
           "title": "Even Given: The Worthless Appraiser Class I'm Actually the Strongest — Season 1",
           "url": "https://www.rareanimes.foo/even-given-the-worthless-appraiser-class-im-actually-the-strongest-season-1-hindi-dubbed-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/06/Even-Given-the-Worthless-Appraiser-Class-Im-Actually-the-Strongest-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "even-though-i-m-a-super-timid-noble-girl-accepted-the-bet-from-my-cunning-fiance",
-      "title": "Even Though I'm a Super Timid Noble Girl Accepted the Bet from My Cunning Fiance",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Even-Though-Im-a-Super-Timid-Noble-Girl-I-Accepted-the-Bet-from-My-Cunning-Fiance-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
-      "featured": false,
-      "count": 1,
-      "items": [
-        {
-          "title": "Even Though I'm a Super Timid Noble Girl I Accepted: The Bet from My Cunning Fiance — Season 1",
-          "url": "https://www.rareanimes.foo/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/Even-Though-Im-a-Super-Timid-Noble-Girl-I-Accepted-the-Bet-from-My-Cunning-Fiance-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
           "type": "Series",
           "language": "Hindi Dub"
         }
