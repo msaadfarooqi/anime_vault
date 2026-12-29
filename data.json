@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-28T05:18:44Z",
-  "items": 2037,
+  "updated": "2026-12-29T06:23:15Z",
+  "items": 2041,
   "franchises": [
     {
       "id": "naruto-and-shippuden",
       "title": "Naruto & Shippuden",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2022/08/Naruto-Season-1.jpg",
       "featured": true,
-      "count": 36,
+      "count": 37,
       "items": [
         {
           "title": "Naruto — Season 1",
@@ -3068,6 +3068,13 @@
           "title": "Naruto Ninja Clash in the Land of Snow (2004)",
           "url": "https://www.rareanimes.foo/naruto-the-movie-ninja-clash-in-the-land-of-snow-2004-movie-hindi-dubbed-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2025/06/Naruto-the-Movie-Ninja-Clash-in-the-Land-of-Snow-2004-Movie-Hindi-Dubbed-Download-HD-2048x1152.jpg",
+          "type": "Movie",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Naruto Ninja Clash in the Land of Snow (2004)",
+          "url": "https://www.rareanimes.click/naruto-the-movie-ninja-clash-in-the-land-of-snow-2004-movie-hindi-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2025/06/Naruto-the-Movie-Ninja-Clash-in-the-Land-of-Snow-2004-Movie-Hindi-Dubbed-Download-HD.jpg",
           "type": "Movie",
           "language": "Hindi Dub"
         }
@@ -23000,7 +23007,7 @@
       "title": "Demon Slayer",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2024/07/demon-slayer-season-1-in-hindi-1320x742.jpg",
       "featured": true,
-      "count": 6,
+      "count": 7,
       "items": [
         {
           "title": "Demon Slayer — Season 1",
@@ -23293,6 +23300,13 @@
               "url": "https://animetoonhindi.com/zipper/?url=cW3tBz1SjYhEQK2LLFGF95LaoLPDlx8SAFIT87N40Zw75g28yJyFdFCpXUXsq3tUZ9A%2BrQ1timEhO7SJTZ2zt4Wgpk1FOCuD8KAVVgENV1nnxw%3D%3D"
             }
           ]
+        },
+        {
+          "title": "Demon Slayer Infinity Castle Sunrise Countdown Arc",
+          "url": "https://www.rareanimes.click/demon-slayer-infinity-castle-sunrise-countdown-arc-movie-japanese-dubbed-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/12/Demon-Slayer-Infinity-Castle-Sunrise-CountDown-Arc-Movie-Japanese-Dubbed-Download-HD.jpg",
+          "type": "Movie",
+          "language": "Sub / Multi"
         },
         {
           "title": "Demon Slayer Kimetsu No Yaiba Infinity Castle (2025)",
@@ -34856,6 +34870,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/09/The-Tom-and-Jerry-Show-Season-1-Hindi-Episodes-Download-HD-2048x1152.jpg",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://animetoonhindi.com/archives/16918",
           "episodes": [
             {
               "name": "The Tom and Jerry Show Season 1 Episode 01",
@@ -35065,8 +35080,7 @@
               "name": "The Tom and Jerry Show Season 1 Episode 52",
               "url": "https://animetoonhindi.com/zipper/?url=kDbUkzFpfWzHhEtJq7W8cSA6X0YmQTYr%2Fzbi9n62TxP6kPaEFWZMdvatbW8FpTruWgdFnwPU0hgxoJcukkemcnLkI6couo%2BC621c8%2F5a448%3D"
             }
-          ],
-          "archive_url": "https://animetoonhindi.com/archives/16918"
+          ]
         },
         {
           "title": "The Tom & Jerry Show — Season 2",
@@ -35074,6 +35088,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/09/The-Tom-and-Jerry-Show-Season-2-Hindi-Episodes-Download-HD.jpg",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://animetoonhindi.com/archives/16919",
           "episodes": [
             {
               "name": "The Tom and Jerry Show Season 2 Episode 01",
@@ -35387,8 +35402,7 @@
               "name": "The Tom and Jerry Show Season 2 Episode 78",
               "url": "https://animetoonhindi.com/zipper/?url=AOvZ6mDtrqPxdGbeWZthgsKSuBGrutlop8e%2FM3NyGRSo98t9pSZhZfzdcmX0xTFOyTIaFbGX3WS%2FM7SUBLNP3ZcMkFjRUFnnVdnY93%2FCY1M%3D"
             }
-          ],
-          "archive_url": "https://animetoonhindi.com/archives/16919"
+          ]
         },
         {
           "title": "The Tom & Jerry Show — Season 3",
@@ -35396,6 +35410,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/09/The-Tom-and-Jerry-Show-Season-3-Hindi-Episodes-Download-HD.jpg",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://animetoonhindi.com/archives/16920",
           "episodes": [
             {
               "name": "The Tom and Jerry Show Season 3 Episode 01",
@@ -35705,8 +35720,7 @@
               "name": "The Tom and Jerry Show Season 3 Episode 77",
               "url": "https://animetoonhindi.com/zipper/?url=CA3pVPsng7Pu1LDJUnn6l%2B5aON4ALfSIRwT8dbl1uexxEDJIIgUCST52MXRU4e%2FpCVxpDtkuBcxzEeKM%2FeAXKip5EOTpJKMDTmait%2BJUZoQ%3D"
             }
-          ],
-          "archive_url": "https://animetoonhindi.com/archives/16920"
+          ]
         },
         {
           "title": "The Tom & Jerry Show — Season 4",
@@ -35714,6 +35728,7 @@
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/09/Justice-League-Season-4-Hindi-Episodes-Download-HD.jpg",
           "type": "Series",
           "language": "Hindi Dub",
+          "archive_url": "https://animetoonhindi.com/archives/16921",
           "episodes": [
             {
               "name": "The Tom and Jerry Show Season 4 Episode 01",
@@ -36027,22 +36042,339 @@
               "name": "The Tom and Jerry Show Season 4 Episode 78",
               "url": "https://animetoonhindi.com/zipper/?url=LBglzswKQyJ2abmwlTBSanckNzAkfoZrCDWMCkkIbTS7E3ACKoS6aViFpseedgDwRHQSHUUII9k3n00xJX3Lr1%2FWzSb4QIQa04x%2BdW3xRRM%3D"
             }
-          ],
-          "archive_url": "https://animetoonhindi.com/archives/16921"
+          ]
         },
         {
           "title": "Tom & Jerry Tales — Season 1",
           "url": "https://www.rareanimes.foo/tom-and-jerry-tales-season-1-hindi-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/09/Tom-and-Jerry-Tales-Season-1-Hindi-Episodes-Download-HD.webp",
           "type": "Series",
-          "language": "Hindi Dub"
+          "language": "Hindi Dub",
+          "episodes": [
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 01",
+              "url": "https://animetoonhindi.com/zipper/?url=ZRy6pfFEUK6yEFeGkj4acG8ZhmRmZaEJpfGqypvah4Pd4dXbYcVcIQFRdwf4ejz8ZNdN2s6%2BRE4Qa45DPLRUqnsk5BASPRmo22gyIAB6L0Q%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 02",
+              "url": "https://animetoonhindi.com/zipper/?url=QtN0VPvEw1iz0Ji%2BcOgLHHfu7CwVjcMUyr5IeCnSDUXUvJvulL6ytAoo6tVxRj0f8oJ9y%2FA55GqwLUpIzVsCgG3el9FlZaTGVZ%2BcfBVWITo%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 03",
+              "url": "https://animetoonhindi.com/zipper/?url=M41lrkTH6myoB08FvjSIQIBXSzma6Rq82Pbyz0U3E9iftJAcTZYkOavY9aTFWXKOlDbZmVqmDARgRmLqJVXMd4JRFlv7TdIn%2Fn3%2B6cwcFQY%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 04",
+              "url": "https://animetoonhindi.com/zipper/?url=loqSuvDkSvcySQ6NphNfBfZXHNeUI2PnRckCk6VF5lVs40%2Fef45NOKyq0PaomNh4fXzj6mP1Iu%2BdArUipyjJSCyZExNfMWcjN72ieOinCAc%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 05",
+              "url": "https://animetoonhindi.com/zipper/?url=p6%2FjQVjYXfV9xApDaoL3wFVRYA%2BUvwsWJMuflR2AzTfDP9a05D0GOKwmlq8oOpHYmdnm1vChmW6bMnLOqr4REMJZDHjGVrKz%2BjtaFJTqQi4%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 06",
+              "url": "https://animetoonhindi.com/zipper/?url=FLwRsvG9DvGb5mNEObBHkMaSAnpz5ntnLezPdBP%2B1GCBjzC8sYiK7BnOSnEPQAzrLHf6bBJBR%2BRVN6O2CLrP4iE2FWn4kf9QuNz9hV8U4Ss%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 07",
+              "url": "https://animetoonhindi.com/zipper/?url=9PC8Ci%2BYLnOpqhRK0g0JqoV0iCbxEvlSuKaKln%2Boz%2BoiUqLPKpgDkUPiSZCjl6lfZWLDZmmj4%2FhE1nfCUtvsH2lE%2BFZZBI%2FuJfAL97bSygU%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 08",
+              "url": "https://animetoonhindi.com/zipper/?url=qNBrRqvoE7IHylcp69FmsVGNYdd4AJZaCntK3pLUoDLI2q%2FtdnwUC%2FkB1CTZ0mzo3YIcMazFknsfS6p%2FOoPPc0zsZ4d9qDfqsTp3%2F4LKpgs%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 09",
+              "url": "https://animetoonhindi.com/zipper/?url=x7TZguaVIqdyFlPru%2FyvpAfqNjcWC75T5gCBO7eWp79FbIGDKoFORcCX1YqiuEhDJDXPRMJ4d9%2B6saaO%2BVTonk9GY3UrOEd3VzSChUEUF9M%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 10",
+              "url": "https://animetoonhindi.com/zipper/?url=c6G%2BLrgBbMKgTd5Mhqyi1Nn8udl71UIrImyQogps0W8Ate%2FD7SOCagrvyddNOiKLQdJbUrnYtVNijBazLQLA8mU4Au6Kqqnt2KkizNRBgzQ%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 11",
+              "url": "https://animetoonhindi.com/zipper/?url=zVIK81rvocdbL5y1ZX4CeEtTCuUa15LDu0%2F%2BCdJwvrcbBr9MruTw6ro9rYJLmygT8iULubofT9nfW1QQh8oKZjfyvLMVnBg8mTLxhGa9MtM%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 12",
+              "url": "https://animetoonhindi.com/zipper/?url=8oWrNLjZRgUbAvOSkZ8Hjs%2BWBqCGuE%2FZ2CiPR%2Fo95A0wqGwlkNeTzYRvyPUzbR2a52HEF4XhlP%2FOhAU1DgxD2OTCCEs3zALMs2mjD0rgR4c%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 13",
+              "url": "https://animetoonhindi.com/zipper/?url=3%2FPFCjdQMk%2FGFSl2S81jU5XIf2%2BN0vVPVi7D9jQNCLq28lCYnMecZX495IjWTYxSGc5IMLrWX%2FiaDxaMdSuAkpM8E5OQT%2B43soWa2qyX3Jk%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 14",
+              "url": "https://animetoonhindi.com/zipper/?url=UatFaS31y1ISsdEu01QYAacYgfncAKRcwQg6VwmYCk1wgF1Er%2FonizN0avWyrxF%2F5OtICMk31ZvHU98ggxjZpiyM9if8okOxVBmAZVwdvHA%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 15",
+              "url": "https://animetoonhindi.com/zipper/?url=LOUUE%2B4OEsS3ZGYtVKydfSHKyLuymAa18zObClhfAlebpjVnjdzZePgcgXtr13GCJoAOWMt%2BdvYVKYvav0zH1tlaCEFo7gv6rWlQBFsSq48%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 16",
+              "url": "https://animetoonhindi.com/zipper/?url=IxXm8%2BnBVS0slM7PTqg7s0VxNYmUrTO94dN5V0lXyWrtE40ND7zlNRpMCvWtT790XLJL9dpq5%2FoaLv4B%2FO%2FniHAOaGNip9j4LfL6Dnm1u9k%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 17",
+              "url": "https://animetoonhindi.com/zipper/?url=EO3QOdzx5hTvSi0M1XcDkab1SqUTLjhfmGUHJgdfg23IUJLtoGETucruiO4Onphq0NY8EEiy70AgEdJYZQR31j%2BKYnOc0nH1vPIkbgLyljs%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 18",
+              "url": "https://animetoonhindi.com/zipper/?url=7RstfIUr%2BtwWkRf7temyvGI%2BT0PWDo%2Fuh8jxkAw91DvQQZUgRvnveg217ACCLFATIMGmS6f5ms%2FiSzHuoOMzhdTXltfbS2KBCx%2B%2B0Qodr9A%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 19",
+              "url": "https://animetoonhindi.com/zipper/?url=4S1u%2BjkdUk7qyOLuBk7TOazAevEoVqGFswTfNoKP1LkL1AmnBuTevJdzpYyhelxm2tpu5c2De8KDSzv%2FzhnXOa%2B6vlhpdnFQWKFNM%2F9qwsw%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 20",
+              "url": "https://animetoonhindi.com/zipper/?url=7fkFPxymucymJY5io6OWN%2BEfzN97ItGCvuqnh2eequ3ATWD7k6zolSl1FotjQnTcYYCGTdC8Q59ZrgdsJivt9fg%2FHn8FWmrrn5QD8FOsnT4%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 21",
+              "url": "https://animetoonhindi.com/zipper/?url=maGeB%2BkglQjskEqAVvfau6inuv7MDfzgtDjYY1XdXedQZVnaXGfQ9dbIONFcJATprV7UR7nhy4wW5G3SuDpBUcc4LHFBjhvmnk6mlFh0slQ%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 22",
+              "url": "https://animetoonhindi.com/zipper/?url=j9LounalCZ9o0hWNth3vZ0yxxuT6P2FS5zKjBb6RrsC%2BPhGR9tzTyLb5s4Q1al76K8x1OkdSFV2CTzGupTVngWxqXyurGM28vbIPUcmKhfc%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 23",
+              "url": "https://animetoonhindi.com/zipper/?url=ksR7FGMAlgT%2BUaf4NoKYFa9thFG1qP7j7zW%2FJyO5jCBrQ%2BGiHWCTyQ5zF5S92VDxMG9Upq9eBjIS506%2BY546bUVJY8xYCfRIwchSj6SBHPw%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 24",
+              "url": "https://animetoonhindi.com/zipper/?url=F6EVHyVb0CUeAh06vwzEUvmgHM71VnQU9cvGX9nMKo9BTGv17bgoGK0ZcEc1PTLpf81fSgRfb1PwFGnvbEbc%2BYC5ALFKmToCqqF9iI%2BFvo8%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 25",
+              "url": "https://animetoonhindi.com/zipper/?url=9STO%2BLeIyh90WNNLN857AQ4kg0jyVTuC2e9Q%2FXKYRG0CmOnRo3YRDaCKSevpp1glgAwyGXhc%2B2X7R6CMFSAnHeCuUUixc4q%2FgJPE1Rrw2oY%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 26",
+              "url": "https://animetoonhindi.com/zipper/?url=jc5gyqyq9JiY7D%2FYPiJeu%2BM5q1XIKH2zSxdo0Dbk6T%2FXn5Wt8Ww8f0vylwGbxcDdy6z2kytHipt2q8HEem1yljY4RZk5za72cjIgrc%2BRBtM%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 27",
+              "url": "https://animetoonhindi.com/zipper/?url=PwB2ggbomLgoGeGyUNpeghqeE3PY3sXXU1%2FUNHm6P20ptweB%2B%2B1YsFwaxZz0fTj5qWSatDLi7NvoXE%2BoEdUAgwrH352uFDA%2B%2FBGbeYEGpoY%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 28",
+              "url": "https://animetoonhindi.com/zipper/?url=mmvdkYUTWt96pn5CcqRskF%2B5JHOzHg5jLQB%2B6ZkscbLBwG94g9e%2F8rqxZ6tcZFGpzOt0awfnz0D01POF5%2F%2BXwA%2BVvVrutQURmsqwQFDS6IA%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 29",
+              "url": "https://animetoonhindi.com/zipper/?url=vrWJg1H73BH2OqHMKrXlSSp4bWvJ1CiRsnl3KCDZvopx7Czqaw0XGUmj%2BER3X6YAbioZkDidkDDu9YNPp5vflpqrjqdfurtojf4K6etPeqQ%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 30",
+              "url": "https://animetoonhindi.com/zipper/?url=kTN8zA2kvjnvCdg0b9XE4m8Mh7i3F%2FwGjx%2FANeCNPa8NMOc6EyVmM4qgovP9bs%2BCUhF5nQhWigLNZjk8le2rcuSU2UmO1loRxavsiofEVEc%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 31",
+              "url": "https://animetoonhindi.com/zipper/?url=ajPbKUdyBTxKNFhvXxBZPv1TqA0DHKeYPCc4YsaOmpKC8Bl6jMaMegej4TJKqzEU0AGmU4JvgCJ1a8%2B6s8TG5NqoIidDIwAWgKVbU%2BORR24%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 32",
+              "url": "https://animetoonhindi.com/zipper/?url=%2BBAzHhuwlMOZX8TUEONQWjYLE%2Fpf1nyqnxVUJyPH5usE%2BkpRq8nuGIVTBtf5BHSXexFa2TRBkjTvHalDs2117xV2vsWXM1CE6Q6tJ7B3eKU%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 33",
+              "url": "https://animetoonhindi.com/zipper/?url=BnvgJ8QPUXId9yNUaO3ecthImxk3UML7jGetPRpJLud8IFy2VcMmqATjkYBnufaBntA2E2xm0Hay2mZsyGL%2FwCOvaShKsGC4gWcxl2SBB9g%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 34",
+              "url": "https://animetoonhindi.com/zipper/?url=C6XHwd5KXMA1dFrJFZ2%2FeXOcqJa%2FDxkRBPciWLIuMLAAiHFMoirk2gbOMOzg3%2B%2B%2BGfO2aRj0UA4ylig2Y7XlaUmS1YsYkM8eRdBiy0OjFQE%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 35",
+              "url": "https://animetoonhindi.com/zipper/?url=0eHJsMBWWu3YzuzCj2PMGOsVskTN3gq21M4%2Fx4ZS6HCoZhTz3BRRzQsP37L0EgGkCoPeZo%2B8VCTYuSsIIpiuyA%2B2%2BvVUkEnfVua7YUj3zqA%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 36",
+              "url": "https://animetoonhindi.com/zipper/?url=iWZVNxl9NspoLLNP8nscsOS7FIlln0ZDFqT1Deyt2XU5V01SWdSoCgasY%2BAVAp8oVfhX7wK%2BWpSGvp6niYwdIewfZbrYTvZjyGiFD%2Bw%2BhEY%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 37",
+              "url": "https://animetoonhindi.com/zipper/?url=IYdk9JGjSGFNeyqBnKRy1ZuZ3nZw8hxzqJVGoqLc7c6%2BqvIw%2Foh3P08JnVzyENwQpkBNQuQbrMU1gmzD%2Fx4WTzuIP8UeRj%2BZYfAKY%2B8TZ3U%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 38",
+              "url": "https://animetoonhindi.com/zipper/?url=5WVN8Bl5IUOY8qFPYsxEzhtZO90o7NDpwq5yac4Uh8Ct3rclmZ0ls175xOcySb5vObojscpb4UqhfYyVmEQmoimanCX3kjdQSu%2F7FjgXbfM%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 1 Episode 39",
+              "url": "https://animetoonhindi.com/zipper/?url=NlXocuxVTdbjFmnVDBw77bw%2B7%2F8SxMplqgaG%2FOs8WN%2F%2BJxyaucZdveDnX86SZhmXwJpVyDwJPRXqd2obmXAWBBbPgdO8zLOeGHaxUfypqJo%3D"
+            }
+          ],
+          "archive_url": "https://animetoonhindi.com/archives/16962"
         },
         {
           "title": "Tom & Jerry Tales — Season 2",
           "url": "https://www.rareanimes.foo/tom-and-jerry-tales-season-2-hindi-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/09/Tom-and-Jerry-Tales-Season-2-Hindi-Episodes-Download-HD-2048x1152.jpg",
           "type": "Series",
-          "language": "Hindi Dub"
+          "language": "Hindi Dub",
+          "episodes": [
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 01",
+              "url": "https://animetoonhindi.com/zipper/?url=eL9mpFn1TAi2SxTvJN1khVHJf%2B0sd0VbqVfDBreuQ12c7UbhVsfHNYmD9moLndUY2Qfowfki0BG%2BzcigmY4WCnLab4ZfQfH1esyRnpBEu5E%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 02",
+              "url": "https://animetoonhindi.com/zipper/?url=w11Xa3q2Fb6oSJCTW8%2Fyda5h26cjyoT8iIflOVkOebQzDJ3P28yXcaHZ4U1nLxTESr8H7DdD4JXyue9s896FMiTCQjN%2FBSQvzWPcHOT1UB4%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 03",
+              "url": "https://animetoonhindi.com/zipper/?url=YafHE0zvznhQqNGPraTczQ2BBiGFi1gQXyupzrK6%2FQSTIfwBndW5sTmC%2FAPK0He7YBRxSomuOI5lav8cXNF%2FGPMENmT1FmmTC2GG%2B2Ykvb0%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 04",
+              "url": "https://animetoonhindi.com/zipper/?url=XnVf6LS1RMIDA4QAbbTo2X%2F7DW%2BUm90rOdP4oYHWtjuFKT8shJHj5%2Frtri8WGT1I11a%2BFHjiJUo2S8GafqnJChCAw35jZF22OgrvHYqcj5M%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 05",
+              "url": "https://animetoonhindi.com/zipper/?url=xX5NGedaZQU4yDYhPyTG%2Fh02XmG1nqKPWuV0TpDS2DGyHQu%2FF%2F5iEcnktNIdDQxTEfKDZfhQR1J97OSVYZznSUnssLxz9zpJUBK6XPV7g8E%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 06",
+              "url": "https://animetoonhindi.com/zipper/?url=eNjdhTdwCSiJdaj1x7X3ZAIM0Izdl1Mrwz25yEV6rTquHKpSEv6YEEpygb20lmm7nkaQwYbhw8%2FabL41DFBL03086rIrk0DjAYsdAlciew8%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 07",
+              "url": "https://animetoonhindi.com/zipper/?url=CsZ6dpLezZldzEQswHOtzK9ZU1L6cx3Qn705w4ZHnxBXgfZizEtmCHOYatEHy8kg5lhTgyWEGyWqh6n6ZKlh6LQvlTgyvShRwIemHUgqOjc%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 08",
+              "url": "https://animetoonhindi.com/zipper/?url=fEzk3sLSwrwCB%2F3%2FmCTo0029MScoXCpFXyHqR9yQNGwY9WlsfGxeuACthvkp0LEaAZQA%2BBs97Jwu7x0jLo7nM0CUmRptgdFXfnXnpNLo8TI%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 09",
+              "url": "https://animetoonhindi.com/zipper/?url=ubDtXHJ29fgIKuh228ze44dOr12jQXV%2F0DgVyhaPmFW8ZNeud6NBf20vLmL4HbzUfv9BfRzcVmHbc5ZWDltgFYpY%2BNvKCwwBLpGbcgYPp7E%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 10",
+              "url": "https://animetoonhindi.com/zipper/?url=DM27GlLTQEsoGwWU%2B1SXXpsdJ5REnEwl6dZpscMYMNptX%2BEhGBP4STHo8GHmYAXDGFL3%2FUjC88ONjGaF7JAbH0x9p7Tyadx8tbH9XpJTLuw%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 11",
+              "url": "https://animetoonhindi.com/zipper/?url=nQc7lQXQOo5kP%2FEsVA8iEoUnPbi%2BLXn71PwitlK6jl3b%2BN2z6Pd6D7Rr953wxvstqQhMIxKHN%2FhdymEpqtWFdNLn3gADVAeMy01XgXPzHRY%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 12",
+              "url": "https://animetoonhindi.com/zipper/?url=vxxSmBxj0ZIf6EgUe7Z0p6pG8vG3eu%2F64CX0ZGcaAyBU44qbCyX%2Fsb0%2F2eqLR1i6Us0zBWK0QDBWL3qEHG4Doc6qLJmndsZFAYAYVy4u238%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 13",
+              "url": "https://animetoonhindi.com/zipper/?url=TGvv1s3edm0AfE6UYtifEYaqjXu9YhK5jdVM4Og5wYTggkc5HlTwQWbDvIk%2BbVE4StjmBU9bLRqrWtBccvKAzhoqWEYEzDrf8oCaWAZPbVI%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 14",
+              "url": "https://animetoonhindi.com/zipper/?url=S8vGhDg47OQD0jIFESwTL%2B7HDrSJJS7h%2FjSqdmpZ3NW7k8DB5FTHrPkRU9gMVYr%2FukB6IInuga4Q33CbqXQbUN8ZCNjqlsNHwCU2riPu5Oc%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 15",
+              "url": "https://animetoonhindi.com/zipper/?url=w8ZCEjyk87yZPVyHs249fGTyduhrhl%2F93nsdaa%2BvJg5%2FcMPdLbw6fZ9qnQD20Ao2tu2BtP6gDfWw5K%2Fye%2BsIXkZVmf9AWlQeULU2Y6rhUyQ%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 16",
+              "url": "https://animetoonhindi.com/zipper/?url=YuL4GkdROoJ7XIAiXOZ1t3P7%2F3uCyy4kozjpv8GdNLKbfwL5IcjxjZcOaBOsBz8Zws6dYI7CGYrymeU4Tgf6Hu4TeAmbOok7Aly9VUH2uZs%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 17",
+              "url": "https://animetoonhindi.com/zipper/?url=wD6E95zN%2FgSFpj5tkZ4zamnDx2CvhzIlo61cCAZ%2F33cANs8gftVjQ5M9%2BNzoM9HBVRts8ZxwpZyJeQNwFaQOPzpT5k8Zv3Ie1zMMrRKY6ZA%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 18",
+              "url": "https://animetoonhindi.com/zipper/?url=EgypNKqWJ2EVNrdK1XjnClY1lbHtriIIyHGru3TsCMNRl8Mu0Rxe2U6VK5SMhHEgz8c34DuZcUa6C%2B1MHE0B7FDeYnG4qOkVwsGWLLgCQP4%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 19",
+              "url": "https://animetoonhindi.com/zipper/?url=x3qMDDufXapYluZLl8B9TmGyNEW9%2FWEaFZZUVEOEDyO%2BMGDr6G%2BNaECNVAuYfhurV9Gw6C2cel4nmw4Uw7bwxM392c%2BJixoa9MMBQGbkC38%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 20",
+              "url": "https://animetoonhindi.com/zipper/?url=O%2FF%2Bh64g%2BbGYQ3wKz84SPijMusPqllGgxuSTtsbEFnr9JFsYTNPU80CeBOmM%2FOlMvHLiCHTW99nsssYTMKPTHRcze2NztCeC4mhG9jowvYM%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 21",
+              "url": "https://animetoonhindi.com/zipper/?url=6YvbX4vWJNJoJGG%2FVnmuL4nMs4SDWFTKy9w2ivktDgkyCiXRm052vOmdqk%2ByJsJQdKX7RlZ2Begsbtmm21MhgwWbGr3qIlT3MpejVCrjKgU%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 22",
+              "url": "https://animetoonhindi.com/zipper/?url=ZXRuknyhqmQvOM%2Bb7XSsubOXHrvS6trVy68R8Gk2kz4R5bCj5fwOTO0Ij1N1l7HtEQg%2BThJgu4rUYUYgDRToGpOJ%2BNf6mGyX6jMV4okZBMI%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 23",
+              "url": "https://animetoonhindi.com/zipper/?url=YrdrFmTM0DjNpmNKzBEtspbd0aYmxjeoJyQWpngUskk3jedklM86lFzZVUQt2v4kj7Nf8a02Y2pca%2BsL5dxBBnEzd%2BZkwoglpZgNWJlzVHQ%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 24",
+              "url": "https://animetoonhindi.com/zipper/?url=A94A%2FLGEygIfW49nMI%2BcN%2FAZikB1bh0dF0Rje0RpYdcDOprK3ZxE%2FDJAoK%2B81%2BkOE5vHGN%2F8w52%2FuLpd0EZpek3VcEyF2ox9s3odzzmREYU%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 25",
+              "url": "https://animetoonhindi.com/zipper/?url=HjrwC0KsIGkg7LEfR39g%2Ff8Kj5nrqNv623EmNzCzIqQ%2BRhIcIrLYppP1WJOSOQyw3IqikG03bSfro%2FRCqomxIZcxPZDEnIoBI%2BuJO6D2wjU%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 26",
+              "url": "https://animetoonhindi.com/zipper/?url=aNPh7yFZIW%2FPr1itQB%2FbOSnzBrCJZIpeSj9s2dk%2BKtAuT1riYYrFkas0%2FQ66F5OWASqiNvwI1CFsejppnVPKCzUCGKvHq8SrkPeu9b5E2WM%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 27",
+              "url": "https://animetoonhindi.com/zipper/?url=u%2BzEusfplQ7eXWIjs%2BUJHLdCbaCyYyXFKNA%2BSoIJTjish3tAZ9qgIUWjWrWt3lOwNtbDwGEryGkm%2BeppeWNrKHHWC9Nu7w4O9S7UPZFBPow%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 28",
+              "url": "https://animetoonhindi.com/zipper/?url=t6DKOBY6s0LOFKJSLsx2z6uj82dSe%2BTEzhcPB%2FrFtJQ9uzkIktjIHqdMw%2FI2LiyYtgq9%2Bg0Hmd0ZUDMYF2Q02NUCnE5Yo97Qolz8LueYSps%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 29",
+              "url": "https://animetoonhindi.com/zipper/?url=D3%2B2SXad503d0Eyp9DPocTM390BeSmHR6OTkmLZ0sUBg1E1tTMqlTHNyf6Td51j8nz8YWWbEo%2FaFenmgPuFodBSziDqt%2B86KIIC1mBUR1RA%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 30",
+              "url": "https://animetoonhindi.com/zipper/?url=ovMKRUnR7uFcaZs1T24hNdIO1k4ijTwvl4E0sEvF9ew63K5nV4f1yJ7z9XSlOmIoReh6mRGiusuLYHl4Jf82buDi2%2F7MecQhLEKG0ah7T%2FQ%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 31",
+              "url": "https://animetoonhindi.com/zipper/?url=UJx52jcWxZArnuyVyaK4A5jwg8LdOmRxT35c15IZEMHmSIiEPJbQklv9FelIvtdz4n16lySMBJcOkwu0vDmxzJYIEo4mxixBXPVJ%2F28l47E%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 32",
+              "url": "https://animetoonhindi.com/zipper/?url=C8Lc9NsPrnSgrOoSriqDObz%2BWmPdQkh8nIZtVSnTilfrWrGJDBZW1gEztTLe8LPPygwwuCLqwA6VIqm%2FSx4jPDTkejUekhwIjBVh%2FYUjv8s%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 33",
+              "url": "https://animetoonhindi.com/zipper/?url=EXE633uGvSb6ZccMjqFPWqTDqA%2FxiRe8kV05uTq9ATurezNKDhYIipiDQLywQYYzKcFbnV8Yi%2BUt9xp33SRnWFJWvVWyB9QSIWrN0f9NECs%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 34",
+              "url": "https://animetoonhindi.com/zipper/?url=N3T8edCfRxe%2FnFrPN54lqw2%2B5ccSVdx2caFd4F9P%2FiuShjmjuB1m%2F%2FH3Uba9CeG08%2BXc%2FpSvZm6aRkhPy2TWbEwF7h1iZdvqyKJaA29cNuM%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 35",
+              "url": "https://animetoonhindi.com/zipper/?url=EhMt20ARvlZ%2FloNb6Q8qo%2BxLzOr4yWedRAMm%2BkbrOy2U1DQc7%2FFsFuvoe6UnCg0B1a33SNyNm62LuFvmMBeqsEsrIOCyy448sih4h3004eE%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 36",
+              "url": "https://animetoonhindi.com/zipper/?url=yRUuB8S6qIUR660Oa46u6FVMMzW0ljMRWSl0byB3RiQnKFf9m2nquQ5PDPZ8b7YORsq7SOLJz1ORTCpvhhAwu1ZxiI3xSYVtCvlvANARLNc%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 37",
+              "url": "https://animetoonhindi.com/zipper/?url=Cp7oT%2BXcidCIR60PiXE13x21iX4%2FWwj5HR%2FrHmole2htXtd%2BMNtTi8GubkxjajfalVL0iFjKO9IRhu7%2BGZl5PBOdhfOBUbmIN3Jvb%2BC5ggM%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 38",
+              "url": "https://animetoonhindi.com/zipper/?url=CNq6t6ImSnrTVU5D9thg37krLoAoqkUIHcC25bAeTSMuB2npZSp9eKLX2evY3PUmlCJIz7MDGq8WJDFrWV4elizO6CJPWL%2BmFotyiYLqZK8%3D"
+            },
+            {
+              "name": "Tom and Jerry Tales Season 2 Episode 39",
+              "url": "https://animetoonhindi.com/zipper/?url=27uyx5XKyhHNJqGRYDz%2FVgHCNEroYDIT2KaL0bc9u08rJPK5wV3qacTX%2FwPy5LeL%2FUN7rU42sAx9kT110PSr9LLqWAQyp5iPa4DU4Jx9ayk%3D"
+            }
+          ],
+          "archive_url": "https://animetoonhindi.com/archives/16963"
         },
         {
           "title": "Tom & Jerry All Season",
@@ -36056,7 +36388,18 @@
           "url": "https://www.rareanimes.foo/tom-and-jerry-special-shorts-english-episodes-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/09/Tom-and-Jerry-Special-Shorts-English-Episodes-Download-HD-2048x1152.jpg",
           "type": "Series",
-          "language": "Sub / Multi"
+          "language": "Sub / Multi",
+          "episodes": [
+            {
+              "name": "Episode 01 – On a Roll",
+              "url": "https://animetoonhindi.com/zipper/?url=oDpLxFjUByDRg7KfB2kvgARWgE1MSJpwo%2B%2F4WmCknL0%2BvoB1MrdXmiGLCNyb%2FfQR3iArSjNyEjzdJkP3t6y9H737oRJMEYZ4BfLzQRwcXCCXjwo%3D"
+            },
+            {
+              "name": "Episode 02 – The House That Cat Built",
+              "url": "https://animetoonhindi.com/zipper/?url=qG4lfcEw3s%2F6RaVx0P4hHhpK4W47JsTK6FbK5ANyhkgAjsEPQ%2Bvp0DHlBbb2Hlp1tN8TY9F4%2FYafcNdu5xbVWnUWlkraPdsrXgmAlL2jJqwbFvY%3D"
+            }
+          ],
+          "archive_url": "https://www.rareanimes.foo/tom-and-jerry-special-shorts-english-episodes-download-hd/"
         },
         {
           "title": "Tom Jerry Kids Show",
@@ -41249,6 +41592,36 @@
       ]
     },
     {
+      "id": "girlfriends-who-really-really-really-really-really-love-you",
+      "title": "Girlfriends Who Really Really Really Really Really Love You",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/07/The-100-Girlfriends-Who-Really-Really-Really-Really-REALLY-Love-You-Season-1-Hindi-Dubbed-Episodes-Download--2048x1152.jpg",
+      "featured": false,
+      "count": 3,
+      "items": [
+        {
+          "title": "The 100 Girlfriends Who Really Really Really Really Really Love You — Season 1",
+          "url": "https://www.rareanimes.foo/the-100-girlfriends-who-really-really-really-really-really-love-you-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/07/The-100-Girlfriends-Who-Really-Really-Really-Really-REALLY-Love-You-Season-1-Hindi-Dubbed-Episodes-Download--2048x1152.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The 100 Girlfriends Who Really Really Really Really Really Love You — Season 2",
+          "url": "https://www.rareanimes.foo/the-100-girlfriends-who-really-really-really-really-really-love-you-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/image_1920x1080-1.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "The 100 Girlfriends Who Really Really Really Really Really Love You — Season 2",
+          "url": "https://www.rareanimes.click/the-100-girlfriends-who-really-really-really-really-really-love-you-season-2-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/12/image_1920x1080-1.jpg",
+          "type": "Series",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
       "id": "grand-blue-dreaming",
       "title": "Grand Blue Dreaming",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/04/Grand-Blue-Dreaming-Season-1-Hindi-Dubbed-Episodes-Download-HD-1320x742.jpg",
@@ -43602,29 +43975,6 @@
       ]
     },
     {
-      "id": "girlfriends-who-really-really-really-really-really-love-you",
-      "title": "Girlfriends Who Really Really Really Really Really Love You",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/07/The-100-Girlfriends-Who-Really-Really-Really-Really-REALLY-Love-You-Season-1-Hindi-Dubbed-Episodes-Download--2048x1152.jpg",
-      "featured": false,
-      "count": 2,
-      "items": [
-        {
-          "title": "The 100 Girlfriends Who Really Really Really Really Really Love You — Season 1",
-          "url": "https://www.rareanimes.foo/the-100-girlfriends-who-really-really-really-really-really-love-you-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/07/The-100-Girlfriends-Who-Really-Really-Really-Really-REALLY-Love-You-Season-1-Hindi-Dubbed-Episodes-Download--2048x1152.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        },
-        {
-          "title": "The 100 Girlfriends Who Really Really Really Really Really Love You — Season 2",
-          "url": "https://www.rareanimes.foo/the-100-girlfriends-who-really-really-really-really-really-love-you-season-2-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/12/image_1920x1080-1.jpg",
-          "type": "Series",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
       "id": "goldie-bear",
       "title": "Goldie Bear",
       "poster": "https://www.rareanimes.foo/wp-content/uploads/2021/03/Goldie-Bear-Season-1-Hindi-Episodes-Download-FHD.jpg",
@@ -44448,6 +44798,29 @@
           "url": "https://www.rareanimes.foo/the-powerpuff-girls-movie-2002-hindi-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2018/12/Movie-The-Powerpuff-Girls-Movie-2002-Hindi-Dubbed-Download.jpg",
           "type": "Movie",
+          "language": "Hindi Dub"
+        }
+      ]
+    },
+    {
+      "id": "psyren",
+      "title": "Psyren",
+      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/PSYREN-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
+      "featured": false,
+      "count": 2,
+      "items": [
+        {
+          "title": "Psyren — Season 1",
+          "url": "https://www.rareanimes.foo/psyren-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/PSYREN-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
+          "type": "Series",
+          "language": "Hindi Dub"
+        },
+        {
+          "title": "Psyren — Season 1",
+          "url": "https://www.rareanimes.click/psyren-season-1-hindi-dubbed-episodes-download-hd/",
+          "poster": "https://www.rareanimes.click/wp-content/uploads/2026/10/PSYREN-Season-1-Hindi-Dubbed-Episodes-Download-HD.webp",
+          "type": "Series",
           "language": "Hindi Dub"
         }
       ]
@@ -51387,22 +51760,6 @@
           "url": "https://www.rareanimes.foo/princess-mononoke-1997-movie-hindi-dubbed-download-hd/",
           "poster": "https://www.rareanimes.foo/wp-content/uploads/2020/03/Princess-Mononoke-1997-Movie-Hindi-Dubbed-Download-HD.jpg",
           "type": "Movie",
-          "language": "Hindi Dub"
-        }
-      ]
-    },
-    {
-      "id": "psyren",
-      "title": "Psyren",
-      "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/PSYREN-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
-      "featured": false,
-      "count": 1,
-      "items": [
-        {
-          "title": "Psyren — Season 1",
-          "url": "https://www.rareanimes.foo/psyren-season-1-hindi-dubbed-episodes-download-hd/",
-          "poster": "https://www.rareanimes.foo/wp-content/uploads/2026/10/PSYREN-Season-1-Hindi-Dubbed-Episodes-Download-HD-2048x1152.webp",
-          "type": "Series",
           "language": "Hindi Dub"
         }
       ]
